@@ -1,0 +1,1106 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>女性骨盆腔與生殖系統解剖學</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="deck.css?v=4">
+</head>
+<body>
+<div id="help">← → 換頁 · O 總覽 · N 講者備註 · T 計時 · F 全螢幕 · B 黑幕 · 1/2 跳至第一/二堂</div>
+<div id="timer" class="timer"></div>
+<div id="blackout"></div>
+<div id="notes"></div>
+<div id="progress"></div>
+<div id="viewport"><div id="stage">
+
+<!-- =====================================================
+     LECTURE 1 · FEMALE PELVIC ANATOMY
+     ===================================================== -->
+
+<section class="slide dark cover" id="L1" data-lecture="1">
+  <div class="art" id="cover1-art"></div><div class="cite" style="position:absolute;right:40px;bottom:18px;color:#8f88a8">封面圖：本簡報自繪示意（依 Berek &amp; Novak 15e, Fig. 5.14）</div>
+  <div class="txt">
+    <div class="badge">第一堂 LECTURE 1</div>
+    <h1>女性骨盆腔<br>解剖學</h1>
+    <div class="en-title">Female Pelvic Anatomy</div>
+    <div class="meta">
+      課程｜女性骨盆腔與生殖系統解剖學<br>
+      <span style="color:#b9b1cf">Female Pelvis and Reproductive System Anatomy</span><br><br>
+      <b>陳彥錚 醫師</b>　Chen, Yen-Cheng, MD<br>
+      亞東紀念醫院 婦產部 主治醫師
+    </div>
+  </div>
+  <aside class="notes"><p>開場 1 分鐘。自我介紹，說明今天不背誦名詞，而是「建立一張腦中的立體地圖」。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="kicker">今天的地圖 · Roadmap</div>
+  <h2>一個「盆」、三個「房間」、三層「地板」<span class="en">One basin · three rooms · three floors</span></h2>
+  <div class="grid3 mt2">
+    <div class="card" style="border-top:8px solid var(--boneL,#b9a57a)">
+      <div class="big-num">盆</div>
+      <h3>骨盆 Pelvis</h3>
+      <p>「pelvis」原意就是拉丁文的<b>盆</b>。<br>四塊骨頭圍成一個盆。</p>
+    </div>
+    <div class="card" style="border-top:8px solid var(--mid)">
+      <div class="big-num" style="color:var(--mid)">3 房</div>
+      <h3>前 · 中 · 後 三個房間</h3>
+      <p><span class="t-ant">前：膀胱・尿道</span><br><span class="t-mid">中：子宮・陰道</span><br><span class="t-post">後：直腸・肛門</span></p>
+    </div>
+    <div class="card" style="border-top:8px solid var(--coral)">
+      <div class="big-num" style="color:var(--coral)">3 層</div>
+      <h3>骨盆底 Pelvic floor</h3>
+      <p>肌肉 + 韌帶 + 筋膜像<b>吊床與彈簧床</b>，把三個房間托住。</p>
+    </div>
+  </div>
+  <aside class="notes"><p>2 分鐘。這張是整堂課的骨架，之後每個主題都回到「盆、房間、地板」。顏色固定：藍=泌尿、玫瑰=生殖、棕=腸道。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="row" style="height:100%">
+    <div style="width:520px">
+      <div class="kicker">Pre-test · 課前小測驗</div>
+      <h2>先畫畫看！<span class="en">Draw the pelvic organs</span></h2>
+      <p class="lead">這是一位女性骨盆的<b>正中矢狀切面</b>（從側面剖開）。<br>只畫了骨頭：<b>恥骨聯合</b>與<b>薦骨・尾骨</b>。</p>
+      <p style="font-size:24px">請在紙上（或直接在右圖）畫出：</p>
+      <p style="font-size:24px;line-height:1.8"><span class="badge-room a">膀胱・尿道</span> <span class="badge-room m">子宮・陰道</span> <span class="badge-room p">直腸・肛門</span></p>
+      <div class="btns mt" data-pad="pad1">
+        <span class="swatch on" data-c="#2f78c4" style="background:#2f78c4"></span>
+        <span class="swatch" data-c="#c2457a" style="background:#c2457a"></span>
+        <span class="swatch" data-c="#9a5b22" style="background:#9a5b22"></span>
+        <span class="swatch" data-c="erase" style="background:repeating-linear-gradient(45deg,#fff 0 6px,#ddd 6px 12px)" title="橡皮擦"></span>
+        <button class="btn" data-act="clear">清除</button>
+        <button class="btn" data-act="reveal">揭曉答案</button>
+      </div>
+    </div>
+    <div class="col" style="display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div class="drawwrap" id="pad1" style="width:880px;height:640px">
+        <div id="pad1-base" style="position:absolute;inset:0"></div>
+        <div class="answer" id="pad1-ans" style="position:absolute;inset:0"></div>
+        <canvas></canvas>
+      </div>
+      <div class="cite">示意圖：本簡報自繪，依 Berek &amp; Novak's Gynecology 15e, Fig. 5.14 之解剖關係繪製</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3–4 分鐘。請學生拿出紙筆。常見錯誤：(1) 把子宮畫在膀胱前面；(2) 子宮畫成直立；(3) 陰道畫成垂直。揭曉時強調：子宮通常「前傾前屈」(anteverted, anteflexed) 趴在膀胱上；陰道朝向薦骨斜後上方。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="kicker">為什麼醫管系要學解剖？</div>
+  <h2>解剖 = 醫療現場的共同語言<span class="en">Anatomy is the shared language of healthcare</span></h2>
+  <div class="grid3 mt2">
+    <div class="card"><div class="big-num">🏷️</div><h3>疾病分類編碼</h3><p>ICD-10 的代碼常常由<b>「長在哪裡」</b>決定。<br>例：子宮肌瘤 D25.0 黏膜下 / D25.1 肌層內 / D25.2 漿膜下。</p></div>
+    <div class="card"><div class="big-num">🗓️</div><h3>流程與資源</h3><p>經腹部超音波要「憋尿」、經陰道要「排空」——<b>解剖原理</b>決定了檢查排程、衛教與耗材。</p></div>
+    <div class="card"><div class="big-num">🗣️</div><h3>溝通與病人安全</h3><p>聽得懂醫師說的「左側附屬器」「後穹窿」，才能正確溝通、核對手術部位。</p></div>
+  </div>
+  <aside class="notes"><p>1 分鐘。給學生動機：不是要當醫師，而是要能和醫療團隊說同一種語言。ICD-10-CM 碼請以健保署公告版本為準。</p></aside>
+</section>
+
+<!-- ========== Part A: map reading ========== -->
+<section class="slide dark divider" data-lecture="1">
+  <div class="kicker">Part A</div>
+  <h2>先學會看地圖<br><span class="en">Directions &amp; Planes</span></h2>
+  <p class="lead">承載著許多臟器，也是生命最初孕育的地方。</p>
+  <div class="num">A</div>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="row" style="height:100%">
+    <div class="col">
+      <div class="kicker">方向詞 · Directional terms</div>
+      <h2>解剖姿勢與方向<span class="en">Anatomical position &amp; directions</span></h2>
+      <p class="lead" style="font-size:24px">站直、面向前、雙臂下垂、<b>手掌朝前</b>。<br>「左右」指的是<b>病人</b>的左右。</p>
+      <table class="bi mt">
+        <tr><th>中文</th><th>English</th><th>意思（骨盆中的例子）</th></tr>
+        <tr class="hotrow" data-dir="sup"><td><b>上 / 頭側</b></td><td>Superior / Cranial</td><td>子宮底在子宮頸的上方</td></tr>
+        <tr class="hotrow" data-dir="inf"><td><b>下 / 尾側</b></td><td>Inferior / Caudal</td><td>會陰在骨盆的最下方</td></tr>
+        <tr class="hotrow" data-dir="ant"><td><b class="t-ant">前 / 腹側</b></td><td>Anterior / Ventral</td><td>膀胱在子宮前方</td></tr>
+        <tr class="hotrow" data-dir="post"><td><b class="t-post">後 / 背側</b></td><td>Posterior / Dorsal</td><td>直腸在陰道後方</td></tr>
+        <tr class="hotrow" data-dir="med"><td><b>內側</b></td><td>Medial</td><td>靠近身體中線：子宮</td></tr>
+        <tr class="hotrow" data-dir="lat"><td><b>外側</b></td><td>Lateral</td><td>遠離中線：卵巢、骨盆側壁</td></tr>
+        <tr><td><b>近端 / 遠端</b></td><td>Proximal / Distal</td><td>尿道：靠膀胱端 / 靠出口端</td></tr>
+      </table>
+    </div>
+    <div style="width:520px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <svg viewBox="0 0 400 600" width="460" id="dirfig">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+        <g fill="#efe7f2" stroke="#8e3f7b" stroke-width="3">
+          <circle cx="200" cy="70" r="42"/>
+          <path d="M150,120 Q200,108 250,120 L262,300 Q262,330 240,340 L236,560 L208,560 L204,360 L196,360 L192,560 L164,560 L160,340 Q138,330 138,300 Z"/>
+          <path d="M150,124 L112,320 L126,324 L162,170" /><path d="M250,124 L288,320 L274,324 L238,170"/>
+        </g>
+        <ellipse cx="200" cy="320" rx="52" ry="26" fill="none" stroke="#c2457a" stroke-width="3" stroke-dasharray="6 5"/>
+        <text x="200" y="364" text-anchor="middle" font-size="15" fill="#c2457a" font-weight="700">骨盆 Pelvis</text>
+        <g class="dir" data-dir="sup" color="#6b2d5c"><line x1="340" y1="300" x2="340" y2="200" stroke="currentColor" stroke-width="5" marker-end="url(#ah)"/><text x="340" y="186" text-anchor="middle" font-size="18" font-weight="800" fill="currentColor">上 Sup.</text></g>
+        <g class="dir" data-dir="inf" color="#6b2d5c"><line x1="340" y1="320" x2="340" y2="420" stroke="currentColor" stroke-width="5" marker-end="url(#ah)"/><text x="340" y="446" text-anchor="middle" font-size="18" font-weight="800" fill="currentColor">下 Inf.</text></g>
+        <g class="dir" data-dir="med" color="#1f7a7a"><line x1="335" y1="470" x2="246" y2="470" stroke="currentColor" stroke-width="5" marker-end="url(#ah)"/><text x="250" y="458" font-size="17" font-weight="800" fill="currentColor">內側 Medial（往中線）</text></g>
+        <g class="dir" data-dir="lat" color="#1f7a7a"><line x1="246" y1="515" x2="335" y2="515" stroke="currentColor" stroke-width="5" marker-end="url(#ah)"/><text x="250" y="545" font-size="17" font-weight="800" fill="currentColor">外側 Lateral（離中線）</text></g>
+        <g class="dir" data-dir="ant" color="#2f78c4"><circle cx="70" cy="200" r="22" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="70" cy="200" r="6" fill="currentColor"/><text x="70" y="248" text-anchor="middle" font-size="16" font-weight="800" fill="currentColor">前 Ant.</text><text x="70" y="268" text-anchor="middle" font-size="13" fill="currentColor">（朝向你）</text></g>
+        <g class="dir" data-dir="post" color="#9a5b22"><circle cx="70" cy="320" r="22" fill="none" stroke="currentColor" stroke-width="4"/><path d="M56,306 L84,334 M84,306 L56,334" stroke="currentColor" stroke-width="4"/><text x="70" y="368" text-anchor="middle" font-size="16" font-weight="800" fill="currentColor">後 Post.</text><text x="70" y="388" text-anchor="middle" font-size="13" fill="currentColor">（遠離你）</text></g>
+        <text x="120" y="595" font-size="15" fill="#7d7891">病人右側 R</text><text x="210" y="595" font-size="15" fill="#7d7891">病人左側 L</text>
+      </svg>
+      <div class="cite">示意圖：本簡報自繪</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。小活動：請學生站起來，用手指出自己的「前、後、上、下、內、外」。提醒：看病人時，病人的左邊在你的右邊。表格每一列可以點，右圖對應箭頭會亮起。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1" id="planes">
+  <div class="row" style="height:100%">
+    <div style="width:560px">
+      <div class="kicker">3D 思考 · Anatomical planes</div>
+      <h2>同一個骨盆，三種切法<span class="en">Sagittal · Coronal · Transverse</span></h2>
+      <p style="font-size:22px;color:var(--ink-3)">拖曳右圖可旋轉；雙擊暫停自轉。點按鈕看對應的教科書圖。</p>
+      <div class="btns mt">
+        <button class="btn mid" data-plane="sag">矢狀切面 Sagittal</button>
+        <button class="btn ant" data-plane="cor">冠狀切面 Coronal</button>
+        <button class="btn post" data-plane="tra">橫切面 Transverse</button>
+      </div>
+      <div class="info-panel mt" id="plane-info"><p class="lead">🍞 想像一條吐司：<br>直切成左右兩半 = <b class="t-mid">矢狀</b>；<br>前後切開 = <b class="t-ant">冠狀</b>；<br>一片一片橫切 = <b class="t-post">橫切</b>。</p></div>
+    </div>
+    <div class="col" style="position:relative">
+      <div class="scene" style="height:400px;overflow:hidden">
+        <div style="transform:scale(.66);transform-style:preserve-3d"><div class="rig" id="rig">
+          <svg viewBox="0 0 300 520" style="transform:translateZ(1px)"><g fill="rgba(142,63,123,.18)" stroke="#8e3f7b" stroke-width="3"><circle cx="150" cy="56" r="40"/><path d="M100,104 Q150,94 200,104 L212,280 Q212,310 192,318 L188,510 L160,510 L156,330 L144,330 L140,510 L112,510 L108,318 Q88,310 88,280 Z"/></g><ellipse cx="150" cy="300" rx="50" ry="22" fill="rgba(194,69,122,.35)"/></svg>
+          <div class="plane sag" data-p="sag">矢狀 Sagittal</div>
+          <div class="plane cor" data-p="cor">冠狀 Coronal</div>
+          <div class="plane tra" data-p="tra">橫切 Transverse</div>
+        </div></div>
+      </div>
+      <div class="figbox" style="height:300px;margin-top:6px" id="plane-fig"><span style="color:var(--ink-3);font-size:22px">← 選一個切面</span></div>
+      <div class="cite" id="plane-cite">&nbsp;</div>
+    </div>
+  </div>
+  <aside class="notes"><p>4 分鐘。重點：二維圖都是三維身體的「一刀」。之後看到任何一張圖，先問：「這是哪一刀？從哪邊看？」矢狀切面最適合看前中後三房；冠狀切面最適合看子宮與兩側附屬器；橫切面就是 CT/MRI 的常見切法。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="row" style="height:100%;align-items:center">
+    <div class="col">
+      <div class="kicker">Quick check ✋</div>
+      <div class="quiz mt" data-why="這張是正中矢狀切面：同時看得到前（膀胱）、中（子宮陰道）、後（直腸），像把人從正中間左右切開。">
+        <div class="q">右邊這張教科書圖，是哪一種切面？</div>
+        <button class="opt" data-hint="冠狀切面會同時看到左右兩側的卵巢喔。">A. 冠狀切面 Coronal</button>
+        <button class="opt" data-ok>B. 正中矢狀切面 Midsagittal</button>
+        <button class="opt" data-hint="橫切面是從上往下看，看不到子宮的完整長軸。">C. 橫切面 Transverse</button>
+        <div class="fb"></div>
+      </div>
+    </div>
+    <figure style="width:640px"><div class="figbox" style="height:640px"><img decoding="async" data-src="img/f5-14_sagittal.png" alt="sagittal pelvis"></div>
+      <div class="cite">Berek JS, ed. Berek &amp; Novak's Gynecology, 15th ed. LWW; 2012. Fig. 5.14 The pelvic viscera.</div></figure>
+  </div>
+  <aside class="notes"><p>1 分鐘。讓學生舉手投票，再點答案。</p></aside>
+</section>
+
+<!-- ========== Part B: the bony basin ========== -->
+<section class="slide dark divider" data-lecture="1">
+  <div class="kicker">Part B</div>
+  <img data-src="img/f5-1_bony_pelvis.png" alt="" style="position:absolute;right:60px;top:100px;height:660px;opacity:.55;filter:invert(1) hue-rotate(180deg) grayscale(.3);mix-blend-mode:screen"><h2 style="position:relative">盆：骨盆骨骼<br><span class="en">The bony pelvis</span></h2><div class="cite" style="position:absolute;right:70px;bottom:60px;color:#8f88a8">背景圖：Berek &amp; Novak's Gynecology 15e, Fig. 5.1 The female pelvis.</div>
+  
+  <div class="num">B</div>
+</section>
+
+<section class="slide" data-lecture="1" id="bones">
+  <div class="row" style="height:100%">
+    <div class="col" style="display:flex;flex-direction:column;justify-content:center;align-items:center">
+      <div id="pelvis-wrap" style="width:820px"></div>
+      <div class="cite">示意圖：本簡報自繪（骨盆前面觀，簡化外形）；分色方式參考 Blausen.com staff, "The Pelvis", Wikimedia Commons（CC BY 3.0）</div>
+    </div>
+    <div style="width:540px">
+      <div class="kicker">骨盆骨骼 · Bony pelvis</div>
+      <h2 style="font-size:42px">4 塊骨頭圍成一個盆<span class="en">2 hip bones + sacrum + coccyx</span></h2>
+      <p style="font-size:21px">左右兩塊<b>髖骨</b>（各由髂骨＋坐骨＋恥骨組成）＋後方的<b>薦骨</b>＋<b>尾骨</b>。點選看每塊骨頭：</p>
+      <div class="btns"><button class="btn mkb" data-bone="ilium" data-info="<b>髂骨 Ilium</b>：髖骨上方的扇形骨，腰間摸得到的「髂骨嵴」就是它的上緣；後方與薦骨形成薦髂關節。"><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#d9b45a;margin-right:8px"></span>髂骨 Ilium</button><button class="btn mkb" data-bone="ischium" data-info="<b>坐骨 Ischium</b>：髖骨的後下部；坐著時壓在椅子上的坐骨粗隆、向內突出的坐骨棘都屬於它。"><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#a58bd6;margin-right:8px"></span>坐骨 Ischium</button><button class="btn mkb" data-bone="pubis" data-info="<b>恥骨 Pubis</b>：髖骨的前下部；左右恥骨在前方正中以恥骨聯合相連。"><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#e8a08c;margin-right:8px"></span>恥骨 Pubis</button><button class="btn mkb" data-bone="sacrum" data-info="<b>薦骨 Sacrum</b>：由 5 節薦椎組成的三角形骨，構成骨盆後壁；前緣上方突出處稱為薦骨岬。"><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#9fc46a;margin-right:8px"></span>薦骨 Sacrum</button><button class="btn mkb" data-bone="coccyx" data-info="<b>尾骨 Coccyx</b>：薦骨下方由數節小椎骨構成，是骨盆底肌肉的後方附著點。"><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#6f9a45;margin-right:8px"></span>尾骨 Coccyx</button></div>
+      <p style="font-size:20px;margin:18px 0 6px;color:var(--ink-3)">重要地標（點選圈出）</p>
+      <div class="btns"><button class="btn mkb " data-mk="mk-sym" data-info="<b>恥骨聯合</b>：左右恥骨在前方正中相連的軟骨關節。">恥骨聯合 Pubic symphysis</button><button class="btn mkb " data-mk="mk-spine" data-info="<b>坐骨棘</b>：坐骨向內突出的尖端，內診時可以摸到；薦棘韌帶附著於此，產程中也以它的高度描述胎頭位置（station 0）。">坐骨棘 Ischial spine</button><button class="btn mkb " data-mk="mk-ssl" data-info="<b>薦棘韌帶</b>：從薦骨、尾骨外緣延伸到坐骨棘；骨盆器官脫垂手術常把陰道頂端固定在這條韌帶上（薦棘韌帶固定術）。">薦棘韌帶 Sacrospinous lig.</button><button class="btn mkb " data-mk="mk-obt" data-info="<b>閉孔膜</b>：封住閉孔的纖維膜，只在上方留下閉孔管，讓閉孔神經與血管通過。">閉孔膜 Obturator membrane</button></div>
+      <div class="mk-info"></div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。用手摸自己的「髂骨嵴」（腰帶處）與「坐骨粗隆」（坐著時壓在椅子上的骨頭），建立實體感。坐骨棘在內診時可摸到，也是薦棘韌帶固定術的位置。</p></aside>
+</section>
+
+<section class="slide dark divider" data-lecture="1">
+  <div class="kicker">Part C</div>
+  <h2>三個房間<br><span class="en">Three compartments: anterior · middle · posterior</span></h2>
+  <p class="lead">從前到後：<span style="color:#8fc0f0">泌尿</span> → <span style="color:#f3a9c8">生殖</span> → <span style="color:#e3b98a">腸道</span>。</p>
+  <div class="num">C</div>
+</section>
+
+<section class="slide" data-lecture="1" id="rooms">
+  <div class="row" style="height:100%">
+    <div class="col" style="display:flex;flex-direction:column;justify-content:center">
+      <div id="rooms-svg" style="height:640px"></div>
+      <div class="cite">示意圖：本簡報自繪（正中矢狀切面，左側為前方），依 Berek &amp; Novak 15e, Ch. 5 解剖描述</div>
+    </div>
+    <div style="width:520px">
+      <div class="kicker">相對位置 · Relationships</div>
+      <h2 style="font-size:42px">誰住在哪一間？</h2>
+      <div class="btns mt">
+        <button class="btn ant" data-room="a">前房</button>
+        <button class="btn mid" data-room="m">中房</button>
+        <button class="btn post" data-room="p">後房</button>
+        <button class="btn" data-room="all">全部</button>
+        <button class="btn" data-room="lbl">名稱 ON/OFF</button>
+      </div>
+      <div class="info-panel mt" id="room-info"><p class="lead">點按鈕或直接點器官。</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>4 分鐘。關鍵數字（Berek 15e）：尿道長約 3–4 cm；子宮頸管約 2–3 cm；陰道後壁比前壁長約 3 cm；膀胱容量至少 300 mL。陰道在站立時幾乎水平，在截石位時朝向薦骨（後方）——這會直接影響窺陰器放置角度。</p></aside>
+</section>
+
+<section class="slide dark" data-lecture="1" id="pel3d-slide">
+  <div class="row" style="height:100%">
+    <div style="width:460px">
+      <div class="kicker">3D 立體拼圖 · Drag to rotate</div>
+      <h2 style="font-size:42px">把三個房間「拿出來」看</h2>
+      <div class="btns mt">
+        <button class="btn ghost on" data-p3v="side">側面</button>
+        <button class="btn ghost" data-p3v="front">正面</button>
+        <button class="btn ghost" data-p3v="top">由上往下</button>
+      </div>
+      <div class="btns mt">
+        <button class="btn ghost" data-p3t="explode">⇆ 分解三房</button>
+        <button class="btn ghost on" data-p3t="floor">骨盆底</button>
+      </div>
+      <div class="info-panel mt" style="color:#e9e3f3"><p style="font-size:22px">按「分解三房」：<span style="color:#8fc0f0">前房</span>往前、<span style="color:#e3b98a">後房</span>往後拉開，看清楚它們原本是<b>緊貼</b>在一起的。<br><br>由上往下看，就是上一張教科書的<b>橫切面</b>。</p></div>
+    </div>
+    <div class="col" style="position:relative">
+      <div id="pel3d" style="position:absolute;inset:0 0 34px 0;border-radius:24px;overflow:hidden"></div>
+      <div class="cite" style="position:absolute;bottom:0;left:0;right:0">3D 示意模型：本簡報以 three.js 自製，依 Berek &amp; Novak 15e, Fig. 5.14 / 5.24 之相對位置（非等比例）</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。示範：先側面（＝矢狀切面），再轉到由上往下（＝橫切面），讓學生看到兩種 2D 圖其實是同一個 3D 物體。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1" id="perit">
+  <div class="row" style="height:100%">
+    <div style="width:560px">
+      <div class="kicker">腹膜 · Peritoneum</div>
+      <h2 style="font-size:44px">一條「床單」蓋在房間上<span class="en">The peritoneal drape &amp; its pouches</span></h2>
+      <p style="font-size:23px">腹膜像床單從前腹壁蓋下來：蓋過<b class="t-ant">膀胱</b>頂 → 往下凹 → 蓋過<b class="t-mid">子宮</b> → 再往下凹 → 爬上<b class="t-post">直腸</b>。</p>
+      <div class="card mt"><h3>兩個凹陷 · Two pouches（點選圈出）</h3><div class="btns"><button class="btn mkb " data-mk="mk-vu" data-info="<b>膀胱子宮陷凹</b>：膀胱與子宮之間，腹膜往下凹的地方（前方，較淺）。">① 膀胱子宮陷凹 Vesicouterine pouch</button><button class="btn mkb " data-mk="mk-dg" data-info="<b>直腸子宮陷凹＝道格拉斯窩</b>：子宮與直腸之間，站立時腹腔的<u>最低點</u>。">② 直腸子宮陷凹（道格拉斯窩）Pouch of Douglas</button></div><div class="mk-info"></div></div>
+      <div class="note-box clin mt">🩺 腹腔內出血或膿液會往<b>最低點</b>流 → 聚在道格拉斯窩。它只隔著陰道壁與<b>後穹窿</b>相鄰：超音波可看到積液，必要時可經後穹窿穿刺（culdocentesis）。</div>
+    </div>
+    <div class="col" style="display:flex;flex-direction:column;justify-content:center">
+      <div id="perit-svg" style="height:650px"></div>
+      <div class="cite">示意圖：本簡報自繪；臨床敘述依 Berek &amp; Novak 15e, Ch. 5（Vagina：posterior fornix &amp; culdocentesis）</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。紫色虛線就是腹膜。「腹膜內 intraperitoneal」與「腹膜外 retroperitoneal」的概念會在手術、輸尿管、感染擴散時反覆出現。第二堂子宮外孕會再回到道格拉斯窩。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1" id="transverse">
+  <div class="row" style="height:100%">
+    <figure style="width:860px"><div class="markwrap" style="height:570px"><img decoding="async" data-src="img/f5-24_spaces.png" alt="transverse section">
+      <svg class="mkov" viewBox="0 0 545 361"><defs><marker id="mkarrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0303f"/></marker></defs>
+        <g class="mk mk-vc"><ellipse class="ring" cx="272" cy="125" rx="44" ry="15"/></g>
+        <g class="mk mk-rv"><ellipse class="ring" cx="272" cy="182" rx="46" ry="15"/></g></svg></div>
+      <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 5.24 Schematic sectional drawing of the pelvis: connective tissue coverings and spaces.</div></figure>
+    <div class="col">
+      <div class="kicker">換一刀看 · Transverse view</div>
+      <h2 style="font-size:42px">從上往下看：<br>三房 + 夾層空間</h2>
+      <p style="font-size:22px">這是<b class="t-post">橫切面</b>（前方在上）。同樣是三個房間，排成一直線：</p>
+      <p style="font-size:23px;line-height:1.9"><span class="badge-room a">膀胱 Bladder</span> <span class="badge-room m">子宮頸 Cervix</span> <span class="badge-room p">直腸 Rectum</span></p>
+      <p style="font-size:20px;color:var(--ink-3);margin-bottom:6px">兩個陷凹的位置（以其下方的間隙代表，點選圈出）：</p>
+      <div class="btns"><button class="btn mkb " data-mk="mk-vc" data-info="">膀胱子宮陷凹 → 膀胱子宮頸間隙 Vesicocervical space</button><button class="btn mkb " data-mk="mk-rv" data-info="">直腸子宮陷凹 → 直腸陰道間隙 Rectovaginal space</button></div>
+      <div class="mk-info"></div>
+    </div>
+  </div>
+  <aside class="notes"><p>2 分鐘。陷凹是腹膜的皺褶，位於這個切面的上方；圖上圈的是陷凹正下方的結締組織間隙。外科醫師就是沿著這些「天然縫隙」分離器官。</p></aside>
+</section>
+
+<section class="slide dark divider" data-lecture="1">
+  <div class="kicker">Part D</div>
+  <h2>三層地板與吊索<br><span class="en">Pelvic floor muscles, ligaments &amp; fascia</span></h2>
+  <p class="lead">盆子底部是開放的——全靠肌肉當地板、韌帶與筋膜當吊索，把器官托住。</p>
+  <div class="num">D</div>
+</section>
+
+<section class="slide" data-lecture="1" id="floor1">
+  <div class="row" style="height:100%">
+    <div style="width:540px">
+      <div class="kicker">骨盆底 · 第 1 層（淺層）</div>
+      <h2 style="font-size:42px">淺層會陰肌<span class="en">Superficial perineal muscles</span></h2>
+      <p style="font-size:21px">從截石位（病人仰躺、雙腳打開）往上看。點選肌肉名稱，圖上會標出位置：</p>
+      <div class="btns" style="flex-direction:column;align-items:flex-start">
+        <button class="btn mkb " data-mk="mk-bc" data-info="<b>球海綿體肌</b>：環繞陰道口兩側，覆蓋前庭球。">球海綿體肌 Bulbocavernosus m.</button>
+        <button class="btn mkb " data-mk="mk-ic" data-info="<b>坐骨海綿體肌</b>：沿著兩側恥骨坐骨支，覆蓋陰蒂腳。">坐骨海綿體肌 Ischiocavernosus m.</button>
+        <button class="btn mkb " data-mk="mk-tp" data-info="<b>會陰淺橫肌</b>：從坐骨粗隆橫向走到中央的會陰體。">會陰淺橫肌 Superficial transverse perineal m.</button>
+      </div>
+      <div class="mk-info"></div>
+      <p style="font-size:20px;margin-top:14px">三條肌肉在中央交會成<b>會陰體</b> Perineal body。</p>
+    </div>
+    <div class="col" style="display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div class="markwrap" style="height:500px"><img decoding="async" data-src="img/f5-20_superficial.png" alt="superficial perineal compartment">
+        <svg class="mkov" viewBox="0 0 545 332"><defs><marker id="mkarrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0303f"/></marker></defs>
+          <g class="mk mk-bc"><ellipse class="glow" cx="240" cy="120" rx="11" ry="32"/><ellipse class="glow" cx="300" cy="120" rx="11" ry="32"/><line class="arrow" x1="150" y1="96" x2="222" y2="116"/></g>
+          <g class="mk mk-ic"><ellipse class="glow" cx="222" cy="95" rx="11" ry="52" transform="rotate(23 222 95)"/><ellipse class="glow" cx="318" cy="95" rx="11" ry="52" transform="rotate(-23 318 95)"/><line class="arrow" x1="140" y1="30" x2="204" y2="70"/></g>
+          <g class="mk mk-tp"><ellipse class="glow" cx="180" cy="183" rx="72" ry="11"/><ellipse class="glow" cx="360" cy="183" rx="72" ry="11"/><line class="arrow" x1="60" y1="250" x2="140" y2="192"/></g>
+        </svg></div>
+      <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 5.20 Superficial perineal compartment.</div>
+    </div>
+  </div>
+  <aside class="notes"><p>2 分鐘。淺層會陰囊 superficial perineal compartment：坐骨海綿體肌、球海綿體肌、會陰淺橫肌。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1" id="floor2">
+  <div class="row" style="height:100%">
+    <div style="width:560px">
+      <div class="kicker">骨盆底 · 第 2 層（中層）</div>
+      <h2 style="font-size:42px">泌尿生殖膈<span class="en">Urogenital diaphragm / Perineal membrane</span></h2>
+      <p style="font-size:22px">一片三角形的膜，連接兩側恥骨坐骨支，固定尿道與陰道的下段。</p>
+      <div class="card mt"><h3>會陰深橫肌 <span class="en" style="font-size:18px;color:var(--ink-3)">Deep transverse perineal m.</span></h3><p>起自坐骨內側，與尿道壓迫肌平行，沿著會陰膜附著到陰道側壁。</p></div>
+      <div class="card mt"><h3>尿道外括約肌 <span class="en" style="font-size:18px;color:var(--ink-3)">External urethral sphincter</span></h3><p>環繞尿道的橫紋肌（sphincter urethrae），收縮時幫助閉合尿道。</p></div>
+    </div>
+    <div class="col" style="display:flex;gap:16px;align-items:center;justify-content:center">
+      <figure style="width:520px"><div class="figbox" style="height:460px"><img decoding="async" data-src="img/f5-21_deep.png" alt="deep perineal compartment"></div>
+        <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 5.21 Deep perineal compartment.</div></figure>
+      <figure style="width:360px"><div class="figbox" style="height:300px"><img decoding="async" data-src="img/f5-22_sphincter.png" alt="urogenital sphincter"></div>
+        <div class="cite">Berek &amp; Novak 15e, Fig. 5.22 The complete urogenital sphincter musculature.</div></figure>
+    </div>
+  </div>
+  <aside class="notes"><p>2 分鐘。依 Berek 15e：會陰深橫肌起自坐骨內側，與 compressor urethrae 平行，沿會陰膜附著於陰道側壁；尿道括約肌群與排尿控制有關。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1" id="floor3">
+  <div class="row" style="height:100%">
+    <div style="width:560px">
+      <div class="kicker">骨盆底 · 第 3 層（深層）</div>
+      <h2 style="font-size:42px">骨盆膈：提肛肌<span class="en">Pelvic diaphragm: levator ani</span></h2>
+      <p style="font-size:21px">提肛肌由三塊肌肉組成，加上後方的尾骨肌 Coccygeus，像碗底一樣承托骨盆器官。點選看位置：</p>
+      <div class="btns" style="flex-direction:column;align-items:flex-start">
+        <button class="btn mkb " data-mk="mk-pc" data-img="img/f5-3a_top.png" data-vb="0 0 545 345" data-cite="Berek &amp;amp; Novak&#39;s Gynecology 15e, Fig. 5.3 A The pelvic diaphragm (view into the pelvic floor)." data-info="<b>恥骨尾骨肌</b>：從恥骨到尾骨，圍住尿道、陰道、直腸通過的出口。（右圖：由上往下看）">恥骨尾骨肌 Pubococcygeus m.</button>
+        <button class="btn mkb " data-mk="mk-pr" data-img="img/f5-3c_levator.png" data-vb="0 0 545 406" data-cite="Berek &amp;amp; Novak&#39;s Gynecology 15e, Fig. 5.3 C The pelvic diaphragm (lateral view)." data-info="<b>恥骨直腸肌</b>：像 U 形吊帶從恥骨繞過直腸後方，拉出「肛門直腸角」，幫助控制排便。（右圖：側面觀）">恥骨直腸肌 Puborectalis m.</button>
+        <button class="btn mkb " data-mk="mk-il" data-img="img/f5-3a_top.png" data-vb="0 0 545 345" data-cite="Berek &amp;amp; Novak&#39;s Gynecology 15e, Fig. 5.3 A The pelvic diaphragm (view into the pelvic floor)." data-info="<b>髂骨尾骨肌</b>：從骨盆側壁的<b>白線</b>（arcus tendineus）張開到尾骨，形成承托的平台。（右圖：由上往下看）">髂骨尾骨肌 Iliococcygeus m.</button>
+      </div>
+      <div class="mk-info"></div>
+    </div>
+    <div class="col" style="display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div class="markwrap" style="height:560px"><img decoding="async" class="mk-img" data-src="img/f5-3a_top.png" alt="pelvic diaphragm">
+        <svg class="mkov" viewBox="0 0 545 345"><defs><marker id="mkarrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0303f"/></marker></defs>
+          <g class="mk mk-pc"><ellipse class="glow" cx="215" cy="135" rx="13" ry="62"/><ellipse class="glow" cx="296" cy="135" rx="13" ry="62"/></g>
+          <g class="mk mk-il"><ellipse class="glow" cx="182" cy="178" rx="68" ry="20" transform="rotate(48 182 178)"/><ellipse class="glow" cx="330" cy="178" rx="68" ry="20" transform="rotate(132 330 178)"/></g>
+          <g class="mk mk-pr"><ellipse class="glow" cx="245" cy="258" rx="95" ry="16" transform="rotate(18 245 258)"/></g>
+        </svg></div>
+      <div class="cite mk-cite">Berek &amp; Novak's Gynecology 15e, Fig. 5.3 A The pelvic diaphragm (view into the pelvic floor).</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。現場活動：請學生「假裝憋住放屁」——那個收縮就是提肛肌（恥骨直腸肌）。凱格爾運動（骨盆底肌訓練）就是在練這塊肌肉。</p></aside>
+</section>
+
+<section class="slide dark" data-lecture="1" id="floor3d-slide">
+  <div class="row" style="height:100%">
+    <div style="width:470px">
+      <div class="kicker">3D 爆炸圖 · Exploded view</div>
+      <h2 style="font-size:42px">骨盆底的三層，立起來看</h2>
+      <div class="mt"><div class="range-lbl" style="color:#b9b1cf"><span>合起來</span><span>分開 →</span></div><input type="range" id="floor3d-range" min="0" max="100" value="0"></div>
+      <div class="btns mt"><button class="btn ghost" data-f3="1">淺層</button><button class="btn ghost" data-f3="2">中層</button><button class="btn ghost" data-f3="3">深層</button><button class="btn ghost on" data-f3="0">全部</button></div>
+      <div class="info-panel mt" id="f3-info" style="color:#e9e3f3"><p style="font-size:22px">從下方（會陰）往上：<br><b style="color:#f3b6d6">① 淺層會陰肌</b> → <b style="color:#ffd27a">② 會陰膜／泌尿生殖膈</b> → <b style="color:#ff9f80">③ 提肛肌（碗狀）</b><br><br>三個開口（尿道・陰道・肛門）一路穿過每一層。</p></div>
+    </div>
+    <div class="col" style="position:relative">
+      <div id="floor3d" style="position:absolute;inset:0 0 34px 0;border-radius:24px;overflow:hidden"></div>
+      <div class="cite" style="position:absolute;bottom:0;left:0;right:0">3D 示意模型：本簡報以 three.js 自製，依 Berek &amp; Novak 15e, Fig. 5.3、5.20、5.21 之層次重建（非等比例）</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。拉動滑桿把三層拉開，再合起來。強調：淺層與中層集中在前方的「泌尿生殖三角」，深層提肛肌則像碗一樣撐住整個骨盆。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="row" style="height:100%">
+    <figure style="width:640px"><div class="figbox" style="height:640px"><img decoding="async" data-src="img/f5-23_delancey.png" alt="DeLancey levels"></div>
+      <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 5.23 DeLancey levels of support（原始概念：DeLancey JO. Am J Obstet Gynecol 1992;166:1717–24）.</div></figure>
+    <div class="col">
+      <div class="kicker">支持系統 · DeLancey levels</div>
+      <h2 style="font-size:40px;margin-bottom:4px">陰道的三段支撐<span class="en">Level I · II · III</span></h2>
+      <div class="card" style="margin-top:12px;padding:14px 24px;border-left:8px solid var(--mid)"><h3>Level I　頂端「吊掛」🪝</h3><p><b>主韌帶–子宮薦骨韌帶複合體</b> Cardinal–uterosacral complex，把子宮頸與陰道頂端往後上方吊住。</p><p style="color:var(--coral)">壞掉 → <b>子宮脫垂 / 陰道穹窿脫垂</b></p></div>
+      <div class="card" style="margin-top:12px;padding:14px 24px;border-left:8px solid var(--ant)"><h3>Level II　中段「側面固定」🧷</h3><p>陰道兩側經筋膜接到骨盆側壁的<b>弓狀腱</b>（白線）Arcus tendineus，像吊床兩側綁在牆上。</p><p style="color:var(--coral)">壞掉 → <b>前壁／後壁脫垂</b>（膀胱膨出、直腸膨出）</p></div>
+      <div class="card" style="margin-top:12px;padding:14px 24px;border-left:8px solid var(--post)"><h3>Level III　下段「融合固定」⚓</h3><p>前與尿道融合、側與提肛肌相連、後與<b>會陰體</b> Perineal body 融合。</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>4 分鐘。依 Berek 15e：Level I 失效 → 子宮或陰道穹窿脫垂；Level II、III 失效 → 前、後壁脫垂。這張是下一個臨床主題「脫垂」的理論基礎。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1" id="ligs">
+  <div class="row" style="height:100%">
+    <div class="col">
+      <div class="kicker">韌帶與筋膜 · Ligaments &amp; fascia</div>
+      <h2 style="font-size:42px">有些「韌帶」其實不太撐重<span class="en">Which ligaments really support?</span></h2>
+      <table class="bi mt">
+        <tr><th>名稱（點選標示）</th><th>主要功能</th><th>支撐力</th></tr>
+        <tr><td><button class="btn mkb" data-mk="mk-car" data-info="">主韌帶</button><div class="en">Cardinal lig.</div></td><td>子宮頸兩側到骨盆側壁，內含子宮血管</td><td style="color:#2f9e6a;font-weight:800">強 ★★★</td></tr><tr><td><button class="btn mkb" data-mk="mk-us" data-info="">子宮薦骨韌帶</button><div class="en">Uterosacral lig.</div></td><td>子宮頸後方繞直腸到薦骨，往後上方拉</td><td style="color:#2f9e6a;font-weight:800">強 ★★★</td></tr><tr><td><button class="btn mkb" data-mk="mk-pv" data-info="">恥骨膀胱(尿道)筋膜</button><div class="en">Pubovesical / pubourethral</div></td><td>固定膀胱頸與尿道</td><td style="color:#c99434;font-weight:800">中 ★★</td></tr><tr><td><button class="btn mkb" data-mk="mk-rd" data-info="">圓韌帶</button><div class="en">Round lig.</div></td><td>維持子宮前傾，穿過腹股溝管</td><td style="color:#d0463a;font-weight:800">弱 ★</td></tr><tr><td><button class="btn mkb" data-mk="mk-bd" data-info="">闊韌帶</button><div class="en">Broad lig.</div></td><td>雙層腹膜，包住血管與輸卵管</td><td style="color:#d0463a;font-weight:800">弱 ★</td></tr>
+      </table>
+      <p style="font-size:20px;color:var(--ink-3);margin-top:14px">筋膜（endopelvic fascia）＝包住器官與血管的結締組織網，把器官「綁」在骨盆壁上。</p>
+    </div>
+    <figure style="width:640px"><div class="markwrap" style="height:460px"><img decoding="async" data-src="img/f5-26_ligaments.png" alt="ligaments">
+      <svg class="mkov" viewBox="0 0 554 399"><defs><marker id="mkarrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0303f"/></marker></defs>
+        <g class="mk mk-car"><ellipse class="ring" cx="222" cy="168" rx="34" ry="20" transform="rotate(-20 222 168)"/></g>
+        <g class="mk mk-us"><ellipse class="ring" cx="322" cy="212" rx="34" ry="16" transform="rotate(35 322 212)"/></g>
+        <g class="mk mk-pv"><ellipse class="ring" cx="268" cy="55" rx="22" ry="18"/></g>
+        <g class="mk mk-rd"><ellipse class="ring" cx="356" cy="80" rx="30" ry="15" transform="rotate(-15 356 80)"/></g>
+        <g class="mk mk-bd"><ellipse class="ring" cx="336" cy="148" rx="30" ry="22"/></g>
+      </svg></div>
+      <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 5.26 The fascial components of the pelvic diaphragm.</div></figure>
+  </div>
+  <aside class="notes"><p>3 分鐘。Berek 15e：主韌帶與子宮薦骨韌帶是 endopelvic fascia 的增厚，將子宮頸與上段陰道支撐在提肛肌平台上。圓韌帶與闊韌帶名稱聽起來像支撐，但不是主要的承重構造。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="row" style="height:100%">
+    <figure style="width:700px"><div class="figbox" style="height:600px"><img decoding="async" data-src="img/f5-25_ureter.png" alt="ureter course"></div>
+      <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 5.25 The course of the ureter and its relationship to the sites of greatest vulnerability.</div></figure>
+    <div class="col">
+      <div class="kicker">臨床連結 · Ureter</div>
+      <h2 style="font-size:44px">「橋下流水」<span class="en">Water under the bridge</span></h2>
+      <p style="font-size:24px">輸尿管（<b>水</b>）在子宮頸外側，從<b>子宮動脈</b>（<b>橋</b>）的下方穿過，再進入膀胱。</p>
+      <div class="note-box clin mt">🩺 子宮切除時要結紮子宮動脈——如果夾得太外側、太低，就可能傷到旁邊的輸尿管。這是婦科手術最重要的解剖風險之一。</div>
+    </div>
+  </div>
+  <aside class="notes"><p>2 分鐘。Berek 15e：輸尿管長約 25 cm，全程在腹膜後；在骨盆內於髂總血管分叉處跨入，沿著骨盆側壁與闊韌帶內葉下行，於上段陰道前方進入膀胱。</p></aside>
+</section>
+
+<!-- ========== Part E: clinical ========== -->
+<section class="slide dark divider" data-lecture="1">
+  <div class="kicker">Part E · 臨床應用</div>
+  <h2>把地圖用在病人身上<br><span class="en">Pelvic exam · Prolapse · Ultrasound</span></h2>
+  <p class="lead">同一張「三房地圖」，可以解釋內診怎麼摸、脫垂掉什麼、超音波從哪裡照。</p>
+  <div class="num">E</div>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="kicker">內診流程 · Pelvic examination</div>
+  <h2>婦產科內診的 5 個步驟<span class="en">Step by step — and the anatomy behind each step</span></h2>
+  <div class="steps mt2">
+    <div class="step"><div class="n">0</div><h4>解釋與同意</h4><p>說明流程、陪檢人員</p></div>
+    <div class="step"><div class="n">1</div><h4>截石位</h4><p>Lithotomy position<br>仰躺、雙腳放腳架</p></div>
+    <div class="step"><div class="n">2</div><h4>外陰視診</h4><p>Inspection<br>皮膚、腫塊、分泌物</p></div>
+    <div class="step"><div class="n">3</div><h4>窺陰器檢查</h4><p>Speculum exam<br>看陰道與子宮頸、抹片</p></div>
+    <div class="step"><div class="n">4</div><h4>雙合診</h4><p>Bimanual exam<br>摸子宮與附屬器</p></div>
+    <div class="step"><div class="n">5</div><h4>肛門陰道診</h4><p>Rectovaginal exam<br>必要時評估後房</p></div>
+  </div>
+  <div class="row mt2">
+    <figure class="col"><div class="figbox" style="height:300px"><img decoding="async" data-src="img/f1-1_lithotomy.png" alt="lithotomy"></div><div class="cite">Berek &amp; Novak 15e, Fig. 1.1 The lithotomy position.</div></figure>
+    <figure class="col"><div class="figbox" style="height:300px"><img decoding="async" data-src="img/f1-2_specula.png" alt="specula"></div><div class="cite">Berek &amp; Novak 15e, Fig. 1.2 Vaginal specula (Graves, Pederson, pediatric).</div></figure>
+    <figure class="col"><div class="figbox" style="height:300px"><img decoding="async" data-src="img/plastic_speculum.jpg" alt="plastic speculum"></div><div class="cite">拋棄式塑膠鴨嘴（窺陰器）Disposable plastic speculum，有大、小等不同尺寸。圖片：講師提供之產品照片。</div></figure>
+  </div>
+  <aside class="notes"><p>3 分鐘。Berek 15e, Ch.1：窺陰器以溫水潤濕、輕壓陰道後壁（遠離敏感的尿道）放入。窺陰器有不同長度、寬度（Graves 較寬、Pederson 較窄），依病人選擇。醫管連結：一次性 vs 可重複使用窺陰器的成本與感染管制、陪檢制度。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="kicker">教科書對照 · Prolapse</div>
+  <h2>正常 vs 膀胱膨出 + 直腸膨出 vs 子宮脫垂</h2>
+  <div class="row mt">
+    <figure class="col"><div class="figbox" style="height:400px"><img decoding="async" data-src="img/f27-2a_normal.png" alt="normal"></div><div class="cite">Fig. 27.2 A — Normal anatomy</div></figure>
+    <figure class="col"><div class="markwrap" style="height:400px"><img decoding="async" data-src="img/f27-2b_cysto_recto.png" alt="cystocele rectocele"><svg class="mkov" viewBox="0 0 477 376"><defs><marker id="mkarrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0303f"/></marker></defs><g class="mk mk-cy"><ellipse class="ring" cx="298" cy="214" rx="32" ry="26"/></g><g class="mk mk-re"><ellipse class="ring" cx="258" cy="244" rx="28" ry="22"/></g></svg></div><div class="cite">Fig. 27.2 B — Cystocele and rectocele</div></figure>
+    <figure class="col"><div class="figbox" style="height:400px;position:relative"><img decoding="async" class="blur" data-src="img/f27-5_procidentia.png" alt="procidentia"><div class="blur-hint">臨床照片・點擊顯示</div></div><div class="cite">Fig. 27.5 — Procidentia of the uterus and vagina（臨床照片）</div></figure>
+  </div>
+  <div class="row mt">
+    <div class="col card"><div class="btns"><button class="btn mkb ant" data-mk="mk-cy" data-info="<b class=&quot;t-ant&quot;>膀胱</b>把陰道<b>前壁</b>往下推＝膀胱膨出（cystocele）。">膀胱膨出 Cystocele</button><button class="btn mkb post" data-mk="mk-re" data-info="<b class=&quot;t-post&quot;>直腸</b>把陰道<b>後壁</b>往前推＝直腸膨出（rectocele）。兩者常常一起出現。">直腸膨出 Rectocele</button></div><div class="mk-info" style="font-size:20px"></div></div>
+    <div class="col note-box mgmt">🏷️ ICD-10：N81.1 膀胱膨出 · N81.2–N81.4 子宮陰道脫垂 · N81.5 小腸膨出 · N81.6 直腸膨出</div>
+  </div>
+  <div class="cite left">圖片來源：Berek &amp; Novak's Gynecology 15e, Ch. 27 Pelvic Organ Prolapse. ICD-10-CM 分類，實際申報以健保署公告版本為準。</div>
+  <aside class="notes"><p>3 分鐘。臨床照片預設模糊，點擊後顯示，尊重病人隱私與學生感受。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1" id="us">
+  <div class="row" style="height:100%">
+    <div style="width:560px">
+      <div class="kicker">婦科超音波 · Gynecologic ultrasound</div>
+      <h2 style="font-size:42px">從哪個房間「照」進去？<span class="en">TAS · TVS · TRS</span></h2>
+      <div class="btns mt">
+        <button class="btn ant on" data-us="tas" style="font-size:18px">經腹部超音波（Transabdominal sonogram）（TAS）</button>
+        <button class="btn mid" data-us="tvs" style="font-size:18px">經陰道超音波（Transvaginal sonogram）（TVS）</button>
+        <button class="btn post" data-us="trs" style="font-size:18px">經直腸超音波（Transrectal sonogram）（TRS）</button>
+      </div>
+      <div class="info-panel mt" id="us-info"></div>
+    </div>
+    <div class="col" style="display:flex;flex-direction:column;justify-content:center">
+      <div id="us-svg" style="height:650px"></div>
+      <div class="cite">示意圖：本簡報自繪（探頭位置與音波扇形範圍為示意）</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。原理：超音波頻率越高 → 解析度越好但穿透越淺。所以經陰道/經直腸探頭（靠得近）用高頻、看得清楚；經腹部要穿過腹壁，用較低頻，並靠「脹滿的膀胱」當聲窗、把腸子推開。醫管連結：檢查前衛教（憋尿 vs 排空）、探頭消毒流程與保護套耗材。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="kicker">實際影像 · Real images</div>
+  <h2>經陰道超音波看到什麼？<span class="en">Transvaginal ultrasound examples</span></h2>
+  <div class="row mt">
+    <figure class="col"><div class="figbox" style="height:420px;background:#000"><img decoding="async" data-src="img/f14-23_tvs_myoma.png" alt="TVS myoma"></div><div class="cite">Berek &amp; Novak 15e, Fig. 14.23 Transvaginal ultrasound: multiple uterine leiomyomas.</div></figure>
+    <figure class="col"><div class="figbox" style="height:420px;background:#000"><img decoding="async" data-src="img/f14-24_tvs_cyst.png" alt="TVS cyst"></div><div class="cite">Berek &amp; Novak 15e, Fig. 14.24 Transvaginal ultrasound: unilocular ovarian cyst.</div></figure>
+  </div>
+  <div class="row mt">
+    <div class="col note-box">⚫ <b>液體＝黑</b>（無回音）：膀胱內的尿、囊腫、積液</div>
+    <div class="col note-box">⚪ <b>硬組織＝白</b>（高回音）：骨頭、鈣化；肌肉與肌瘤介於中間（灰）</div>
+  </div>
+  <aside class="notes"><p>2 分鐘。第二堂會講子宮肌瘤，這裡先看「影像長什麼樣」。</p></aside>
+</section>
+
+<section class="slide" data-lecture="1">
+  <div class="kicker">重點回顧 · Summary</div>
+  <h2>第一堂重點回顧 ✅<span class="en">Female pelvic anatomy — key points</span></h2>
+  <div class="card mt2">
+    <table class="bi" style="font-size:25px">
+      <tr><td style="width:200px"><b>看地圖</b></td><td>方向詞＋三種切面；所有二維圖都是三維的「一刀」</td></tr>
+      <tr><td><b>盆</b></td><td>4 塊骨頭：髖骨×2（髂骨＋坐骨＋恥骨）、薦骨、尾骨；地標：恥骨聯合、坐骨棘、薦棘韌帶、閉孔膜</td></tr>
+      <tr><td><b>三房</b></td><td><span class="t-ant">膀胱尿道</span> · <span class="t-mid">子宮陰道</span> · <span class="t-post">直腸肛門</span>；腹膜最低點＝道格拉斯窩</td></tr>
+      <tr><td><b>地板</b></td><td>淺・中・深三層；提肛肌（恥骨尾骨肌・恥骨直腸肌・髂骨尾骨肌）是主力</td></tr>
+      <tr><td><b>臨床</b></td><td>內診流程；脫垂＝哪房掉；超音波＝從哪房照</td></tr>
+    </table>
+  </div>
+  <aside class="notes"><p>3 分鐘。用這張表把第一堂串起來：盆 → 房間 → 地板 → 臨床。</p></aside>
+</section>
+
+<section class="slide dark cover" id="L2" data-lecture="2">
+  <div class="art" id="cover2-art" style="padding:120px 40px 120px 0"></div><div class="cite" style="position:absolute;right:40px;bottom:18px;color:#8f88a8">封面圖：本簡報自繪示意（依 Berek &amp; Novak 15e, Fig. 5.15）</div>
+  <div class="txt">
+    <div class="badge">第二堂 LECTURE 2</div>
+    <h1>女性生殖系統<br>解剖學</h1>
+    <div class="en-title">Female Reproductive System Anatomy</div>
+    <div class="meta">
+      課程｜女性骨盆腔與生殖系統解剖學<br>
+      <span style="color:#b9b1cf">Female Pelvis and Reproductive System Anatomy</span><br><br>
+      <b>陳彥錚 醫師</b>　Chen, Yen-Cheng, MD<br>
+      亞東紀念醫院 婦產部 主治醫師
+    </div>
+  </div>
+  <aside class="notes"><p>上一堂建立了「盆、三房、地板」。這一堂走進「中房」，從外到內走一趟。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="kicker">今天的旅程 · Roadmap</div>
+  <h2>從外到內，走一趟生殖道<span class="en">An outside-in journey along the reproductive tract</span></h2>
+  <svg viewBox="0 0 1430 330" width="100%" style="margin-top:30px">
+    <defs><linearGradient id="jr" x1="0" x2="1"><stop offset="0" stop-color="#e0603f"/><stop offset="1" stop-color="#6b2d5c"/></linearGradient></defs>
+    <path d="M60,170 C260,60 420,280 620,170 S980,60 1180,170 1370,200 1380,170" fill="none" stroke="url(#jr)" stroke-width="10" stroke-linecap="round" stroke-dasharray="16 14"><animate attributeName="stroke-dashoffset" from="300" to="0" dur="6s" repeatCount="indefinite"/></path>
+    <g font-weight="800" text-anchor="middle">
+      <g><circle cx="80" cy="170" r="54" fill="#fff" stroke="#e0603f" stroke-width="5"/><text x="80" y="165" font-size="22">外陰</text><text x="80" y="190" font-size="14" fill="#7d7891">Vulva</text><text x="80" y="268" font-size="17" fill="#1f7a7a">巴氏腺・史氏腺</text></g>
+      <g><circle cx="330" cy="170" r="54" fill="#fff" stroke="#d65a5a" stroke-width="5"/><text x="330" y="165" font-size="22">陰道</text><text x="330" y="190" font-size="14" fill="#7d7891">Vagina</text><text x="330" y="268" font-size="17" fill="#1f7a7a">內診・超音波</text></g>
+      <g><circle cx="590" cy="170" r="54" fill="#fff" stroke="#c94f6a" stroke-width="5"/><text x="590" y="165" font-size="22">子宮頸</text><text x="590" y="190" font-size="14" fill="#7d7891">Cervix</text><text x="590" y="268" font-size="17" fill="#1f7a7a">轉化區・抹片・HPV・錐切</text></g>
+      <g><circle cx="850" cy="170" r="54" fill="#fff" stroke="#b9467a" stroke-width="5"/><text x="850" y="165" font-size="22">子宮</text><text x="850" y="190" font-size="14" fill="#7d7891">Uterus</text><text x="850" y="268" font-size="17" fill="#1f7a7a">肌瘤・內膜採樣</text></g>
+      <g><circle cx="1100" cy="170" r="54" fill="#fff" stroke="#8e3f7b" stroke-width="5"/><text x="1100" y="165" font-size="22">輸卵管</text><text x="1100" y="190" font-size="14" fill="#7d7891">Tube</text><text x="1100" y="268" font-size="17" fill="#1f7a7a">受精・子宮外孕</text></g>
+      <g><circle cx="1340" cy="170" r="54" fill="#fff" stroke="#6b2d5c" stroke-width="5"/><text x="1340" y="165" font-size="22">卵巢</text><text x="1340" y="190" font-size="14" fill="#7d7891">Ovary</text><text x="1340" y="268" font-size="17" fill="#1f7a7a">排卵</text></g>
+    </g>
+  </svg>
+  <aside class="notes"><p>2 分鐘。每一站都對應到一個臨床問題（綠字），也是今天的 30% 臨床應用。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="row" style="height:100%">
+    <div style="width:560px">
+      <div class="kicker">Pre-test ① · 名稱辨識</div>
+      <h2>你叫得出幾個？<span class="en">Name the external genitalia</span></h2>
+      <p class="lead">右圖 10 個號碼，先在紙上寫下中文或英文名稱。</p>
+      <div class="btns mt"><button class="btn" data-reveal-all="vulva-quiz">全部揭曉 / 隱藏</button></div>
+      <div class="note-box mt" style="font-size:20px">外生殖器合稱<b>外陰 Vulva</b>。</div>
+    </div>
+    <div class="col" style="display:flex;flex-direction:column;align-items:center">
+      <div class="maskwrap" id="vulva-quiz" style="height:700px">
+        <img decoding="async" data-src="img/f5-19_vulva.png" alt="vulva">
+        <div class="mask" style="left:59%;top:12.7%;width:41%;height:5.4%" data-ans="陰蒂 Clitoris">1</div>
+        <div class="mask" style="left:59%;top:19.2%;width:41%;height:5.4%" data-ans="尿道口 Urethra">2</div>
+        <div class="mask" style="left:59%;top:26.2%;width:41%;height:5.4%" data-ans="史氏腺 Skene's gland">3</div>
+        <div class="mask" style="left:59%;top:32.9%;width:41%;height:5.4%" data-ans="小陰唇 Labium minus">4</div>
+        <div class="mask" style="left:59%;top:39.6%;width:41%;height:5.4%" data-ans="前庭 Vestibule">5</div>
+        <div class="mask" style="left:59%;top:46.6%;width:41%;height:5.4%" data-ans="大陰唇 Labium majus">6</div>
+        <div class="mask" style="left:59%;top:53.6%;width:41%;height:5.4%" data-ans="處女膜 Hymen">7</div>
+        <div class="mask" style="left:59%;top:60.1%;width:41%;height:5.4%" data-ans="巴氏腺開口 Bartholin duct">8</div>
+        <div class="mask" style="left:59%;top:67.1%;width:41%;height:5.4%" data-ans="後陰唇繫帶 Post. fourchette">9</div>
+        <div class="mask" style="left:59%;top:74.1%;width:41%;height:5.4%" data-ans="會陰 Perineum">10</div>
+      </div>
+      <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 5.19 Vulva and perineum（原圖英文標籤已遮蔽作為測驗）.</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。學生先寫，再逐一點開。常見混淆：尿道口與陰道口、大小陰唇、會陰的範圍。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="row" style="height:100%">
+    <div style="width:520px">
+      <div class="kicker">Pre-test ② · 內生殖器繪圖</div>
+      <h2>從正面看，畫出內生殖器<span class="en">Draw the internal organs (front view)</span></h2>
+      <p class="lead">右圖只畫了<b>陰道</b>與骨盆輪廓。請畫出：</p>
+      <ul><li>子宮（含子宮頸）</li><li>兩側輸卵管</li><li>兩側卵巢</li></ul>
+      <div class="btns mt" data-pad="pad2">
+        <span class="swatch on" data-c="#c2457a" style="background:#c2457a"></span>
+        <span class="swatch" data-c="#b58a3c" style="background:#b58a3c"></span>
+        <span class="swatch" data-c="#6b2d5c" style="background:#6b2d5c"></span>
+        <span class="swatch" data-c="erase" style="background:repeating-linear-gradient(45deg,#fff 0 6px,#ddd 6px 12px)"></span>
+        <button class="btn" data-act="clear">清除</button>
+        <button class="btn" data-act="reveal">揭曉答案</button>
+      </div>
+      <p class="small mt" style="color:var(--ink-3)">提示：子宮大約像一顆倒放的西洋梨，約 7–8 cm 長。</p>
+    </div>
+    <div class="col" style="display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div class="drawwrap" id="pad2" style="width:900px;height:560px">
+        <div id="pad2-base" style="position:absolute;inset:0"></div>
+        <div class="answer" id="pad2-ans" style="position:absolute;inset:0"></div>
+        <canvas></canvas>
+      </div>
+      <div class="cite">示意圖：本簡報自繪（冠狀面，依 Berek &amp; Novak 15e, Fig. 5.15）</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。常見錯誤：輸卵管畫成直接接到卵巢（其實輸卵管末端的繖部是「開放」的，並沒有和卵巢相連）；卵巢畫在子宮上方（其實在後外側、偏下方）。</p></aside>
+</section>
+
+<!-- Part A: vulva -->
+<section class="slide dark divider" data-lecture="2">
+  <div class="kicker">Part A</div>
+  <h2>外生殖器<br><span class="en">The vulva &amp; its glands</span></h2>
+  
+  <div class="num">A</div>
+</section>
+
+<section class="slide" data-lecture="2" id="vulva">
+  <div class="row" style="height:100%">
+    <figure style="width:560px"><div class="markwrap" style="height:680px"><img decoding="async" data-src="img/f5-19_vulva.png" alt="vulva">
+      <svg class="mkov" viewBox="0 0 339 401">
+        <g class="mk mk-mons"><ellipse class="glow" cx="150" cy="42" rx="85" ry="30"/></g>
+        <g class="mk mk-maj"><ellipse class="glow" cx="104" cy="196" rx="20" ry="92"/><ellipse class="glow" cx="196" cy="196" rx="20" ry="92"/></g>
+        <g class="mk mk-min"><ellipse class="glow" cx="128" cy="178" rx="9" ry="62"/><ellipse class="glow" cx="170" cy="178" rx="9" ry="62"/></g>
+        <g class="mk mk-cli"><circle class="glow" cx="147" cy="88" r="11"/></g>
+        <g class="mk mk-ves"><ellipse class="glow" cx="148" cy="172" rx="17" ry="72"/></g>
+        <g class="mk mk-hym"><ellipse class="ring" cx="148" cy="212" rx="19" ry="34"/></g>
+        <g class="mk mk-per"><ellipse class="glow" cx="152" cy="288" rx="28" ry="22"/></g>
+      </svg></div>
+      <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 5.19 Vulva and perineum.</div></figure>
+    <div class="col">
+      <div class="kicker">外陰 · Vulva</div>
+      <h2 style="font-size:42px">由外而內、由上而下</h2>
+      <table class="bi mt">
+        <tr><th>構造（點選上色）</th><th>重點</th></tr>
+        <tr><td><button class="btn mkb" data-mk="mk-mons" data-info="">陰阜</button> <span class="en">Mons pubis</span></td><td>恥骨聯合前方的脂肪墊，青春期後長毛</td></tr><tr><td><button class="btn mkb" data-mk="mk-maj" data-info="">大陰唇</button> <span class="en">Labia majora</span></td><td>兩側皮膚皺褶，有毛髮、汗腺、皮脂腺</td></tr><tr><td><button class="btn mkb" data-mk="mk-min" data-info="">小陰唇</button> <span class="en">Labia minora</span></td><td>無毛的薄皺褶，往前包覆陰蒂（包皮與繫帶）</td></tr><tr><td><button class="btn mkb" data-mk="mk-cli" data-info="">陰蒂</button> <span class="en">Clitoris</span></td><td>勃起組織；看得到的只是頭部，深部有陰蒂腳</td></tr><tr><td><button class="btn mkb" data-mk="mk-ves" data-info="">前庭</button> <span class="en">Vestibule</span></td><td>小陰唇之間的區域：<b class="t-ant">尿道口</b>在前、<b class="t-mid">陰道口</b>在後</td></tr><tr><td><button class="btn mkb" data-mk="mk-hym" data-info="">處女膜</button> <span class="en">Hymen</span></td><td>陰道口的薄膜皺褶，形態個別差異大</td></tr><tr><td><button class="btn mkb" data-mk="mk-per" data-info="">會陰</button> <span class="en">Perineum</span></td><td>陰道口與肛門之間；深部是<b>會陰體</b>（第一堂的地板）</td></tr>
+      </table>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。再次連回第一堂的三房：前庭裡從前到後是尿道口（前房）→陰道口（中房），會陰後方是肛門（後房）。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2" id="glands">
+  <div class="row" style="height:100%">
+    <div class="col" style="display:flex;flex-direction:column;align-items:center">
+      <svg viewBox="0 0 600 640" width="640" id="gland-svg">
+        <defs><radialGradient id="skin" cx=".5" cy=".45"><stop offset="0" stop-color="#f6d2c4"/><stop offset="1" stop-color="#e9b39e"/></radialGradient></defs>
+        <path d="M300,40 C420,40 480,200 470,340 C462,470 400,600 300,610 C200,600 138,470 130,340 C120,200 180,40 300,40 Z" fill="url(#skin)" stroke="#c98d78" stroke-width="3"/>
+        <path d="M300,110 C370,130 392,250 384,350 C378,440 350,520 300,530 C250,520 222,440 216,350 C208,250 230,130 300,110 Z" fill="#f1b7b0" stroke="#c4746c" stroke-width="3"/>
+        <ellipse cx="300" cy="150" rx="14" ry="16" fill="#d98a92" stroke="#a9545e" stroke-width="2"/>
+        <text x="330" y="146" font-size="16" font-weight="700" fill="#4a4560">陰蒂 Clitoris</text>
+        <ellipse cx="300" cy="230" rx="9" ry="7" fill="#7a3a52"/>
+        <text x="320" y="232" font-size="16" font-weight="700" fill="#2f78c4">尿道口 Urethral meatus</text>
+        <g id="skene"><circle cx="286" cy="242" r="4" fill="#1f7a7a"/><circle cx="314" cy="242" r="4" fill="#1f7a7a"/>
+          <circle cx="286" cy="242" r="10" fill="none" stroke="#1f7a7a" stroke-width="2"><animate attributeName="r" values="4;14;4" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="2s" repeatCount="indefinite"/></circle>
+          <circle cx="314" cy="242" r="10" fill="none" stroke="#1f7a7a" stroke-width="2"><animate attributeName="r" values="4;14;4" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="2s" repeatCount="indefinite"/></circle>
+        </g>
+        <text x="130" y="246" font-size="16" font-weight="700" fill="#1f7a7a">史氏腺開口</text><text x="130" y="264" font-size="13" fill="#1f7a7a">Skene's ducts</text>
+        <ellipse cx="300" cy="380" rx="52" ry="82" fill="#8f3b55" stroke="#6b2d5c" stroke-width="3"/>
+        <text x="300" y="386" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">陰道口</text><text x="300" y="404" text-anchor="middle" font-size="12" fill="#fff">Introitus</text>
+        <g id="clock" font-size="18" font-weight="800" fill="#6b2d5c" text-anchor="middle" opacity=".9">
+          <text x="300" y="285">12</text><text x="372" y="316">2</text><text x="384" y="388">3</text><text x="368" y="466">5</text><text x="300" y="490">6</text><text x="232" y="466">7</text><text x="216" y="388">9</text><text x="228" y="316">10</text>
+          <text x="352" y="452" fill="#e0603f">4</text><text x="248" y="452" fill="#e0603f">8</text>
+        </g>
+        <g id="bartholin">
+          <ellipse id="bart-L" cx="236" cy="470" rx="16" ry="12" fill="#e0603f" opacity=".85"/>
+          <ellipse id="bart-R" cx="364" cy="470" rx="16" ry="12" fill="#e0603f" opacity=".85"/>
+          <path d="M248,464 C262,452 268,446 272,440" stroke="#e0603f" stroke-width="3" fill="none"/>
+          <path d="M352,464 C338,452 332,446 328,440" stroke="#e0603f" stroke-width="3" fill="none"/>
+        </g>
+        <text x="420" y="540" font-size="16" font-weight="800" fill="#e0603f">巴氏腺 Bartholin gland</text><text x="420" y="558" font-size="13" fill="#e0603f">（4 點與 8 點鐘方向）</text>
+        <circle cx="300" cy="580" r="12" fill="#9a5b22"/><text x="320" y="586" font-size="15" font-weight="700" fill="#9a5b22">肛門 Anus</text>
+      </svg>
+      <div class="cite">示意圖：本簡報自繪（截石位所見，時鐘方位以陰道口為中心）</div>
+    </div>
+    <div style="width:600px">
+      <div class="kicker">腺體 · Bartholin &amp; Skene glands</div>
+      <h2 style="font-size:40px">兩對小腺體，兩種常見問題</h2>
+      <div class="btns mt">
+        <button class="btn on" data-gl="bart">巴氏腺</button>
+        <button class="btn" data-gl="cyst">巴氏腺囊腫／膿瘍</button>
+        <button class="btn" data-gl="skene">史氏腺</button>
+      </div>
+      <div class="info-panel mt" id="gland-info"></div>
+    </div>
+  </div>
+  <aside class="notes"><p>4 分鐘。Berek 15e：巴氏腺管開口位於前庭兩側；巴氏腺管囊腫為生育年齡常見外陰病灶，因導管阻塞、黏液堆積；感染則形成疼痛快速腫大的膿瘍。治療可用 Word catheter（氣球導管）留置 4–6 週，或造袋術 marsupialization。史氏腺位於尿道口兩側，慢性感染阻塞被認為與尿道憩室的形成有關。</p></aside>
+</section>
+
+<!-- Part B: uterus & adnexa -->
+<section class="slide dark divider" data-lecture="2">
+  <div class="kicker">Part B</div>
+  <h2>子宮・輸卵管・卵巢<br><span class="en">Uterus, tubes &amp; ovaries in 3D</span></h2>
+  
+  <div class="num">B</div>
+</section>
+
+<section class="slide dark" data-lecture="2" id="ut3d-slide">
+  <div class="row" style="height:100%">
+    <div style="width:470px">
+      <div class="kicker">3D 模型 · Drag to rotate</div>
+      <h2 style="font-size:42px">子宮與附屬器的空間關係</h2>
+      <div class="btns mt">
+        <button class="btn ghost on" data-u3="front">正面</button>
+        <button class="btn ghost" data-u3="top">由上往下</button>
+        <button class="btn ghost" data-u3="side">側面</button>
+      </div>
+      <div class="btns mt">
+        <button class="btn ghost on" data-u3t="lig">韌帶</button>
+        <button class="btn ghost" data-u3t="broad">闊韌帶</button>
+        <button class="btn ghost" data-u3t="ovul">▶ 排卵動畫</button>
+      </div>
+      <div class="info-panel mt" id="u3-info" style="color:#e9e3f3"><p style="font-size:22px">滑鼠拖曳旋轉、滾輪縮放。<br>注意卵巢在子宮的<b>後外側</b>，輸卵管的繖部「罩」在卵巢上方——但沒有相連。</p></div>
+    </div>
+    <div class="col" style="position:relative">
+      <div id="ut3d" style="position:absolute;inset:0 0 34px 0;border-radius:24px;overflow:hidden"></div>
+      <div class="cite" style="position:absolute;bottom:0;left:0;right:0">3D 示意模型：本簡報以 three.js 自製，形態與相對位置依 Berek &amp; Novak 15e, Fig. 5.15 與 Ch. 5 解剖描述（非等比例）</div>
+    </div>
+  </div>
+  <aside class="notes"><p>4 分鐘。手勢教學：雙手握拳併攏 = 子宮；雙臂往外伸 = 輸卵管；張開的手指 = 繖部；手指下方握著的乒乓球 = 卵巢。韌帶：圓韌帶（前方、往腹股溝）、卵巢固有韌帶（卵巢→子宮）、骨盆漏斗韌帶（卵巢→骨盆側壁，內有卵巢血管）、闊韌帶（雙層腹膜，像披在晾衣繩上的床單）。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="row" style="height:100%">
+    <figure style="width:900px"><div class="figbox" style="height:520px"><img decoding="async" data-src="img/f5-15_uterus_adnexa.png" alt="uterus adnexa"></div>
+      <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 5.15 The uterus, fallopian tubes, and ovaries（左半為後面觀、右半為剖面）.</div></figure>
+    <div class="col">
+      <div class="kicker">教科書對照</div>
+      <h2 style="font-size:40px">把 3D 模型「壓扁」就是這張圖</h2>
+      <table class="bi mt">
+        <tr><td><b>卵巢固有韌帶</b><div class="en">Utero-ovarian (ovarian) lig.</div></td><td>卵巢 ↔ 子宮角</td></tr>
+        <tr><td><b>骨盆漏斗韌帶</b><div class="en">Infundibulopelvic (suspensory) lig.</div></td><td>卵巢 ↔ 骨盆側壁；內有卵巢動靜脈</td></tr>
+        <tr><td><b>輸卵管繫膜</b><div class="en">Mesosalpinx</div></td><td>闊韌帶上緣包住輸卵管的部分</td></tr>
+        <tr><td><b>圓韌帶</b><div class="en">Round lig.</div></td><td>子宮角前下方 → 腹股溝管</td></tr>
+      </table>
+    </div>
+  </div>
+  <aside class="notes"><p>2 分鐘。Berek 15e：卵巢由外側的 infundibulopelvic ligament 與內側的 utero-ovarian ligament 懸吊於骨盆壁與子宮之間；主要血管經 IP ligament 進入 mesovarium。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2" id="utparts">
+  <div class="row" style="height:100%">
+    <div class="col" style="display:flex;flex-direction:column;justify-content:center">
+      <div id="utparts-svg" style="height:640px"></div>
+      <div class="cite">示意圖：本簡報自繪（冠狀切面），依 Berek &amp; Novak 15e, Ch. 5</div>
+    </div>
+    <div style="width:540px">
+      <div class="kicker">子宮各部位 · Parts of the uterus</div>
+      <h2 style="font-size:40px">點一點：子宮的「地名」</h2>
+      <div class="btns mt" id="utpart-btns">
+        <button class="btn" data-up="fundus">子宮底</button><button class="btn" data-up="cornu">子宮角</button>
+        <button class="btn" data-up="corpus">子宮體</button><button class="btn" data-up="isthmus">峽部</button>
+        <button class="btn" data-up="cervix">子宮頸</button><button class="btn" data-up="os">內口／外口</button>
+      </div>
+      <div class="info-panel mt" id="utpart-info"><p class="lead">子宮像一顆倒放的西洋梨：上寬（子宮體）下窄（子宮頸）。</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。Berek 15e：成人子宮體約為子宮頸的 2–3 倍；子宮頸管長約 2–3 cm；子宮內膜腔呈三角形；峽部＝子宮下段（剖腹產切口的位置）。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2" id="layers">
+  <div class="row" style="height:100%">
+    <div style="width:640px">
+      <div class="kicker">組織層次 · Layers of the uterine wall</div>
+      <h2 style="font-size:40px">由內到外三層<span class="en">Endometrium · Myometrium · Serosa</span></h2>
+      <svg viewBox="0 0 620 380" width="100%" id="wall-svg" class="mt">
+        <rect x="20" y="40" width="580" height="80" rx="6" fill="#fbe7ef"/>
+        <rect x="20" y="40" width="580" height="60" fill="#e2789e" id="func"><animate attributeName="height" values="20;60;60;8;20" keyTimes="0;.45;.7;.8;1" dur="8s" repeatCount="indefinite"/></rect>
+        <rect x="20" y="100" width="580" height="22" fill="#b84a77"/>
+        <rect x="20" y="122" width="580" height="190" fill="#f1b6cd"/>
+        <g stroke="#d98aa8" stroke-width="2" opacity=".7"><path d="M20,160 C150,140 300,180 600,150"/><path d="M20,200 C200,220 400,180 600,210"/><path d="M20,250 C160,230 380,270 600,240"/><path d="M20,290 C200,280 420,300 600,285"/></g>
+        <rect x="20" y="312" width="580" height="14" fill="#fff" stroke="#c2457a" stroke-width="2"/>
+        <g font-size="17" font-weight="800">
+          <text x="30" y="34" fill="#a52f5f">子宮腔 Cavity ↑</text>
+          <text x="440" y="78" fill="#fff">功能層 Functional</text>
+          <text x="440" y="117" fill="#fff" font-size="14">基底層 Basal</text>
+          <text x="40" y="225" fill="#8e3f7b">子宮肌層 Myometrium（1.5–2.5 cm 平滑肌）</text>
+          <text x="40" y="352" fill="#c2457a">漿膜層 Serosa（腹膜）</text>
+        </g>
+        <text x="30" y="375" font-size="15" fill="#7d7891">▶ 動畫：月經週期中功能層增厚 → 剝落（月經）→ 由基底層再生</text>
+      </svg>
+      <div class="cite">示意圖：本簡報自繪，依 Berek &amp; Novak 15e, Ch. 5（myometrium 1.5–2.5 cm；functional layer shed, basal layer regenerates）</div>
+    </div>
+    <div class="col">
+      <div class="card" style="margin-top:4px"><h3>子宮內膜 Endometrium</h3><p>柱狀上皮＋腺體＋特殊基質。<b>功能層</b>每個月隨荷爾蒙增厚、剝落；<b>基底層</b>負責再生。</p></div>
+      <div class="card" style="margin-top:14px"><h3>子宮肌層 Myometrium</h3><p>交錯的平滑肌，生產時強力收縮。</p></div>
+      <div class="card" style="margin-top:14px"><h3>漿膜 Serosa / Perimetrium</h3><p>覆蓋子宮的腹膜（第一堂的「床單」）。</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。「傾 version」＝子宮與陰道的角度；「屈 flexion」＝子宮體與子宮頸的角度（Berek 15e）。</p></aside>
+</section>
+
+<section class="slide dark divider" data-lecture="2">
+  <div class="kicker">Part C</div>
+  <h2>輸卵管・卵巢・受精<br><span class="en">Where life begins — and where it can go wrong</span></h2>
+  
+  <div class="num">C</div>
+</section>
+
+<section class="slide" data-lecture="2" id="tube">
+  <div class="row" style="height:100%">
+    <div class="col" style="display:flex;flex-direction:column;justify-content:center">
+      <div id="tube-svg" style="height:520px"></div>
+      <div class="cite">示意圖：本簡報自繪，分段依 Berek &amp; Novak 15e, Ch. 5（tube length 7–12 cm）</div>
+    </div>
+    <div style="width:560px">
+      <div class="kicker">輸卵管四段 · Four segments</div>
+      <h2 style="font-size:40px">從子宮往外：細 → 粗 → 喇叭口</h2>
+      <div class="btns mt">
+        <button class="btn" data-seg="interstitial">間質部</button>
+        <button class="btn" data-seg="isthmus">峽部</button>
+        <button class="btn" data-seg="ampulla">壺腹部</button>
+        <button class="btn" data-seg="infund">漏斗部・繖部</button>
+        <button class="btn" data-seg="ovary">卵巢</button>
+      </div>
+      <div class="info-panel mt" id="tube-info"><p class="lead">輸卵管長 7–12 cm，內面是<b>有纖毛的柱狀上皮</b>，加上平滑肌蠕動，把卵子與胚胎往子宮送。</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。卵母細胞數量（Berek 15e, Fig. 7.10）：胚胎 20 週約 6–7 百萬 → 出生 1–2 百萬 → 青春期約 30 萬 → 停經時幾乎耗盡。一生真正排卵的只有約 400–500 顆。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2" id="journey">
+  <div class="row" style="height:100%">
+    <div class="col" style="display:flex;flex-direction:column;justify-content:center">
+      <div id="journey-svg" style="height:560px"></div>
+      <div class="mt" style="padding:0 30px"><div class="range-lbl"><span>Day 0 排卵</span><span>Day 4</span><span>Day 6–7 著床</span></div>
+        <input type="range" id="journey-range" min="0" max="1000" value="0"></div>
+      <div class="cite">動畫示意：本簡報自繪。時間軸依 StatPearls：<i>Embryology, Fertilization</i>（NBK542186）、<i>Embryology, Week 1</i>（NBK554562）。</div>
+    </div>
+    <div style="width:520px">
+      <div class="kicker">排卵與受精 · The journey</div>
+      <h2 style="font-size:40px">一個胚胎的 7 天旅程</h2>
+      <div class="btns mt"><button class="btn on" id="journey-play">▶ 播放</button><button class="btn" id="journey-ect">顯示子宮外孕位置</button></div>
+      <div class="info-panel mt" id="journey-info"></div>
+    </div>
+  </div>
+  <aside class="notes"><p>4 分鐘。關鍵：受精通常發生在<b>壺腹部</b>；胚胎大約第 4 天以桑椹胚（16–32 細胞）進入子宮腔，第 5 天左右成為囊胚，約第 6–7 天開始著床（常在子宮體後壁、靠近子宮底）。如果在輸卵管被「卡住」（例如發炎後纖毛受損、沾黏）→ 就在輸卵管著床＝子宮外孕。</p></aside>
+</section>
+
+<section class="slide dark divider" data-lecture="2">
+  <div class="kicker">Part D</div>
+  <h2>子宮頸<br><span class="en">Cervix · Transformation zone · Screening · Procedures</span></h2>
+  
+  <div class="num">D</div>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="row" style="height:100%">
+    <figure style="width:700px"><div class="figbox" style="height:520px"><img decoding="async" data-src="img/f19-3_endocervix.png" alt="cervix diagram"></div>
+      <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 19.3 Diagram of the cervix and the endocervix.</div></figure>
+    <div class="col">
+      <div class="kicker">子宮頸解剖 · Cervix</div>
+      <h2 style="font-size:40px">外面、裡面，兩種表皮</h2>
+      <div class="card mt" style="border-left:8px solid #e9a6b8"><h3>外子宮頸 Ectocervix</h3><p>突入陰道的部分，表面是<b>複層鱗狀上皮</b>。</p></div>
+      <div class="card mt" style="border-left:8px solid #b8324f"><h3>子宮頸管 Endocervical canal</h3><p>長約 2–3 cm，內面是會分泌黏液的<b>單層柱狀上皮</b>。</p></div>
+      <div class="card mt"><h3>兩個門</h3><p><b>外口</b> External os：開向陰道<br><b>內口</b> Internal os：通往子宮腔</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>2 分鐘。圖中的 Nabothian cyst（納氏囊腫）是化生上皮蓋住腺體開口後形成的小囊，常見且良性。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2" id="tz">
+  <div class="row" style="height:100%">
+    <div style="width:560px">
+      <div class="kicker">轉化區 · Transformation zone</div>
+      <h2 style="font-size:40px">上皮的交界線會「移動」</h2>
+      <p style="font-size:22px">兩種上皮的交界＝<b>鱗狀柱狀交界</b>（SCJ, squamocolumnar junction）。它會隨荷爾蒙與年齡移動。</p>
+      <div class="mt"><div class="range-lbl"><span>新生兒</span><span>青春期</span><span>生育期</span><span>停經後</span></div>
+        <input type="range" id="tz-range" min="0" max="3" step="1" value="2"></div>
+      <div class="info-panel mt" id="tz-info"></div>
+    </div>
+    <div class="col">
+      <div class="row" style="gap:20px;height:100%">
+        <div class="col" style="display:flex;flex-direction:column;align-items:center;justify-content:center">
+          <svg viewBox="0 0 420 420" width="420" id="tz-svg"></svg>
+          <div class="cite">動畫示意：從陰道往上看子宮頸（本簡報自繪）</div>
+        </div>
+        <div style="width:340px;display:flex;flex-direction:column;justify-content:center">
+          <div id="tz-crop" style="width:340px;height:330px;border-radius:16px;border:1px solid var(--line);background:#fff url('img/f19-4_tz_life.png') no-repeat;background-size:200% 200%;transition:background-position .5s"></div>
+          <div class="cite">Berek &amp; Novak's Gynecology 15e, Fig. 19.4 Locations of the transformation zone and SCJ during a woman's lifetime（裁切單格）.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p>4 分鐘。Berek 15e：幼兒期、懷孕或口服避孕藥時，柱狀上皮可外翻到外子宮頸（eversion/ectopy）；停經後轉化區通常完全退入子宮頸管內。轉化區是 HPV 最容易造成鱗狀病變的地方——所以抹片一定要刷到這裡。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="row" style="height:100%">
+    <div class="col">
+      <div class="kicker">HPV → CIN → 癌</div>
+      <h2 style="font-size:40px">從感染到病變，通常要好幾年</h2>
+      <figure class="mt"><div class="figbox" style="height:260px"><img decoding="async" data-src="img/f19-1_cin.png" alt="CIN"></div>
+        <div class="cite">Berek &amp; Novak 15e, Fig. 19.1 Cervical intraepithelial neoplasia compared with normal epithelium.</div></figure>
+      <div class="steps mt">
+        <div class="step"><div class="n" style="background:#2f9e6a">1</div><h4>HPV 感染</h4><p>多數在 1–2 年內被免疫清除</p></div>
+        <div class="step"><div class="n" style="background:#c99434">2</div><h4>持續感染</h4><p>高危險型（如 16、18 型）</p></div>
+        <div class="step"><div class="n" style="background:#e0603f">3</div><h4>CIN 1→2→3</h4><p>異常細胞從底層往上長</p></div>
+        <div class="step"><div class="n" style="background:#d0463a">4</div><h4>侵襲癌</h4><p>突破基底膜</p></div>
+      </div>
+    </div>
+    <figure style="width:520px"><div class="figbox" style="height:420px;background:#000"><img decoding="async" data-src="img/f19-10_colpo.png" alt="colposcopy"></div>
+      <div class="cite">Berek &amp; Novak 15e, Fig. 19.10 HPV / CIN 2 presenting as a white lesion（陰道鏡、塗醋酸後）.</div>
+      <div class="note-box mt" style="font-size:19px">CIN＝子宮頸上皮內贅瘤。CIN 1 只佔上皮下 1/3；CIN 3 幾乎佔滿全層——但還沒穿過基底膜，所以<b>還不是癌</b>。</div></figure>
+  </div>
+  <aside class="notes"><p>3 分鐘。這段的時間窗正是「篩檢」能發揮作用的原因：在癌化之前找到並處理。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="kicker">子宮頸篩檢 · Screening</div>
+  <h2>抹片看「細胞」，HPV 檢測看「病毒」<span class="en">Pap cytology vs. HPV testing</span></h2>
+  <div class="row mt">
+    <div class="col card"><h3>🧫 子宮頸抹片 Pap smear</h3>
+      <p>用窺陰器看到子宮頸 → 用刮板/刷子<b>旋轉刷取轉化區</b>（外子宮頸＋子宮頸管）的細胞 → 看細胞有沒有異常。</p></div>
+    <div class="col card"><h3>🧬 HPV 檢測</h3>
+      <p>檢測是否感染<b>高危險型 HPV</b>。陰性時，未來數年內發生高度病變的機會很低。</p></div>
+  </div>
+  <div class="card mt" style="border:2px solid var(--gold)">
+    <h3>🇹🇼 台灣國民健康署公費篩檢（114 年起）</h3>
+    <div class="grid3">
+      <div><div class="big-num" style="font-size:44px">25–29 歲</div><p>每 3 年 1 次子宮頸抹片</p></div>
+      <div><div class="big-num" style="font-size:44px">30 歲以上</div><p>建議每 3 年至少 1 次抹片</p></div>
+      <div><div class="big-num" style="font-size:44px">35・45・65 歲</div><p>各 1 次公費 HPV 檢測</p></div>
+    </div>
+  </div>
+  <div class="cite left">資料來源：衛生福利部國民健康署「子宮頸癌防治」https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=614&amp;pid=1125；衛生福利部「114 年起擴大癌症篩檢」https://www.mohw.gov.tw/cp-16-80948-1.html（查詢日期 2026-11-24；授課前請再確認最新公告）。</div>
+  <aside class="notes"><p>3 分鐘。Berek 15e 出版於 2012，其中篩檢間隔與流程已被新指引取代，故此頁採用台灣現行公費政策。醫管連結：公費篩檢的申報、陽性個案追蹤率是重要的品質與公衛指標。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="kicker">異常之後 · After an abnormal result</div>
+  <h2>篩檢異常之後的「臨床處置」</h2>
+  <div class="steps mt2">
+    <div class="step"><div class="n">1</div><h4>篩檢異常</h4><p>抹片異常 或 HPV 陽性</p></div>
+    <div class="step"><div class="n">2</div><h4>陰道鏡</h4><p>Colposcopy：放大鏡＋<b>醋酸</b>，異常處變白</p></div>
+    <div class="step"><div class="n">3</div><h4>切片</h4><p>Punch biopsy：在<b>轉化區</b>最異常處夾一小塊</p></div>
+    <div class="step"><div class="n">4</div><h4>子宮頸管搔刮</h4><p>ECC：轉化區看不到（縮進管內）時</p></div>
+    <div class="step"><div class="n">5</div><h4>處置</h4><p>追蹤 或 <b>錐狀切除</b>（下一頁）</p></div>
+  </div>
+  <div class="row mt2">
+    <figure style="width:520px"><div class="figbox" style="height:300px"><img decoding="async" data-src="img/f19-2_tz.png" alt="TZ"></div>
+      <div class="cite">Berek &amp; Novak 15e, Fig. 19.2 The cervix and the transformation zone.</div></figure>
+    <div class="col note-box clin" style="align-self:center">🔍 陰道鏡的關鍵問題：「<b>整個轉化區看得到嗎？</b>」<br>看得到 → 切片就好判斷；看不到（常見於停經後）→ 需要評估子宮頸管，處置也會不同。</div>
+  </div>
+  <aside class="notes"><p>3 分鐘。實際分流依國內外最新指引（如 ASCCP 2019 風險分流），此處只講解剖邏輯。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2" id="cone">
+  <div class="row" style="height:100%">
+    <div class="col" style="display:flex;flex-direction:column;justify-content:center;align-items:center">
+      <svg viewBox="0 0 640 600" width="720" id="cone-svg"></svg>
+      <div class="cite">動畫示意：本簡報自繪（子宮頸縱切面）</div>
+    </div>
+    <div style="width:560px">
+      <div class="kicker">錐狀切除 · Conization</div>
+      <h2 style="font-size:40px">為什麼切成「圓錐形」？</h2>
+      <div class="btns mt">
+        <button class="btn on" data-cone="young">年輕女性（轉化區在外）</button>
+        <button class="btn" data-cone="old">停經後（轉化區在內）</button>
+      </div>
+      <div class="info-panel mt" id="cone-info"></div>
+      <div class="note-box clin mt" style="font-size:20px">⚠️ 切越深，剩下的子宮頸越短 → 日後懷孕<b>早產</b>風險增加。所以年輕人切得「淺而寬」，停經後切得「窄而深」——形狀由<b>轉化區的位置</b>決定。</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。Berek 15e：LEEP（loop electrosurgical excision procedure）可同時診斷與治療 CIN，併發症少；冷刀錐切 cold-knife conization 為另一選項。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2" id="pipelle">
+  <div class="row" style="height:100%">
+    <div class="col" style="display:flex;flex-direction:column;justify-content:center">
+      <div id="pipelle-svg" style="height:540px"></div>
+      <div class="cite">動畫示意：本簡報自繪（冠狀切面）</div>
+      <figure class="mt"><div class="figbox" style="height:150px"><img decoding="async" data-src="img/f14-19_pipelle.png" alt="Pipelle"></div>
+        <div class="cite">Berek &amp; Novak 15e, Fig. 14.19 Devices used for sampling endometrium. Top: Kevorkian curette; Bottom: Pipelle.</div></figure>
+    </div>
+    <div style="width:540px">
+      <div class="kicker">子宮內膜採樣 · Endometrial sampling</div>
+      <h2 style="font-size:40px">一根細管，穿過兩個門</h2>
+      <div class="btns mt"><button class="btn on" id="pip-play">▶ 播放步驟</button></div>
+      <div class="info-panel mt" id="pip-info"></div>
+      <div class="note-box mgmt mt" style="font-size:20px">🏥 門診即可完成，不需麻醉手術室——比傳統擴張刮除術（D&amp;C）省時省成本。</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。適應症例：停經後出血、異常子宮出血需排除內膜增生或癌。Berek 15e 提及 Novak curette 或 Pipelle 可於門診施行。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="row" style="height:100%;align-items:center">
+    <div class="col">
+      <div class="kicker">隨堂測驗 · Quick quiz</div>
+      <div class="quiz" data-why="停經後轉化區縮進子宮頸管內，從外面看不到——所以抹片刷子要伸進外口，陰道鏡也常看不完整。">
+        <div class="q">為什麼停經後婦女的抹片，刷子要「伸進子宮頸管」？</div>
+        <button class="opt" data-ok>A. 因為轉化區已經縮進管內</button>
+        <button class="opt" data-hint="停經後子宮頸通常變小、萎縮，不是變大。">B. 因為子宮頸變大了</button>
+        <button class="opt" data-hint="抹片採的是子宮頸的細胞，不是子宮內膜。">C. 為了採到子宮內膜</button>
+        <button class="opt" data-hint="停經後子宮頸會萎縮變短，不是變長。">D. 因為子宮頸變長</button>
+        <div class="fb"></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p>2 分鐘。用舉手或 Slido 等即時投票工具皆可。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="kicker">重點回顧 · Summary</div>
+  <h2>第二堂重點回顧 ✅<span class="en">Female reproductive system anatomy — key points</span></h2>
+  <div class="card mt2">
+    <table class="bi" style="font-size:27px">
+      <tr><td style="width:200px"><b>外陰</b></td><td>陰阜、大小陰唇、陰蒂、前庭（尿道口在前、陰道口在後）、處女膜、會陰；<br>巴氏腺在 4、8 點鐘，史氏腺在尿道口兩側</td></tr>
+      <tr><td><b>子宮與附屬器</b></td><td>卵巢在子宮後外側；圓韌帶、闊韌帶、卵巢固有韌帶、骨盆漏斗韌帶</td></tr>
+      <tr><td><b>子宮</b></td><td>子宮底・子宮體・峽部・子宮頸；內膜・肌肉層・漿膜層</td></tr>
+      <tr><td><b>輸卵管與受精</b></td><td>間質部→峽部→壺腹部→漏斗部（繖部）</td></tr>
+      <tr><td><b>子宮頸</b></td><td>鱗狀與柱狀上皮的交界會隨年齡移動＝轉化區；抹片、HPV 檢測、陰道鏡、切片、錐狀切除</td></tr>
+    </table>
+  </div>
+  <aside class="notes"><p>3 分鐘。用這張表把第二堂串起來：從外陰走到卵巢。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="row" style="height:100%">
+    <div class="col">
+      <div class="kicker">兩堂總整理 · Big picture</div>
+      <h2 style="font-size:44px">一張圖，串起所有疾病與檢查</h2>
+      <table class="bi mt" style="font-size:25px">
+        <tr><th>解剖位置</th><th>常見問題 / 檢查</th><th>ICD-10 類別</th></tr>
+        <tr><td><b>巴氏腺</b>（4、8 點）</td><td>囊腫、膿瘍 → 引流／造袋術</td><td>N75</td></tr>
+        <tr><td><b>子宮頸轉化區</b></td><td>HPV、CIN → 抹片、陰道鏡、切片、LEEP</td><td>N87 / D06 / C53</td></tr>
+        <tr><td><b>子宮肌層</b></td><td>肌瘤（黏膜下/肌層內/漿膜下）</td><td>D25.0 / D25.1 / D25.2</td></tr>
+        <tr><td><b>子宮內膜</b></td><td>異常出血 → 內膜採樣</td><td>N93 / N95 等</td></tr>
+        <tr><td><b>輸卵管壺腹部</b></td><td>受精 / 子宮外孕</td><td>O00</td></tr>
+        <tr><td><b>骨盆底支撐</b></td><td>脫垂 → 子宮托、手術</td><td>N81</td></tr>
+      </table>
+      <div class="cite left">ICD-10-CM 類別碼為教學示意；實際編碼請依健保署公告版本與病歷內容判定。</div>
+    </div>
+  </div>
+  <aside class="notes"><p>3 分鐘。把解剖位置、常見問題與 ICD-10 類別串在一起。</p></aside>
+</section>
+
+<section class="slide" data-lecture="2">
+  <div class="kicker">參考資料 · References</div>
+  <h2>參考資料</h2>
+  <ol style="margin-top:24px">
+    <li style="font-size:21px">Berek JS, ed. <i>Berek &amp; Novak's Gynecology</i>. 15th ed. Philadelphia: Lippincott Williams &amp; Wilkins; 2012. Ch. 1 (Initial assessment), Ch. 5 (Anatomy and Embryology, E.R. Sokol), Ch. 7, 14, 19, 20, 27.（本簡報教科書圖片來源，僅供課堂教學使用）</li>
+    <li style="font-size:21px">StatPearls（NCBI Bookshelf）：Embryology, Fertilization（NBK542186）；Embryology, Week 1（NBK554562）.</li>
+    <li style="font-size:21px">DeLancey JO. Anatomic aspects of vaginal eversion after hysterectomy. <i>Am J Obstet Gynecol</i>. 1992;166(6 Pt 1):1717–1724. PMID 1615980.</li>
+    <li style="font-size:21px">衛生福利部國民健康署。子宮頸癌防治。https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=614&amp;pid=1125</li>
+    <li style="font-size:21px">Blausen.com staff. Medical gallery of Blausen Medical 2014. <i>WikiJournal of Medicine</i>. 2014;1(2). doi:10.15347/wjm/2014.010（骨盆骨骼分色參考，CC BY 3.0）</li>
+  </ol>
+  <p class="small" style="color:var(--ink-3)">標示「本簡報自繪」之示意圖與 3D 模型，為依上述文獻之解剖描述重新繪製的教學示意，非等比例。塑膠鴨嘴照片由講師提供。</p>
+</section>
+
+<section class="slide dark divider" data-lecture="2">
+  <div class="kicker">Thank you</div>
+  <h2>謝謝聆聽<br><span class="en">Questions &amp; discussion</span></h2>
+  <p class="lead">記得：一個盆、三個房間、三層地板——<br>以及一條從外陰走到卵巢的旅程。</p>
+  
+  <div class="num">Q&amp;A</div>
+</section>
+
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="deck.js?v=4"></script>
+<script src="app.js?v=4"></script>
+<script src="app2.js?v=4"></script>
+<script src="three-scenes.js?v=4"></script>
+</body>
+</html>
