@@ -1,0 +1,15 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 860 620" width="860" height="620" xmlns="http://www.w3.org/2000/svg" class="dg pa" font-family="Microsoft JhengHei, 'Noto Sans TC', sans-serif">
+    <path d="M70,90 Q220,-40 370,90 Q410,240 310,330 L260,380 L180,380 L130,330 Q30,240 70,90 Z" fill="#f1b6cd" stroke="#c2457a" stroke-width="5"/>
+    <path d="M92,100 Q220,-10 348,100 Q380,230 296,312 L246,358 L194,358 L144,312 Q60,230 92,100 Z" fill="#fdf1f4"/>
+    <ellipse cx="220" cy="170" rx="70" ry="90" fill="#f3d9c8" stroke="#b9765a" stroke-width="3"/><circle cx="220" cy="110" r="38" fill="#f3d9c8" stroke="#b9765a" stroke-width="3"/>
+    <path d="M140,300 Q220,390 300,300 L282,290 Q220,350 158,290 Z" fill="#8e1b2c" opacity=".85"/><path d="M212,420 q-4,20 0,34 M228,420 q4,22 0,40" stroke="#c0392b" stroke-width="4" fill="none"/>
+    <rect x="194" y="378" width="52" height="40" fill="#f6cfe0" stroke="#c2457a" stroke-width="3"/>
+    <text x="220" y="460" text-anchor="middle" font-size="28" font-weight="700" fill="#1f1b2d">前置胎盤</text><text x="220" y="486" text-anchor="middle" font-size="18" font-weight="500" fill="#7d7891">Placenta previa</text>
+    <text x="220" y="528" text-anchor="middle" font-size="24" font-weight="800" fill="#c0392b">無痛、鮮紅色出血</text><text x="220" y="562" text-anchor="middle" font-size="24" font-weight="500" fill="#4a4560">胎盤蓋住子宮頸內口</text><text x="220" y="596" text-anchor="middle" font-size="24" font-weight="500" fill="#4a4560">禁止內診 → 安排剖腹產</text>
+    <path d="M490,90 Q640,-40 790,90 Q830,240 730,330 L680,380 L600,380 L550,330 Q450,240 490,90 Z" fill="#f1b6cd" stroke="#c2457a" stroke-width="5"/>
+    <path d="M512,100 Q640,-10 768,100 Q800,230 716,312 L666,358 L614,358 L564,312 Q480,230 512,100 Z" fill="#fdf1f4"/>
+    <ellipse cx="640" cy="170" rx="70" ry="90" fill="#f3d9c8" stroke="#b9765a" stroke-width="3"/><circle cx="640" cy="110" r="38" fill="#f3d9c8" stroke="#b9765a" stroke-width="3"/>
+    <path d="M708,40 Q790,100 796,190 L776,192 Q770,110 700,58 Z" fill="#8e1b2c" opacity=".85"/><path d="M770,70 Q800,130 800,200 Q790,140 760,80 Z" fill="#3d0a14" opacity=".8"/><text x="812" y="40" text-anchor="start" font-size="18" font-weight="700" fill="#8e1b2c">血塊</text>
+    <rect x="614" y="378" width="52" height="40" fill="#f6cfe0" stroke="#c2457a" stroke-width="3"/>
+    <text x="640" y="460" text-anchor="middle" font-size="28" font-weight="700" fill="#1f1b2d">胎盤早期剝離</text><text x="640" y="486" text-anchor="middle" font-size="18" font-weight="500" fill="#7d7891">Placental abruption</text>
+    <text x="640" y="528" text-anchor="middle" font-size="24" font-weight="800" fill="#c0392b">腹痛、子宮硬、壓痛</text><text x="640" y="562" text-anchor="middle" font-size="24" font-weight="500" fill="#4a4560">出血可能藏在裡面</text><text x="640" y="596" text-anchor="middle" font-size="24" font-weight="500" fill="#4a4560">胎兒窘迫、凝血異常</text></svg>

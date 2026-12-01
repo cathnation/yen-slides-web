@@ -1,0 +1,48 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-160 0 1120 510" width="1120" height="510" xmlns="http://www.w3.org/2000/svg" class="dg anat" font-family="Microsoft JhengHei, 'Noto Sans TC', sans-serif"><defs><filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#5e8a74" flood-opacity=".9"/></filter></defs>
+   <g >
+    <g opacity="0.22" ><path d="M318,168 C292,180 266,194 236,198" stroke="#c9a46a" stroke-width="6" fill="none"/>
+    <ellipse cx="206" cy="202" rx="40" ry="24" fill="#f3e1c0" stroke="#b58a3c" stroke-width="3"/>
+    <circle cx="192" cy="198" r="5" fill="#fff8ea" stroke="#b58a3c" stroke-width="1.2"/><circle cx="214" cy="208" r="4" fill="#fff8ea" stroke="#b58a3c" stroke-width="1.2"/><circle cx="222" cy="194" r="3.5" fill="#fff8ea" stroke="#b58a3c" stroke-width="1.2"/></g>
+    <g opacity="0.22" >
+     <path d="M316,122 C296,116 276,114 256,116" stroke="#c2457a" stroke-width="9" fill="none" stroke-linecap="round"/>
+     <path d="M256,116 C216,116 178,120 150,140" stroke="#c2457a" stroke-width="18" fill="none" stroke-linecap="round"/>
+     <path d="M150,140 C138,152 130,162 127,172" stroke="#c2457a" stroke-width="24" fill="none" stroke-linecap="round"/>
+     <g><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(-80 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(-52 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(-24 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(4 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(32 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(60 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/></g></g></g><g transform="translate(800,0) scale(-1,1)">
+    <g opacity="0.22" ><path d="M318,168 C292,180 266,194 236,198" stroke="#c9a46a" stroke-width="6" fill="none"/>
+    <ellipse cx="206" cy="202" rx="40" ry="24" fill="#f3e1c0" stroke="#b58a3c" stroke-width="3"/>
+    <circle cx="192" cy="198" r="5" fill="#fff8ea" stroke="#b58a3c" stroke-width="1.2"/><circle cx="214" cy="208" r="4" fill="#fff8ea" stroke="#b58a3c" stroke-width="1.2"/><circle cx="222" cy="194" r="3.5" fill="#fff8ea" stroke="#b58a3c" stroke-width="1.2"/></g>
+    <g opacity="0.22" >
+     <path d="M316,122 C296,116 276,114 256,116" stroke="#c2457a" stroke-width="9" fill="none" stroke-linecap="round"/>
+     <path d="M256,116 C216,116 178,120 150,140" stroke="#c2457a" stroke-width="18" fill="none" stroke-linecap="round"/>
+     <path d="M150,140 C138,152 130,162 127,172" stroke="#c2457a" stroke-width="24" fill="none" stroke-linecap="round"/>
+     <g><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(-80 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(-52 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(-24 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(4 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(32 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/><ellipse cx="124" cy="196" rx="7.5" ry="16" transform="rotate(60 126 178)" fill="#f6cfe0" stroke="#c2457a" stroke-width="2.5"/></g></g></g>
+   <g opacity="0.22" ><path d="M340,456 C350,500 450,500 460,456 C440,470 360,470 340,456 Z" fill="#f2c9b3" stroke="#b9765a" stroke-width="3"/>
+     <path d="M356,458 C366,486 434,486 444,458" fill="none" stroke="#b9765a" stroke-width="2.5"/></g>
+   <g opacity="0.22" ><path d="M368,366 L432,366 L450,456 L350,456 Z" fill="#f6cfe0" stroke="#c2457a" stroke-width="3"/></g>
+   <g opacity="1">
+    <g opacity="1" filter="url(#glow)">
+     <path d="M312,118 Q400,70 488,118 Q522,170 486,228 Q460,262 434,282 L430,372 Q400,386 370,372 L366,282 Q340,262 314,228 Q278,170 312,118 Z" fill="#f1b6cd" stroke="#5e8a74" stroke-width="6" opacity="1"/></g>
+    <path d="M330,136 Q400,118 470,136 L414,262 L386,262 Z" fill="#e2789e" stroke="#5e8a74" stroke-width="4" filter="url(#glow)"/>
+    <path d="M346,144 Q400,132 454,144 L408,254 L392,254 Z" fill="#fbe7ef"/>
+    <path d="M392,262 Q384,318 396,372 L404,372 Q416,318 408,262 Z" fill="#fbe7ef" stroke="#a52f5f" stroke-width="1.5"/>
+    
+   </g>
+   <path d="M430,150 C440,170 438,196 424,204 C410,198 412,176 430,150 Z" fill="#d6467a" stroke="#a52f5f" stroke-width="2"/><path d="M398,352 C392,372 388,392 400,402 C412,394 408,372 402,352 Z" fill="#d6467a" stroke="#a52f5f" stroke-width="2"/><circle cx="372" cy="176" r="22" fill="#e9dcc3" stroke="#8a6d3b" stroke-width="3"/><circle cx="474" cy="182" r="21" fill="#e9dcc3" stroke="#8a6d3b" stroke-width="3"/><circle cx="322" cy="104" r="26" fill="#e9dcc3" stroke="#8a6d3b" stroke-width="3"/><path d="M482,112 C496,92 508,80 522,70" stroke="#8a6d3b" stroke-width="6" fill="none"/><circle cx="534" cy="58" r="22" fill="#e9dcc3" stroke="#8a6d3b" stroke-width="3"/><g><line x1="430" y1="180" x2="660" y2="150" stroke="#5e8a74" stroke-width="1.5"/>
+  <circle cx="430" cy="180" r="3.5" fill="#5e8a74"/>
+  <text x="666" y="148" text-anchor="start" font-size="23" font-weight="700" fill="#5e8a74">內膜息肉</text>
+  <text x="666" y="169" text-anchor="start" font-size="16" font-weight="500" fill="#7d7891">Endometrial polyp</text></g><g><line x1="372" y1="176" x2="150" y2="250" stroke="#5e8a74" stroke-width="1.5"/>
+  <circle cx="372" cy="176" r="3.5" fill="#5e8a74"/>
+  <text x="144" y="248" text-anchor="end" font-size="23" font-weight="700" fill="#5e8a74">黏膜下肌瘤</text>
+  <text x="144" y="269" text-anchor="end" font-size="16" font-weight="500" fill="#7d7891">Submucosal</text></g><g><line x1="486" y1="182" x2="660" y2="230" stroke="#5e8a74" stroke-width="1.5"/>
+  <circle cx="486" cy="182" r="3.5" fill="#5e8a74"/>
+  <text x="666" y="228" text-anchor="start" font-size="23" font-weight="700" fill="#5e8a74">肌層內肌瘤</text>
+  <text x="666" y="249" text-anchor="start" font-size="16" font-weight="500" fill="#7d7891">Intramural</text></g><g><line x1="300" y1="100" x2="150" y2="60" stroke="#5e8a74" stroke-width="1.5"/>
+  <circle cx="300" cy="100" r="3.5" fill="#5e8a74"/>
+  <text x="144" y="58" text-anchor="end" font-size="23" font-weight="700" fill="#5e8a74">漿膜下肌瘤</text>
+  <text x="144" y="79" text-anchor="end" font-size="16" font-weight="500" fill="#7d7891">Subserosal</text></g><g><line x1="552" y1="58" x2="660" y2="60" stroke="#5e8a74" stroke-width="1.5"/>
+  <circle cx="552" cy="58" r="3.5" fill="#5e8a74"/>
+  <text x="666" y="58" text-anchor="start" font-size="23" font-weight="700" fill="#5e8a74">有蒂肌瘤</text>
+  <text x="666" y="79" text-anchor="start" font-size="16" font-weight="500" fill="#7d7891">Pedunculated</text></g><g><line x1="402" y1="398" x2="660" y2="400" stroke="#5e8a74" stroke-width="1.5"/>
+  <circle cx="402" cy="398" r="3.5" fill="#5e8a74"/>
+  <text x="666" y="398" text-anchor="start" font-size="23" font-weight="700" fill="#5e8a74">子宮頸息肉</text>
+  <text x="666" y="419" text-anchor="start" font-size="16" font-weight="500" fill="#7d7891">Cervical polyp</text></g></svg>
