@@ -119,3 +119,13 @@ ol.refs li{font-size:17px;margin:4px 0}
 .quizs .q{font-size:1.2em;font-weight:700;margin-bottom:8px;line-height:1.4}
 .quizs .opt{font:500 1em var(--sans);padding:14px 22px;border-radius:16px;border:2px solid var(--line);background:#fff;color:var(--ink)}
 .fig{min-height:280px}.figs .fig{min-height:200px}.figs.vert .fig{min-height:180px}.fig.fixed,.figs.fixed .fig{min-height:0}
+
+/* disease cartoon badge (AI illustration, OpenAI Codex) — top-right of each disease slide */
+.slide .toon{position:absolute;top:30px;right:52px;width:150px;margin:0;z-index:5;cursor:zoom-in;text-align:center}
+.slide .toon img{width:150px;height:150px;border-radius:50%;object-fit:cover;display:block;background:#fbf6ee;
+  box-shadow:0 0 0 5px #fff,0 0 0 7px var(--pc),0 10px 24px rgba(40,20,50,.16);transition:transform .25s}
+.slide .toon:hover img{transform:rotate(-4deg) scale(1.04)}
+.slide .toon figcaption{font-size:13px;color:var(--ink-3);margin-top:9px;letter-spacing:.06em}
+.slide.has-toon > .kicker,.slide.has-toon > h2{padding-right:190px}
+.slide .toon.big{position:absolute;inset:0;width:auto;z-index:50;background:rgba(251,247,240,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:zoom-out}
+.slide .toon.big img{width:640px;height:640px;transform:none}

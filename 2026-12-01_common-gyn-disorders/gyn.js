@@ -18,3 +18,9 @@
   window.addEventListener('load', fitAll);
   window.gynFit = fitAll;
 })();
+
+/* cartoon badge: click to enlarge / click again to close (does not change slide) */
+document.addEventListener('click', e => {
+  const t = e.target.closest('.toon'); if (!t) return;
+  e.stopPropagation(); t.classList.toggle('big');
+}, true);
