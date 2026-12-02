@@ -150,27 +150,34 @@ footer p{margin:4px 0}
 </div></footer>
 
 <script>
-/* 新增投影片：在這裡加一筆，並把封面截圖放到 thumbs/<folder>.jpg */
-const DECKS = [
+/* 投影片清單（publish-slides skill 會自動更新 DECKS-START…DECKS-END 之間的 JSON；封面截圖在 thumbs/<folder>.jpg） */
+const DECKS = /*DECKS-START*/[
   {
-    folder: '2026-12-01_common-gyn-disorders',
-    date: '2026-12-01',
-    title: '婦產科常見疾病與臨床樣貌',
-    en: 'Common Gynecological Disorders and Clinical Manifestations',
-    desc: '從正常月經出發，依序介紹良性疾病、婦科急症與婦癌；四大部分、約 100 分鐘，搭配課前與課後小測驗。',
-    tags: ['婦科疾病', '急症', '婦癌'],
-    pages: 80
+    "folder": "2026-12-01_common-gyn-disorders",
+    "date": "2026-12-01",
+    "title": "婦產科常見疾病與臨床樣貌",
+    "en": "Common Gynecological Disorders and Clinical Manifestations",
+    "desc": "從正常月經出發，依序介紹良性疾病、婦科急症與婦癌；四大部分、約 100 分鐘，搭配課前與課後小測驗。",
+    "tags": [
+      "婦科疾病",
+      "急症",
+      "婦癌"
+    ],
+    "pages": 80
   },
   {
-    folder: '2026-11-25_female-pelvis-reproductive-anatomy',
-    date: '2026-11-25',
-    title: '女性骨盆腔與生殖系統解剖學',
-    en: 'Female Pelvis and Reproductive System Anatomy',
-    desc: '骨盆、骨盆底與女性生殖器官，建立一張腦中的立體地圖；兩堂課，含 3D 互動模型。',
-    tags: ['解剖學', '3D 模型'],
-    pages: 57
+    "folder": "2026-11-25_female-pelvis-reproductive-anatomy",
+    "date": "2026-11-25",
+    "title": "女性骨盆腔與生殖系統解剖學",
+    "en": "Female Pelvis and Reproductive System Anatomy",
+    "desc": "骨盆、骨盆底與女性生殖器官，建立一張腦中的立體地圖；兩堂課，含 3D 互動模型。",
+    "tags": [
+      "解剖學",
+      "3D 模型"
+    ],
+    "pages": 57
   }
-];
+]/*DECKS-END*/;
 
 const MONTH_EN = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
