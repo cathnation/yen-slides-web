@@ -431,6 +431,73 @@ main{padding-bottom:80px}
 @media(max-width:400px){.vb{padding:7px 9px;font-size:12.5px}.swc{gap:4px}.sw{width:28px;height:28px}}
 :root[data-view="story"] .gi{display:flex;align-items:center;justify-content:center}:root[data-view="story"] .gi img{object-fit:contain;height:auto;max-height:100%}
 :root[data-view="story"] .gi{background:var(--bg)}
+
+/* ch11 產科數值對照表 */
+.bio-calc{margin:6px 0 22px;padding:16px 18px 12px;background:var(--wash);border:1px solid var(--hair);border-top:2px solid var(--c);border-radius:var(--gr,0)}
+.bio-row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end;margin-bottom:12px}
+.bio-f{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:700;color:var(--ink3);letter-spacing:.03em;position:relative}
+.bio-f input{width:6.2em;font:600 18px/1.2 "Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 26px 7px 9px;-moz-appearance:textfield}
+.bio-f input::-webkit-inner-spin-button,.bio-f input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.bio-f input:focus{outline:2px solid var(--c);outline-offset:1px;border-color:var(--c)}
+.bio-f input::placeholder{color:var(--line);font-weight:500}
+.bio-f i{position:absolute;right:8px;bottom:9px;font-style:normal;font-size:12px;color:var(--ink3);pointer-events:none}
+.bio-g .bio-f input{width:4.6em}
+.bio-ga{font-size:15px;color:var(--ink2);padding-bottom:9px;min-width:8em}
+.bio-ga b{font-family:"Noto Serif TC",serif;font-size:22px;color:var(--c)}
+.bio-btns{margin-left:auto;display:flex;gap:14px;padding-bottom:4px}
+.bio-btns .tl,.bio-sex .tl{color:var(--c)}
+.bio-sex{display:flex;align-items:center;gap:10px;padding-bottom:4px;font-size:13px;font-weight:700;color:var(--ink3)}
+.bio-sex .tl{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 12px;min-height:32px;color:var(--ink2)}
+.bio-sex .tl[aria-checked="true"]{background:var(--c);border-color:var(--c);color:var(--bg)}
+.bio-note{margin:0;font-size:12.5px;line-height:1.6;color:var(--ink3)}
+/* results inside dd (and grid card copies) */
+.bio-r{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.bio-r:empty{display:none}
+.bio-v,.bio-x{display:inline-block;font-size:14px;font-weight:600;line-height:1.4;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--p2) 13%,transparent);color:var(--p2)}
+.bio-v b{font-size:16px}
+.bio-v.s1,.bio-x.s1{background:color-mix(in srgb,var(--p3) 16%,transparent);color:var(--p3)}
+.bio-v.s2,.bio-x.s2{background:color-mix(in srgb,var(--coral) 15%,transparent);color:var(--coral)}
+.bio-v.s-1{background:var(--bg2);color:var(--ink3)}
+/* chart */
+.bio-chart svg{display:block;width:100%;height:auto;margin:2px 0 10px;font:12px "Noto Sans TC",system-ui,sans-serif;fill:var(--ink3)}
+.bio-chart .bg{stroke:var(--hair);stroke-width:1}
+.bio-chart .band{fill:var(--c);opacity:.10;stroke:none}
+.bio-chart path{fill:none}
+.bio-chart .mid{stroke:var(--c);stroke-width:2.6}
+.bio-chart .ex{stroke:var(--c);stroke-width:1.6;stroke-dasharray:6 4}
+.bio-chart .t10{stroke:var(--c);stroke-width:1;opacity:.45}
+.bio-chart .lt{font-weight:700;fill:var(--c)}
+.bio-chart .now{stroke:var(--ink3);stroke-width:1;stroke-dasharray:2 3}
+.bio-chart .cut{stroke:var(--coral);stroke-width:1.2;stroke-dasharray:3 3}
+.bio-chart .cutt{fill:var(--coral);font-weight:700}
+.bio-chart .dot{stroke:var(--bg);stroke-width:3;fill:var(--p2)}
+.bio-chart .dot.s1{fill:var(--p3)}.bio-chart .dot.s2{fill:var(--coral)}
+.bio-chart .dl{font-weight:700;font-size:14px;fill:var(--ink);paint-order:stroke;stroke:var(--wash);stroke-width:4px}
+.bio-chart .ax{font-size:11px}
+@media (prefers-reduced-motion:no-preference){.bio-chart .dot{animation:bioPop .45s cubic-bezier(.2,1.6,.4,1)}}
+@keyframes bioPop{from{r:0}}
+/* week table */
+.bio-tab{max-height:300px;overflow:auto;margin-top:8px;border:1px solid var(--hair);background:var(--bg);overscroll-behavior:contain}
+.bio-tab .bio-t{display:table;width:100%!important;margin:0;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;text-align:right}
+.bio-t th,.bio-t td{padding:4px 10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+.bio-t thead th{position:sticky;top:0;background:var(--bg2);color:var(--ink2);font-size:12.5px;z-index:1}
+.bio-t tbody th{text-align:center;color:var(--ink3);font-weight:700}
+.bio-t .m{font-weight:700;color:var(--c)}
+.bio-t tr.cur td,.bio-t tr.cur th{background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--ink)}
+.bio-sub{margin-top:14px!important;font-weight:700;color:var(--c)}
+/* grid/story copies & dialog */
+.gc .bio-r{margin-top:8px}
+.gc .bio-v{font-size:13px}
+#gdlg .bio-chart svg{max-width:720px}
+@media(max-width:640px){
+ .bio-calc{padding:14px 12px 10px}
+ .bio-row{gap:10px}
+ .bio-f input{width:5.4em;font-size:17px}
+ .bio-btns{margin-left:0;width:100%}
+ .bio-chart svg{font-size:15px}
+ .bio-chart .dl{font-size:17px}
+}
+#gdlg .bio-chart,#gdlg .bio-tab,.gv .bio-chart,.gv .bio-tab,.gv .bio-sub,#gdlg .bio-sub{--c:var(--p3)}
 </style>
 </head>
 <body>
@@ -441,7 +508,7 @@ main{padding-bottom:80px}
     <span class="hits" id="hits"></span>
   </div>
   <nav class="wrap chips" id="chips" aria-label="章節">
-    <a data-to="wk" role="link" tabindex="0"><span>◎</span>週數快查</a><a data-to="ch1" role="link" tabindex="0"><span>1</span>第一次產檢</a><a data-to="ch2" role="link" tabindex="0"><span>2</span>首診 Q&amp;A・營養</a><a data-to="ch3" role="link" tabindex="0"><span>3</span>14 次產檢</a><a data-to="ch4" role="link" tabindex="0"><span>4</span>第一孕期</a><a data-to="ch5" role="link" tabindex="0"><span>5</span>第二孕期</a><a data-to="ch6" role="link" tabindex="0"><span>6</span>第三孕期</a><a data-to="ch7" role="link" tabindex="0"><span>7</span>疫苗</a><a data-to="ch8" role="link" tabindex="0"><span>8</span>每週指南</a><a data-to="ch9" role="link" tabindex="0"><span>9</span>院所比價</a><a data-to="ch10" role="link" tabindex="0"><span>10</span>補助</a><a data-to="refs" role="link" tabindex="0">出處</a>
+    <a data-to="wk" role="link" tabindex="0"><span>◎</span>週數快查</a><a data-to="ch1" role="link" tabindex="0"><span>1</span>第一次產檢</a><a data-to="ch2" role="link" tabindex="0"><span>2</span>首診 Q&amp;A・營養</a><a data-to="ch3" role="link" tabindex="0"><span>3</span>14 次產檢</a><a data-to="ch4" role="link" tabindex="0"><span>4</span>第一孕期</a><a data-to="ch5" role="link" tabindex="0"><span>5</span>第二孕期</a><a data-to="ch6" role="link" tabindex="0"><span>6</span>第三孕期</a><a data-to="ch7" role="link" tabindex="0"><span>7</span>疫苗</a><a data-to="ch8" role="link" tabindex="0"><span>8</span>每週指南</a><a data-to="ch9" role="link" tabindex="0"><span>9</span>院所比價</a><a data-to="ch10" role="link" tabindex="0"><span>10</span>補助</a><a data-to="ch11" role="link" tabindex="0"><span>11</span>數值對照</a><a data-to="refs" role="link" tabindex="0">出處</a>
   </nav>
 </div>
 
@@ -901,6 +968,24 @@ main{padding-bottom:80px}
 <p class="src"><b>出處</b>　三總王晨宇醫師〈產前遺傳診斷檢查補助升級〉（Mombaby，2026-09-15）；大 V 生活〈2026 懷孕補助懶人包〉（2026-09-12 更新）；國健署孕產兒關懷網站。補助會變動，請以國健署及各縣市衛生局最新公告為準。</p>
 </div></div></section>
 
+<section class="ch c3" id="ch11"><div class="spread">
+<div class="plate"><div class="num">11</div><h2>數值<span>對照表</span></h2><p class="meta">BPD・HC・AC・FL・EFW・子宮頸・臍動脈</p>
+<figure><img src="img/ch11.webp" alt="捲尺環繞生長中的葫蘆" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<p class="lede">輸入孕週與量測值，每一項會顯示胎兒落在第幾百分位；按「＋」看 3rd／50th／97th 曲線（胎兒標成圓點）和逐週對照表。</p>
+<div class="bio-calc" id="bio" aria-label="產科數值計算"></div>
+<dl class="facts">
+<div><dt>BPD<small>雙頂徑</small></dt><dd>頭部橫切面，外緣到內緣<span class="bio-r" data-k="bpd"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：BPD"></button><div class="deep" hidden><div class="bio-chart" data-k="bpd"></div><p><b>量法</b>　視丘與透明中隔腔平面，頭骨左右對稱；卡尺放在近端顱骨外緣到遠端顱骨內緣（outer–inner）。頭形偏長（dolichocephaly）時 BPD 會低估，改看 HC。</p><div class="bio-tab" data-k="bpd"></div></div></div>
+<div><dt>HC<small>頭圍</small></dt><dd>同 BPD 平面，橢圓描邊<span class="bio-r" data-k="hc"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：HC"></button><div class="deep" hidden><div class="bio-chart" data-k="hc"></div><p><b>量法</b>　與 BPD 同一平面，橢圓貼顱骨外緣。HC &lt;P3 要想到小頭症、胎兒生長遲滯；&gt;P97 想到水腦、巨頭或大於週數。</p><div class="bio-tab" data-k="hc"></div></div></div>
+<div><dt>AC<small>腹圍</small></dt><dd>胃泡＋臍靜脈（肝內段）平面<span class="bio-r" data-k="ac"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：AC"></button><div class="deep" hidden><div class="bio-chart" data-k="ac"></div><p><b>量法</b>　腹部橫切面要圓、看到胃泡與臍靜脈 J 形段，不要看到腎臟；橢圓貼皮膚外緣。AC 是預估體重裡最敏感的一項，AC &lt;P10 合併 Doppler 異常要想到胎兒生長遲滯（FGR）。</p><div class="bio-tab" data-k="ac"></div></div></div>
+<div><dt>FL<small>股骨長</small></dt><dd>骨幹兩端，不含骨骺<span class="bio-r" data-k="fl"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：FL"></button><div class="deep" hidden><div class="bio-chart" data-k="fl"></div><p><b>量法</b>　股骨盡量與音束垂直，量骨化骨幹的兩端，不含遠端骨骺與「股骨尖刺」。FL 偏短可能是體質，也可能是骨骼發育不良或唐氏症的軟指標之一。</p><div class="bio-tab" data-k="fl"></div></div></div>
+<div><dt>預估體重<small>EFW</small></dt><dd>由 HC＋AC 估算（INTERGROWTH-21st）<span class="bio-r" data-k="efw"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：預估體重"></button><div class="deep" hidden><div class="bio-chart" data-k="efw"></div><p><b>公式</b>　ln(EFW) = 5.084820 − 54.06633×(AC/100)³ − 95.80076×(AC/100)³×ln(AC/100) + 3.136370×(HC/100)（AC、HC 用公分）。機器若用 Hadlock 公式，數字會略有不同；可直接在上方輸入機器的 EFW 覆蓋。</p><p><b>判讀</b>　EFW 或 AC &lt;P3 即符合 FGR；P3–P10 合併 Doppler 異常也算（Delphi 共識）。&gt;P90 為大於週數（LGA）。</p><div class="bio-tab" data-k="efw"></div></div></div>
+<div><dt>子宮頸長度<small>CL</small></dt><dd>陰道超音波，閉合段長度<span class="bio-r" data-k="cl"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：子宮頸長度"></button><div class="deep" hidden><div class="bio-chart" data-k="cl"></div><p><b>量法</b>　排空膀胱、陰道探頭，看到內口與外口、整段頸管黏膜；不要壓迫；量 3 次取最短。</p><p><b>判讀</b>　單胎 24 週前 <b>&lt;25 mm</b> 為短子宮頸，早產風險上升，可考慮陰道黃體素或子宮頸環紮（依病史）；&lt;20 mm 為多數指引啟動黃體素的界線。曲線為 Gudicha 2020 的 5th／50th／95th。</p><div class="bio-tab" data-k="cl"></div></div></div>
+<div><dt>臍動脈 S/D<small>UA Doppler</small></dt><dd>收縮期／舒張末期血流比，含 PI、RI<span class="bio-r" data-k="sd"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：臍動脈 S/D"></button><div class="deep" hidden><div class="bio-chart" data-k="sd"></div><p><b>量法</b>　胎兒安靜、無呼吸動作時，取游離段臍動脈，角度 &lt;30°，連續 3–5 個相同波形。</p><p><b>判讀</b>　&gt;P95 表示胎盤阻力升高；舒張末期血流消失（AEDF）或逆流（REDF）時 S/D 無法計算，屬於需要立即評估分娩時機的發現。參考值分男女，性別未知時用兩者平均。</p><p class="bio-sub">PI（搏動指數）</p><div class="bio-chart" data-k="pi"></div><div class="bio-tab" data-k="pi"></div><p class="bio-sub">RI（阻力指數）</p><div class="bio-chart" data-k="ri"></div><div class="bio-tab" data-k="ri"></div><p class="bio-sub">S/D 各週參考值</p><div class="bio-tab" data-k="sd"></div></div></div>
+</dl>
+<p class="src"><b>出處</b>　BPD、HC、AC、FL：Papageorghiou AT, et al. International standards for fetal growth based on serial ultrasound measurements: the INTERGROWTH-21st Project. <i>Lancet</i> 2014;384:869–79（係數採 gigs R 套件實作）。EFW：Stirnemann J, et al. INTERGROWTH-21st standards for Hadlock's estimation of fetal weight. <i>UOG</i> 2017;49:478–86。臍動脈 S/D、PI、RI：Widnes C, et al. Sex differences in umbilical artery Doppler indices: a longitudinal study. <i>Biol Sex Differ</i> 2018;9:16（CC BY 4.0；平均值欄當中線）。子宮頸長度：Gudicha DW, et al. <i>Am J Obstet Gynecol</i> 2020（doi:10.1016/j.ajog.2020.09.002；Detroit 世代 5,188 人，5th–95th，無 3rd/97th）。FGR 定義：Gordijn SJ, et al. <i>UOG</i> 2016;48:333–9。</p>
+</div></div></section>
+
 <footer id="refs">
 <h2>出處</h2>
 <p><b>官方</b>　衛生福利部國民健康署《孕婦健康手冊》、「產檢項目及各項檢驗補助費用」（2021-11-15）、「110 年 7 月 1 日擴大產檢懶人包」；衛福部〈14 次公費產檢 給媽咪與寶寶最安心的守護〉；國健署《國人膳食營養素參考攝取量》第八版；疾病管制署〈成人預防接種建議時程表〉。</p>
@@ -1254,6 +1339,13 @@ const F=[
 ['好孕專車','a small rounded car with a heart on its door'],
 ['7 天','a calendar page with seven filled dots and a small leaf'],
 ['0800','a classic telephone receiver with a small heart'],
+['BPD','sliding calipers measuring across a round walnut in its shell from side to side'],
+['HC','a soft measuring tape looped around a round melon in an oval'],
+['AC','a measuring tape wrapped around the belly of a round gourd'],
+['FL','a ruler lying beside a single slender green bean pod'],
+['體重','a small balance scale weighing a ripe round fruit'],
+['子宮頸','a closed tulip bud on a tall stem beside a small ruler'],
+['S/D','a winding river channel with gentle pulse waves flowing along it'],
 ];
 const Q=[
 ['280 天','a circular calendar wheel with a small seed at the centre'],
@@ -1275,6 +1367,300 @@ const Q=[
 ['7＋7 天','a briefcase beside a small calendar page'],
 ['馬上回診','a hospital entrance door with a small alarm bell'],
 ];
+/* 第 11 章 產科數值對照表 — INTERGROWTH-21st 生長標準、臍動脈 Doppler（Widnes 2018）、子宮頸長度（Gudicha 2020） */
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const box=$('#bio');if(!box)return;
+const L=Math.log,E=Math.exp;
+/* standard normal */
+const erf=x=>{const t=1/(1+.3275911*Math.abs(x)),y=1-((((1.061405429*t-1.453152027)*t+1.421413741)*t-.284496736)*t+.254829592)*t*E(-x*x);return x>=0?y:-y;};
+const phi=z=>.5*(1+erf(z/Math.SQRT2));
+const zOf=p=>{/* inverse normal (Acklam) */const a=[-39.69683028665376,220.9460984245205,-275.9285104469687,138.357751867269,-30.66479806614716,2.506628277459239],b=[-54.47609879822406,161.5858368580409,-155.6989798598866,66.80131188771972,-13.28068155288572],c=[-.007784894002430293,-.3223964580411365,-2.400758277161838,-2.549732539343734,4.374664141464968,2.938163982698783],d=[.007784695709041462,.3224671290700398,2.445134137142996,3.754408661907416];
+ const q=p<.5?p:1-p;let x;if(q<.02425){const r=Math.sqrt(-2*L(q));x=(((((c[0]*r+c[1])*r+c[2])*r+c[3])*r+c[4])*r+c[5])/((((d[0]*r+d[1])*r+d[2])*r+d[3])*r+1);}else{const r=p<.5?p-.5:.5-p,s=r*r;x=-(((((a[0]*s+a[1])*s+a[2])*s+a[3])*s+a[4])*s+a[5])*r/(((((b[0]*s+b[1])*s+b[2])*s+b[3])*s+b[4])*s+1);x=-x;}
+ return p<.5?-Math.abs(x):Math.abs(x);};
+
+/* ---- INTERGROWTH-21st fetal biometry (Papageorghiou 2014), GA in weeks, mm ---- */
+const IG={
+ bpd:[g=>5.60878+.158369*g*g-.00256379*g**3, g=>E(.101242+.00150557*g**3-.000771535*g**3*L(g)+.0000999638*g**3*L(g)**2)],
+ hc:[g=>-28.2849+1.69267*g*g-.397485*g*g*L(g), g=>1.98735+.0136772*g**3-.00726264*g**3*L(g)+.000976253*g**3*L(g)**2],
+ ac:[g=>-81.3243+11.6772*g-.000561865*g**3, g=>-4.36302+.121445*g*g-.0130256*g**3+.00282143*g**3*L(g)],
+ fl:[g=>-39.9616+4.32298*g-.0380156*g*g, g=>E(.605843-42.0014*g**-2+.00000917972*g**3)]
+};
+/* ---- INTERGROWTH-21st EFW (Stirnemann 2017): LMS on ln(EFW) ---- */
+const efwLMS=g=>[-4.257629-2162.234*g**-2+.0002301829*g**3, 4.956737+.0005019687*g**3-.0001227065*g**3*L(g), 1e-4*(-6.997171+.057559*g**3-.01493946*g**3*L(g))];
+const efwCalc=(hc,ac)=>{const a=ac/1000,h=hc/1000;return E(5.084820-54.06633*a**3-95.80076*a**3*L(a)+3.136370*h);};
+const efwZ=(g,w)=>{const [l,m,s]=efwLMS(g),y=L(w);return Math.abs(l)<1e-6?L(y/m)/s:((y/m)**l-1)/(s*l);};
+const efwAt=(g,z)=>{const [l,m,s]=efwLMS(g);return E(Math.abs(l)<1e-6?m*E(s*z):m*(1+l*s*z)**(1/l));};
+
+/* ---- table references: rows by week, columns = percentiles ---- */
+const rows=t=>Object.fromEntries(t.trim().split('\n').map(r=>{const v=r.trim().split(/\s+/).map(Number);return [v[0],v.slice(1)];}));
+const UAP=[2.5,5,10,25,50,75,90,95,97.5];
+const SD_M=rows(`20 2.6 2.7 2.9 3.3 3.9 4.6 5.5 6.3 7.1
+21 2.5 2.7 2.8 3.2 3.7 4.4 5.3 6.0 6.7
+22 2.4 2.6 2.8 3.1 3.6 4.3 5.1 5.7 6.4
+23 2.4 2.5 2.7 3.0 3.5 4.1 4.9 5.5 6.1
+24 2.3 2.4 2.6 2.9 3.4 4.0 4.7 5.3 5.8
+25 2.2 2.4 2.5 2.8 3.3 3.8 4.5 5.0 5.6
+26 2.2 2.3 2.5 2.8 3.2 3.7 4.4 4.9 5.4
+27 2.1 2.2 2.4 2.7 3.1 3.6 4.2 4.7 5.2
+28 2.1 2.2 2.3 2.6 3.0 3.5 4.1 4.5 5.0
+29 2.0 2.1 2.3 2.5 2.9 3.4 3.9 4.3 4.8
+30 2.0 2.1 2.2 2.5 2.8 3.3 3.8 4.2 4.6
+31 1.9 2.0 2.1 2.4 2.7 3.2 3.7 4.1 4.5
+32 1.9 2.0 2.1 2.3 2.7 3.1 3.6 3.9 4.3
+33 1.8 1.9 2.0 2.3 2.6 3.0 3.5 3.8 4.2
+34 1.8 1.9 2.0 2.2 2.5 2.9 3.4 3.7 4.1
+35 1.7 1.8 1.9 2.2 2.5 2.8 3.3 3.6 3.9
+36 1.7 1.8 1.9 2.1 2.4 2.8 3.2 3.5 3.8
+37 1.7 1.8 1.9 2.1 2.3 2.7 3.1 3.4 3.7
+38 1.6 1.7 1.8 2.0 2.3 2.6 3.0 3.3 3.6
+39 1.6 1.7 1.8 2.0 2.2 2.6 2.9 3.2 3.5
+40 1.6 1.6 1.7 1.9 2.2 2.5 2.9 3.1 3.4`);
+const SD_F=rows(`20 2.7 2.9 3.1 3.5 4.2 5.0 6.2 7.1 8.1
+21 2.6 2.8 3.0 3.4 4.0 4.8 5.8 6.6 7.5
+22 2.6 2.7 2.9 3.3 3.8 4.6 5.5 6.2 7.0
+23 2.5 2.6 2.8 3.2 3.7 4.4 5.2 5.9 6.6
+24 2.4 2.6 2.7 3.1 3.6 4.2 5.0 5.6 6.2
+25 2.4 2.5 2.7 3.0 3.4 4.0 4.7 5.3 5.8
+26 2.3 2.4 2.6 2.9 3.3 3.9 4.5 5.0 5.5
+27 2.3 2.4 2.5 2.8 3.2 3.7 4.3 4.8 5.3
+28 2.2 2.3 2.5 2.7 3.1 3.6 4.2 4.6 5.0
+29 2.1 2.3 2.4 2.6 3.0 3.5 4.0 4.4 4.8
+30 2.1 2.2 2.3 2.6 2.9 3.3 3.8 4.2 4.6
+31 2.0 2.1 2.3 2.5 2.8 3.2 3.7 4.0 4.4
+32 2.0 2.1 2.2 2.4 2.7 3.1 3.6 3.9 4.2
+33 1.9 2.0 2.2 2.4 2.7 3.0 3.4 3.7 4.0
+34 1.9 2.0 2.1 2.3 2.6 2.9 3.3 3.6 3.9
+35 1.9 1.9 2.0 2.2 2.5 2.8 3.2 3.5 3.7
+36 1.8 1.9 2.0 2.2 2.4 2.8 3.1 3.4 3.6
+37 1.8 1.9 2.0 2.1 2.4 2.7 3.0 3.3 3.5
+38 1.7 1.8 1.9 2.1 2.3 2.6 2.9 3.2 3.4
+39 1.7 1.8 1.9 2.0 2.3 2.5 2.8 3.1 3.3
+40 1.7 1.7 1.8 2.0 2.2 2.5 2.8 3.0 3.2`);
+const PI_M=rows(`20 0.90 0.95 1.01 1.11 1.23 1.35 1.48 1.55 1.62
+21 0.88 0.92 0.98 1.08 1.20 1.33 1.45 1.52 1.59
+22 0.85 0.90 0.96 1.06 1.18 1.30 1.42 1.49 1.56
+23 0.83 0.88 0.93 1.03 1.15 1.27 1.39 1.47 1.53
+24 0.81 0.86 0.91 1.01 1.13 1.25 1.37 1.44 1.51
+25 0.79 0.83 0.89 0.98 1.10 1.22 1.34 1.42 1.48
+26 0.76 0.81 0.86 0.96 1.08 1.20 1.32 1.39 1.46
+27 0.74 0.79 0.84 0.94 1.05 1.17 1.29 1.37 1.43
+28 0.72 0.76 0.82 0.91 1.03 1.15 1.27 1.34 1.41
+29 0.69 0.74 0.79 0.89 1.00 1.13 1.25 1.32 1.39
+30 0.67 0.72 0.77 0.87 0.98 1.10 1.22 1.30 1.36
+31 0.65 0.70 0.75 0.84 0.96 1.08 1.20 1.28 1.34
+32 0.63 0.67 0.73 0.82 0.94 1.06 1.18 1.25 1.32
+33 0.61 0.65 0.70 0.80 0.91 1.04 1.16 1.23 1.30
+34 0.58 0.63 0.68 0.78 0.89 1.02 1.14 1.21 1.28
+35 0.56 0.61 0.66 0.76 0.87 1.00 1.12 1.19 1.26
+36 0.54 0.59 0.64 0.73 0.85 0.98 1.10 1.17 1.24
+37 0.52 0.57 0.62 0.71 0.83 0.96 1.08 1.16 1.23
+38 0.50 0.54 0.60 0.69 0.81 0.94 1.06 1.14 1.21
+39 0.48 0.52 0.58 0.67 0.79 0.92 1.04 1.12 1.19
+40 0.46 0.50 0.56 0.65 0.77 0.90 1.02 1.10 1.17`);
+const PI_F=rows(`20 0.93 0.98 1.04 1.15 1.27 1.41 1.53 1.61 1.68
+21 0.91 0.96 1.02 1.12 1.25 1.38 1.50 1.58 1.65
+22 0.89 0.94 0.99 1.10 1.22 1.35 1.47 1.54 1.61
+23 0.86 0.91 0.97 1.07 1.19 1.32 1.44 1.51 1.58
+24 0.84 0.89 0.94 1.04 1.16 1.29 1.41 1.48 1.55
+25 0.82 0.86 0.92 1.02 1.13 1.26 1.38 1.45 1.51
+26 0.80 0.84 0.90 0.99 1.11 1.23 1.35 1.42 1.48
+27 0.77 0.82 0.87 0.97 1.08 1.20 1.32 1.39 1.45
+28 0.75 0.80 0.85 0.94 1.06 1.17 1.29 1.36 1.42
+29 0.73 0.77 0.83 0.92 1.03 1.15 1.26 1.33 1.39
+30 0.71 0.75 0.80 0.90 1.00 1.12 1.23 1.30 1.37
+31 0.69 0.73 0.78 0.87 0.98 1.10 1.21 1.28 1.34
+32 0.67 0.71 0.76 0.85 0.96 1.07 1.18 1.25 1.31
+33 0.64 0.69 0.74 0.83 0.93 1.04 1.15 1.22 1.28
+34 0.62 0.67 0.71 0.80 0.91 1.02 1.13 1.20 1.26
+35 0.60 0.64 0.69 0.78 0.88 1.00 1.10 1.17 1.23
+36 0.58 0.62 0.67 0.76 0.86 0.97 1.08 1.15 1.21
+37 0.56 0.60 0.65 0.74 0.84 0.95 1.05 1.12 1.18
+38 0.54 0.58 0.63 0.71 0.82 0.92 1.03 1.10 1.16
+39 0.52 0.56 0.61 0.69 0.79 0.90 1.01 1.07 1.13
+40 0.51 0.54 0.59 0.67 0.77 0.88 0.98 1.05 1.11`);
+const RI_M=rows(`20 0.61 0.64 0.66 0.70 0.74 0.78 0.82 0.84 0.86
+21 0.60 0.62 0.65 0.69 0.73 0.77 0.81 0.83 0.85
+22 0.59 0.61 0.64 0.68 0.72 0.76 0.80 0.82 0.84
+23 0.58 0.60 0.63 0.67 0.71 0.76 0.79 0.82 0.84
+24 0.57 0.59 0.62 0.66 0.70 0.75 0.78 0.81 0.83
+25 0.56 0.58 0.61 0.65 0.69 0.74 0.78 0.80 0.82
+26 0.55 0.57 0.60 0.64 0.68 0.73 0.77 0.79 0.81
+27 0.53 0.56 0.58 0.63 0.67 0.72 0.76 0.78 0.80
+28 0.52 0.55 0.57 0.62 0.66 0.71 0.75 0.77 0.79
+29 0.51 0.53 0.56 0.61 0.65 0.70 0.74 0.77 0.79
+30 0.50 0.52 0.55 0.60 0.64 0.69 0.73 0.76 0.78
+31 0.48 0.51 0.54 0.58 0.63 0.68 0.73 0.75 0.77
+32 0.47 0.50 0.53 0.57 0.62 0.67 0.72 0.74 0.76
+33 0.46 0.48 0.51 0.56 0.61 0.66 0.71 0.73 0.76
+34 0.44 0.47 0.50 0.55 0.60 0.66 0.70 0.73 0.75
+35 0.43 0.46 0.49 0.54 0.59 0.65 0.69 0.72 0.74
+36 0.42 0.45 0.48 0.53 0.58 0.64 0.68 0.71 0.73
+37 0.40 0.43 0.46 0.52 0.57 0.63 0.67 0.70 0.73
+38 0.39 0.42 0.45 0.51 0.56 0.62 0.67 0.69 0.72
+39 0.37 0.40 0.44 0.49 0.55 0.61 0.66 0.69 0.71
+40 0.36 0.39 0.43 0.48 0.54 0.60 0.65 0.68 0.70`);
+const RI_F=rows(`20 0.63 0.65 0.68 0.72 0.76 0.80 0.84 0.86 0.88
+21 0.62 0.64 0.67 0.71 0.75 0.79 0.83 0.85 0.87
+22 0.61 0.63 0.66 0.70 0.74 0.78 0.82 0.84 0.86
+23 0.60 0.62 0.65 0.69 0.73 0.77 0.81 0.83 0.85
+24 0.59 0.61 0.64 0.68 0.72 0.76 0.80 0.82 0.84
+25 0.58 0.60 0.62 0.67 0.71 0.75 0.79 0.81 0.83
+26 0.57 0.59 0.61 0.65 0.70 0.74 0.78 0.80 0.82
+27 0.56 0.58 0.60 0.64 0.69 0.73 0.77 0.79 0.81
+28 0.54 0.57 0.59 0.63 0.68 0.72 0.76 0.78 0.80
+29 0.53 0.56 0.58 0.62 0.67 0.71 0.75 0.77 0.79
+30 0.52 0.54 0.57 0.61 0.66 0.70 0.74 0.76 0.78
+31 0.51 0.53 0.56 0.60 0.65 0.69 0.73 0.75 0.77
+32 0.50 0.52 0.55 0.59 0.64 0.68 0.72 0.74 0.76
+33 0.48 0.51 0.53 0.58 0.63 0.67 0.71 0.74 0.76
+34 0.47 0.49 0.52 0.57 0.61 0.66 0.70 0.73 0.75
+35 0.46 0.48 0.51 0.55 0.60 0.65 0.69 0.72 0.74
+36 0.44 0.47 0.50 0.54 0.59 0.64 0.68 0.71 0.73
+37 0.43 0.45 0.48 0.53 0.58 0.63 0.67 0.70 0.72
+38 0.41 0.44 0.47 0.52 0.57 0.62 0.66 0.69 0.71
+39 0.40 0.43 0.46 0.51 0.56 0.61 0.65 0.68 0.70
+40 0.38 0.41 0.44 0.49 0.55 0.60 0.65 0.67 0.69`);
+const CLP=[5,10,25,50,75,90,95];
+const CL=rows(`14 27.3 30.3 34.9 39.7 44.2 48.0 50.3
+15 27.5 30.4 35.0 39.8 44.3 48.2 50.4
+16 27.5 30.5 35.1 39.9 44.4 48.3 50.5
+17 27.5 30.5 35.1 40.0 44.5 48.4 50.7
+18 27.5 30.5 35.2 40.0 44.6 48.5 50.8
+19 27.4 30.4 35.1 40.0 44.6 48.6 50.9
+20 27.3 30.3 35.1 40.0 44.7 48.7 51.0
+21 27.0 30.1 35.0 40.0 44.7 48.8 51.1
+22 26.8 29.9 34.8 39.9 44.7 48.8 51.2
+23 26.4 29.6 34.6 39.8 44.7 48.8 51.2
+24 26.0 29.3 34.4 39.7 44.6 48.8 51.3
+25 25.5 28.9 34.1 39.5 44.5 48.8 51.3
+26 24.9 28.4 33.7 39.2 44.4 48.7 51.3
+27 24.2 27.8 33.3 38.9 44.2 48.6 51.2
+28 23.5 27.2 32.8 38.6 44.0 48.5 51.1
+29 22.6 26.4 32.3 38.2 43.7 48.3 51.0
+30 21.6 25.6 31.6 37.7 43.3 48.1 50.9
+31 20.5 24.7 30.9 37.2 43.0 47.8 50.6
+32 19.3 23.6 30.1 36.6 42.5 47.5 50.4
+33 17.9 22.4 29.2 35.9 42.0 47.1 50.1
+34 16.3 21.1 28.2 35.1 41.4 46.7 49.7
+35 14.5 19.7 27.1 34.3 40.8 46.2 49.3
+36 12.4 18.0 25.8 33.3 40.0 45.6 48.8`);
+
+/* sex for UA tables: f / m / u (u = average of both) */
+let sex='u';
+const uaTab=(F,M)=>()=>sex==='f'?F:sex==='m'?M:Object.fromEntries(Object.keys(F).map(k=>[k,F[k].map((v,i)=>Math.round((v+M[k][i])/2*1000)/1000)]));
+/* interpolate a table at fractional week */
+const rowAt=(T,g)=>{const ks=Object.keys(T).map(Number),lo=ks[0],hi=ks[ks.length-1];if(g<lo||g>hi)return null;const a=Math.floor(g),b=Math.min(hi,a+1),f=g-a;return T[a].map((v,i)=>v+(T[b][i]-v)*f);};
+/* value -> percentile via piecewise-linear interpolation in z-space between the table's percentile columns */
+const tabP=(P,r,x)=>{const z=P.map(p=>zOf(p/100));let i=0;while(i<r.length-2&&x>r[i+1])i++;
+ const zz=z[i]+(z[i+1]-z[i])*(x-r[i])/((r[i+1]-r[i])||1e-9);return {p:phi(zz),z:zz,below:x<r[0],above:x>r[r.length-1]};};
+
+const P3=zOf(.03),P10=zOf(.10),P90=-P10,P97=-P3;
+/* parameter definitions */
+const D={
+ bpd:{n:'BPD',u:'mm',r:[14,40],ig:'bpd',dir:0,d:0},
+ hc:{n:'HC',u:'mm',r:[14,40],ig:'hc',dir:0,d:0},
+ ac:{n:'AC',u:'mm',r:[14,40],ig:'ac',dir:0,d:0},
+ fl:{n:'FL',u:'mm',r:[14,40],ig:'fl',dir:0,d:0},
+ efw:{n:'EFW',u:'g',r:[22,40],efw:1,dir:0,d:0},
+ cl:{n:'子宮頸長度',u:'mm',r:[14,36],tab:()=>CL,P:CLP,dir:-1,d:1},
+ sd:{n:'臍動脈 S/D',u:'',r:[20,40],tab:uaTab(SD_F,SD_M),P:UAP,dir:1,d:1},
+ pi:{n:'臍動脈 PI',u:'',r:[20,40],tab:uaTab(PI_F,PI_M),P:UAP,dir:1,d:2},
+ ri:{n:'臍動脈 RI',u:'',r:[20,40],tab:uaTab(RI_F,RI_M),P:UAP,dir:1,d:2}
+};
+/* reference lines at week g: [lowLine, band lo, mid, band hi, highLine] + labels */
+const lines=(k,g)=>{const o=D[k];
+ if(o.ig){const [m,s]=IG[o.ig];const M=m(g),S=s(g);return [M+P3*S,M+P10*S,M,M+P90*S,M+P97*S];}
+ if(o.efw)return [efwAt(g,P3),efwAt(g,P10),efwAt(g,0),efwAt(g,P90),efwAt(g,P97)];
+ const r=rowAt(o.tab(),g);if(!r)return null;
+ return k==='cl'?[r[0],r[1],r[3],r[5],r[6]]:[r[0],r[2],r[4],r[6],r[8]];};
+const lab=k=>D[k].ig||D[k].efw?['3rd','10th','50th','90th','97th']:k==='cl'?['5th','10th','50th','90th','95th']:['2.5th','10th','平均','90th','97.5th'];
+/* percentile of value x at week g */
+const pct=(k,g,x)=>{const o=D[k];if(g<o.r[0]||g>o.r[1])return {out:1};
+ if(o.ig){const [m,s]=IG[o.ig];const z=(x-m(g))/s(g);return {z,p:phi(z)};}
+ if(o.efw){const z=efwZ(g,x);return {z,p:phi(z)};}
+ return tabP(o.P,rowAt(o.tab(),g),x);};
+const fmtP=(k,r)=>{const o=D[k];if(r.out)return '超出參考週數';
+ const lo=o.ig||o.efw?3:o.P[0],hi=o.ig||o.efw?97:o.P[o.P.length-1];const p=r.p*100;
+ if(r.below||p<.1)return `&lt;P${lo}`;if(r.above||p>99.9)return `&gt;P${hi}`;
+ return 'P'+(p<1?p.toFixed(1):p>99?p.toFixed(1):Math.round(p));};
+/* severity: 2 = beyond 3rd/97th (or table extreme), 1 = beyond 10th/90th, 0 = normal; direction-aware */
+const sev=(k,r)=>{if(r.out)return -1;const p=r.p*100,o=D[k];const loBad=o.dir<=0,hiBad=o.dir>=0;
+ const ext=o.ig||o.efw?3:k==='cl'?5:5;
+ if(loBad&&(p<ext||r.below))return 2;if(hiBad&&(p>100-ext||r.above))return 2;if(loBad&&p<10)return 1;if(hiBad&&p>90)return 1;return 0;};
+
+/* ---- state ---- */
+const F=['w','d','bpd','hc','ac','fl','efw','cl','sd','pi','ri'];
+const st={};let efwAuto=true;
+try{Object.assign(st,JSON.parse(sessionStorage.getItem('pg-bio')||'{}'));sex=st.sex||'u';efwAuto=st.efwAuto!==false;}catch(_){}
+const ga=()=>{const w=+st.w,d=+st.d||0;return st.w===''||st.w==null||isNaN(w)?null:w+d/7;};
+const num=k=>{const v=parseFloat(st[k]);return isNaN(v)?null:v;};
+
+/* ---- chart ---- */
+const W=640,H=300,ml=44,mr=14,mt=14,mb=30;
+const chart=k=>{const o=D[k],[a,b]=o.r,step=.25,pts=[];
+ for(let g=a;g<=b+1e-9;g+=step){const l=lines(k,g);if(l)pts.push([g,l]);}
+ let lo=Math.min(...pts.map(p=>p[1][0])),hi=Math.max(...pts.map(p=>p[1][4]));
+ const g0=ga(),v=num(k);if(v!=null&&g0!=null&&g0>=a&&g0<=b){lo=Math.min(lo,v);hi=Math.max(hi,v);}
+ const pad=(hi-lo)*.06;lo-=pad;hi+=pad;if(k==='cl')lo=Math.min(lo,0);
+ const X=g=>ml+(g-a)/(b-a)*(W-ml-mr),Y=y=>mt+(hi-y)/(hi-lo)*(H-mt-mb);
+ const path=i=>pts.map((p,j)=>(j?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1][i]).toFixed(1)).join('');
+ const band=pts.map((p,j)=>(j?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1][1]).toFixed(1)).join('')+pts.slice().reverse().map(p=>'L'+X(p[0]).toFixed(1)+' '+Y(p[1][3]).toFixed(1)).join('')+'Z';
+ /* axes */
+ const nice=(r)=>{const raw=r/5,mg=10**Math.floor(Math.log10(raw)),n=raw/mg;return (n<1.5?1:n<3.5?2:n<7.5?5:10)*mg;};
+ const ys=nice(hi-lo);let ax='';
+ for(let y=Math.ceil(lo/ys)*ys;y<=hi;y+=ys)ax+=`<line x1="${ml}" x2="${W-mr}" y1="${Y(y).toFixed(1)}" y2="${Y(y).toFixed(1)}" class="bg"/><text x="${ml-6}" y="${(Y(y)+4).toFixed(1)}" text-anchor="end">${+y.toFixed(o.d+1)}</text>`;
+ for(let g=Math.ceil(a/2)*2;g<=b;g+=2)ax+=`<line y1="${mt}" y2="${H-mb}" x1="${X(g).toFixed(1)}" x2="${X(g).toFixed(1)}" class="bg"/><text x="${X(g).toFixed(1)}" y="${H-mb+16}" text-anchor="middle">${g}</text>`;
+ /* cut-off lines for cervix */
+ let cut='';if(k==='cl')[[25,'25 mm'],[20,'20 mm']].forEach(([c,t])=>{cut+=`<line x1="${ml}" x2="${W-mr}" y1="${Y(c).toFixed(1)}" y2="${Y(c).toFixed(1)}" class="cut"/><text x="${W-mr-4}" y="${(Y(c)-4).toFixed(1)}" text-anchor="end" class="cutt">${t}</text>`;});
+ const L5=lab(k),last=pts[pts.length-1];
+ const tags=[0,2,4].map(i=>`<text x="${(X(last[0])-4).toFixed(1)}" y="${(Y(last[1][i])+(i===0?14:-6)).toFixed(1)}" text-anchor="end" class="lt l${i}">${L5[i]}</text>`).join('');
+ let dot='',now='';
+ if(g0!=null&&g0>=a&&g0<=b){now=`<line y1="${mt}" y2="${H-mb}" x1="${X(g0).toFixed(1)}" x2="${X(g0).toFixed(1)}" class="now"/>`;
+  if(v!=null){const r=pct(k,g0,v),s=sev(k,r);dot=`<circle cx="${X(g0).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="7" class="dot s${s}"/><text x="${(X(g0)+(X(g0)>W*.7?-12:12)).toFixed(1)}" y="${(Y(v)-10).toFixed(1)}" text-anchor="${X(g0)>W*.7?'end':'start'}" class="dl">${fmtV(k,v)} · ${fmtP(k,r).replace(/&lt;/,'<').replace(/&gt;/,'>')}</text>`;}}
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${o.n} 各週 ${L5[0]}、${L5[2]}、${L5[4]} 曲線">${ax}<path d="${band}" class="band"/>${cut}<path d="${path(0)}" class="ex"/><path d="${path(4)}" class="ex"/><path d="${path(1)}" class="t10"/><path d="${path(3)}" class="t10"/><path d="${path(2)}" class="mid"/>${tags}${now}${dot}<text x="${ml-8}" y="${H-mb+16}" text-anchor="end" class="ax">週</text></svg>`;};
+const fmtV=(k,v)=>D[k].efw?Math.round(v)+' g':(+v.toFixed(D[k].d))+(D[k].u?' '+D[k].u:'');
+
+/* ---- week table ---- */
+const table=k=>{const o=D[k],L5=lab(k),g0=ga(),cw=g0==null?-1:Math.floor(g0);let h=`<table class="bio-t"><thead><tr><th>週</th>${L5.map((t,i)=>`<th${i===2?' class="m"':''}>${t}</th>`).join('')}</tr></thead><tbody>`;
+ for(let g=o.r[0];g<=o.r[1];g++){const l=lines(k,g);h+=`<tr${g===cw?' class="cur"':''}><th>${g}</th>${l.map((x,i)=>`<td${i===2?' class="m"':''}>${o.efw?Math.round(x):x.toFixed(o.d)}</td>`).join('')}</tr>`;}
+ return h+'</tbody></table>';};
+
+/* ---- render everything (originals + grid/dialog copies share class names) ---- */
+const KS=['bpd','hc','ac','fl','efw','cl','sd'];
+const result=k=>{const g0=ga(),v=num(k);if(g0==null||v==null)return '';const r=pct(k,g0,v);
+ let extra='';if(k==='sd'){const pi=num('pi'),ri=num('ri');[['pi','PI',pi],['ri','RI',ri]].forEach(([kk,n,x])=>{if(x!=null){const rr=pct(kk,g0,x);extra+=`<span class="bio-x s${sev(kk,rr)}">${n} ${x} · ${fmtP(kk,rr)}</span>`;}});}
+ let note='';if(k==='cl'&&g0<24&&v<25)note=`<span class="bio-x s2">&lt;24 週且 &lt;25 mm：短子宮頸</span>`;else if(k==='cl'&&v<20)note=`<span class="bio-x s2">&lt;20 mm</span>`;
+ const z=r.z!=null&&(D[k].ig||D[k].efw)?`（z ${r.z>=0?'+':''}${r.z.toFixed(2)}）`:'';
+ return `<span class="bio-v s${sev(k,r)}">${fmtV(k,v)} → <b>${fmtP(k,r)}</b>${z}</span>${extra}${note}`;};
+function render(){
+ const g0=ga();
+ if(efwAuto){const hc=num('hc'),ac=num('ac');st.efw=hc&&ac?String(Math.round(efwCalc(hc,ac))):'';const e=$('#bio-efw');if(e&&document.activeElement!==e)e.value=st.efw;}
+ $('#bio-ga').innerHTML=g0==null?'先輸入孕週':`<b>${Math.floor(g0)}⁺${Math.round((g0%1)*7)} 週</b>`+(efwAuto&&st.efw?`・EFW 由 HC＋AC 估算 ${st.efw} g`:'');
+ KS.forEach(k=>{$$(`.bio-r[data-k="${k}"]`).forEach(e=>e.innerHTML=result(k));
+  $$(`.bio-chart[data-k="${k}"]`).forEach(e=>e.innerHTML=chart(k));
+  $$(`.bio-tab[data-k="${k}"]`).forEach(e=>{e.innerHTML=table(k);});
+  if(k==='sd')['pi','ri'].forEach(kk=>{$$(`.bio-chart[data-k="${kk}"]`).forEach(e=>e.innerHTML=chart(kk));$$(`.bio-tab[data-k="${kk}"]`).forEach(e=>e.innerHTML=table(kk));});});
+ $$('.bio-tab').forEach(t=>{const c=t.querySelector('tr.cur');if(c&&t.offsetParent)t.scrollTop=c.offsetTop-t.clientHeight/2;});
+ try{sessionStorage.setItem('pg-bio',JSON.stringify({...st,sex,efwAuto}));}catch(_){}}
+window.bioRender=render;
+
+/* ---- form ---- */
+const inp=(k,lbl,u,ph,step)=>`<label class="bio-f"><span>${lbl}</span><input id="bio-${k}" data-k="${k}" type="number" inputmode="decimal" step="${step||'any'}" min="0" placeholder="${ph}">${u?`<i>${u}</i>`:''}</label>`;
+box.innerHTML=`<div class="bio-row bio-g">${inp('w','孕週','週','30','1')}${inp('d','＋天','天','0','1')}<span class="bio-ga" id="bio-ga"></span><span class="bio-btns"><button type="button" class="tl" id="bio-ex">範例 30⁺0</button><button type="button" class="tl" id="bio-clr">清除</button></span></div>
+<div class="bio-row">${inp('bpd','BPD','mm','79')}${inp('hc','HC','mm','278')}${inp('ac','AC','mm','254')}${inp('fl','FL','mm','56')}${inp('efw','EFW','g','自動')}</div>
+<div class="bio-row">${inp('cl','子宮頸長度','mm','38')}${inp('sd','臍動脈 S/D','','2.9')}${inp('pi','PI','','1.0')}${inp('ri','RI','','0.65')}
+<span class="bio-sex" role="radiogroup" aria-label="胎兒性別（臍動脈參考值分性別）"><span>胎兒性別</span>${[['u','未知'],['f','女'],['m','男']].map(([v,t])=>`<button type="button" class="tl" data-sex="${v}" role="radio" aria-checked="${v===sex}">${t}</button>`).join('')}</span></div>
+<p class="bio-note">數值只存在這個分頁（關閉即清除），不會上傳。百分位依 INTERGROWTH-21st、Widnes 2018、Gudicha 2020；臨床判讀請合併病史與連續追蹤。</p>`;
+F.forEach(k=>{const e=$('#bio-'+k);if(!e)return;e.value=st[k]||'';e.addEventListener('input',()=>{st[k]=e.value;if(k==='efw')efwAuto=e.value==='';render();});});
+$('#bio-ex').onclick=()=>{Object.assign(st,{w:'30',d:'0',bpd:'79',hc:'278',ac:'254',fl:'56',efw:'',cl:'36',sd:'2.9',pi:'1.0',ri:'0.65'});efwAuto=true;F.forEach(k=>{const e=$('#bio-'+k);if(e)e.value=st[k]||'';});render();};
+$('#bio-clr').onclick=()=>{F.forEach(k=>{st[k]='';const e=$('#bio-'+k);if(e)e.value='';});efwAuto=true;render();};
+box.addEventListener('click',e=>{const b=e.target.closest('[data-sex]');if(!b)return;sex=b.dataset.sex;$$('[data-sex]',box).forEach(x=>x.setAttribute('aria-checked',x===b));render();});
+/* re-render when a panel opens (to centre the table on the current week) */
+document.addEventListener('click',e=>{if(e.target.closest('#ch11 .facts>div, .gv .gc'))setTimeout(render,30);});
+render();
+window.BIO={IG,efwCalc,efwZ,efwAt,pct,lines,zOf,phi};
+})();
 /* 瀏覽方式（清單／圖卡／翻閱）＋ 風格（4 種）— Version 1 */
 (()=>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -1346,7 +1732,7 @@ function apply(anim){
   $$('.gv img[data-k]').forEach(i=>i.src=tile(i.dataset.k));
   plates.forEach(i=>i.src=style==='bot'?`img/${i.dataset.plate}.webp`:`img/plates/${style}/${i.dataset.plate}.webp`);
   if(view==='story')$$('.gv').forEach(g=>{$$('.gc',g).forEach((c,j)=>c.classList.toggle('cur',j===idx(g)));});};
- if(anim&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.startViewTransition(set);else set();
+ if(anim&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const t=document.startViewTransition(set);t.ready.catch(()=>{});t.finished.catch(()=>{});t.updateCallbackDone.catch(()=>{});}else set();
  put('pg-view',view);put('pg-style',style);}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-view],[data-style]');if(!b||b.closest('.gv'))return;
  if(b.dataset.view){view=b.dataset.view;}if(b.dataset.style){style=b.dataset.style;}apply(true);});
