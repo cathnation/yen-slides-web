@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>產檢衛教速查</title>
+<meta name="description" content="台灣 14 次公費產檢、第一到第三孕期檢查判讀、自費項目院所比價、孕期疫苗、營養素劑量與每週寶寶・媽媽・爸爸指南">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE same catalogue system as the menopause guide: clinician desk reference
+   IDEA pregnancy as a 40-week catalogue: week band, week finder for the exam room, chapter spreads, patient sheets
+   COLOUR paper #fbf8f3, plum leads; green=T1, blue=T2, amber=T3, violet=visits/vaccines; coral = self-pay + patient sheets */
+:root{color-scheme:light;
+--bg:#fbf8f3;--bg2:#f3ede4;--line:#d9cfc1;--hair:#e8e0d4;
+--ink:#1f1b2d;--ink2:#4a4560;--ink3:#5f5a75;
+--plum:#6b2d5c;--coral:#b8432a;--coralbg:#fbeee8;
+--p1:#2f5a85;--p2:#3e6b55;--p3:#8f5a0e;--p4:#56497a;
+--mark:#ffe38a;--wash:#f4ede3;--g:max(5vw,16px)}
+:root,:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.65 "Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(var(--g),env(safe-area-inset-left,0px));padding-right:max(var(--g),env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:"Noto Serif TC","Noto Sans TC",serif;font-weight:900;letter-spacing:-.02em;line-height:1.08;margin:0}
+b,strong{color:var(--c,var(--plum));font-weight:700}
+a{color:inherit}
+img{display:block;width:100%;height:auto}
+mark{background:var(--mark);color:inherit;padding:0 1px}
+mark.cur{box-shadow:0 0 0 2px var(--coral)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+/* bar */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .row{display:flex;gap:20px;align-items:center;padding-block:10px 6px}
+.brand{font-family:"Noto Serif TC",serif;font-weight:900;font-size:16px;white-space:nowrap;text-decoration:none}
+.search{flex:1;display:flex;align-items:baseline;gap:12px;border-bottom:1.5px solid var(--ink);max-width:620px;margin:0 auto}
+.search input{flex:1;font:inherit;font-size:16px;padding:6px 0;border:0;background:none;color:var(--ink)}
+.search input:focus{outline:none}
+.search:focus-within{border-color:var(--plum)}
+.tl{font-size:14px;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;min-height:36px}
+.tl:hover{color:var(--plum)}
+.hits{font-size:13px;color:var(--ink3);white-space:nowrap;font-variant-numeric:tabular-nums;min-width:4em;text-align:right}
+.chips{display:flex;gap:22px;overflow-x:auto;padding-block:4px 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+[data-to]{cursor:pointer}
+.chips a{flex:none;text-decoration:none;font-size:14px;color:var(--ink3);white-space:nowrap;padding-bottom:3px;border-bottom:2px solid transparent}
+.chips a span{font-family:"Noto Serif TC",serif;font-weight:900;margin-right:5px;color:var(--ink2)}
+.chips a.on{color:var(--ink);border-color:var(--plum)}
+.chips a.dim{opacity:.3}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-block:40px 20px;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:center;gap:48px;padding-top:64px}}
+.hero h1{font-size:clamp(40px,7vw,96px)}
+.hero h1 small{display:block;font-size:.34em;letter-spacing:0;margin-top:.5em;color:var(--ink2)}
+.byline{font-size:14px;color:var(--ink3);margin-top:20px}
+.hero figure{margin:0}
+.theses{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));border-bottom:1px solid var(--line)}
+.theses>div{padding:22px 24px 22px 0}
+.theses>div+div{padding-left:24px;border-left:1px solid var(--line)}
+.theses .v{white-space:nowrap;font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(22px,2.2vw,30px);line-height:1.15;color:var(--plum)}
+.theses .k{font-size:15px;color:var(--ink2);margin-top:6px}
+@media(max-width:700px){.theses>div+div{border-left:0;padding-left:0;border-top:1px solid var(--line)}.theses>div{padding:16px 0}}
+@media(max-width:600px){.hero h1{font-size:min(9vw,40px)}.hero h1 small{font-size:16px}.hero{padding-top:28px}}
+/* band */
+.band{padding-block:32px 28px;border-bottom:1px solid var(--line)}
+.band h2{font-size:22px}
+.axis{position:relative;height:24px;margin:22px 6px 0;border-top:1px solid var(--ink)}
+.axis span{position:absolute;top:4px;transform:translateX(-50%);font-size:13px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.lane{position:relative;height:42px;margin:4px 6px}
+.lane.first{margin-top:34px}
+.seg{position:absolute;top:0;height:10px}
+.seg .l{position:absolute;top:15px;left:0;font-size:14px;font-weight:700;white-space:nowrap;line-height:1.3}
+.seg.r .l{left:auto;right:0}
+.sh{display:none}
+.pin{position:absolute;top:-4px;height:18px;width:2px;background:var(--plum)}
+.pin b{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);font-size:13.5px;white-space:nowrap;background:var(--bg);padding:0 4px}
+@media(max-width:760px){.lg{display:none}.sh{display:inline}.seg .l{font-size:13px}}
+/* index */
+.index{padding-block:36px 8px}
+.index h2,.band h2{font-family:"Noto Sans TC",sans-serif;font-weight:700;letter-spacing:0}
+.index ol{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,30em),1fr));column-gap:48px}
+.index li a{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:12px 0;border-top:1px solid var(--hair);text-decoration:none}
+.index li a:hover .t{color:var(--plum)}
+.index .n{font-family:"Noto Serif TC",serif;font-weight:900;font-size:22px;color:var(--c)}
+.index .t{font-size:17px;font-weight:700}
+.index .p{font-size:13px;color:var(--ink3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tools{display:flex;flex-wrap:wrap;gap:8px 28px;padding-block:22px;border-bottom:1px solid var(--line)}
+/* chapter spread */
+.ch{--c:var(--plum);padding-block:56px 48px;border-bottom:1px solid var(--line);scroll-margin-top:calc(var(--barH,96px) + 8px)}
+.c1{--c:var(--p1)}.c2{--c:var(--p2)}.c3{--c:var(--p3)}.c4{--c:var(--p4)}
+.spread{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+@media(min-width:960px){.spread{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px}.plate{background:var(--bg);position:sticky;top:calc(var(--barH,96px) + 24px);align-self:start}}
+.num{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(64px,8vw,112px);line-height:.85;color:var(--c)}
+.ch h2{font-size:clamp(26px,3vw,38px);margin-top:14px}
+.meta{font-size:13.5px;color:var(--ink3);margin-top:10px}
+.plate figure{margin:22px 0 0;border-top:1px solid var(--line);padding-top:16px}
+.facts{margin:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.facts>div{display:grid;grid-template-columns:minmax(7.5em,13em) minmax(0,1fr) auto;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--hair);align-items:baseline;cursor:pointer}
+.facts>div:hover dd{color:var(--c)}
+.more{grid-column:-2;grid-row:1;align-self:center;width:28px;height:28px;border-radius:50%;border:1.5px solid color-mix(in srgb,var(--c) 55%,transparent);position:relative;flex:none;transition:background .15s,border-color .15s}
+.more::before,.more::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;margin:-.75px 0 0 -5.5px;background:var(--c);transition:transform .2s}
+.more::after{transform:rotate(90deg)}
+.more[aria-expanded=true]{background:var(--c);border-color:var(--c)}
+.more[aria-expanded=true]::before,.more[aria-expanded=true]::after{background:var(--bg)}
+.more[aria-expanded=true]::after{transform:rotate(0)}
+.facts>div:hover .more{border-color:var(--c)}
+.deep{grid-column:1/-1;margin-top:10px;padding:16px 18px 14px;background:var(--wash);border-left:2px solid var(--c);font-size:15px;line-height:1.8;color:var(--ink);cursor:auto}
+.deep p{margin:0}
+.deep .cite{margin-top:10px;padding-top:9px;border-top:1px dashed var(--line);font-size:13px;line-height:1.7;color:var(--ink2)}
+.deep .cite span{display:inline-block;font-weight:700;color:var(--c);margin-right:10px;letter-spacing:.08em}
+.deep i{font-style:italic}
+.legend{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:var(--ink3);margin-left:auto;--c:var(--plum)}.legend .more{width:20px;height:20px;cursor:default}
+.facts>div:first-child{border-top:2px solid var(--ink)}
+.facts dt{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(20px,2vw,25px);line-height:1.2;color:var(--c)}
+.facts dd{margin:0;font-size:16px;color:var(--ink)}
+@media(max-width:520px){.facts>div{grid-template-columns:minmax(0,1fr) auto}.facts dd{grid-column:1}.deep{padding:14px 14px 12px}}
+/* accordions */
+details{border-bottom:1px solid var(--hair)}
+details>summary{cursor:pointer;list-style:none;padding:15px 36px 15px 0;position:relative;font-weight:700;font-size:17px}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before,details>summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:1.5px;background:var(--c);transition:transform .2s}
+details>summary::after{transform:rotate(90deg)}
+details[open]>summary::after{transform:rotate(0)}
+details>summary:hover{color:var(--c)}
+details>summary small{font-weight:400;color:var(--ink3);font-size:13.5px;margin-left:8px}
+.acc{margin-top:28px}
+.dc{padding:0 0 18px;color:var(--ink2)}
+.dc ul{margin:0 0 .6em;padding-left:1.1em}
+.dc li{margin:.25em 0}
+.dc li::marker{color:var(--c)}
+.dc p{margin:.2em 0 .7em}
+.dc details{border-bottom:1px dashed var(--hair);margin-left:0}
+.dc details>summary{font-size:15.5px;padding-block:11px}
+.scroll{overflow-x:auto;margin:.4em 0 1em;background:linear-gradient(to right,var(--bg) 30%,transparent) left/36px 100% no-repeat local,linear-gradient(to left,var(--bg) 30%,transparent) right/36px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(60,30,70,.2),transparent) left/10px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(60,30,70,.2),transparent) right/10px 100% no-repeat scroll,var(--bg)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.5}
+th{text-align:left;padding:8px 12px 8px 0;font-weight:700;font-size:13px;color:var(--ink3);border-bottom:1.5px solid var(--ink);white-space:nowrap}
+td{padding:9px 12px 9px 0;border-bottom:1px solid var(--hair);vertical-align:top;color:var(--ink)}
+td:first-child{min-width:6em;font-weight:700}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.lv{font-size:13px;font-weight:700;color:var(--c);white-space:nowrap;margin-left:6px}
+.flag{border-left:2px solid var(--coral);padding:4px 0 4px 12px;margin:.6em 0;color:var(--ink)}
+/* patient sheet */
+.pt{margin-top:36px;border:0;background:var(--coralbg);padding:0 22px}
+.pt>summary{color:var(--coral);font-size:19px;padding-block:18px;font-family:"Noto Serif TC",serif;font-weight:900}
+.pt>summary::before,.pt>summary::after{background:var(--coral);right:2px}
+.ptc{padding:0 0 18px;font-size:18px;line-height:1.75;color:var(--ink)}
+.ptc ul{margin:0 0 .6em;padding-left:1.1em}
+.ptc li::marker{color:var(--coral)}
+.ptc h4{font-size:15px;margin:14px 0 2px;color:var(--coral)}
+.ptc th{border-color:var(--coral);color:var(--coral)}
+.ptc .scroll{background:none}
+.ptrow{display:flex;justify-content:flex-end;background:var(--coralbg);padding:0 22px 16px;margin-top:-1px}
+.ptrow .tl{color:var(--coral)}
+.note{font-size:13.5px;color:var(--ink3)}
+figure img{mix-blend-mode:multiply}
+.ch h2 span{display:inline-block}
+#ov th{font-size:.75em}
+.ptc table{min-width:30em}
+.chips{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media(min-width:960px){.seg .l{font-size:15px}}
+@media(max-width:600px){.hero figure img{max-height:200px;object-fit:contain}.index ol{grid-template-columns:1fr 1fr;column-gap:16px}.index .p{display:none}.index li a{grid-template-columns:1.8em minmax(0,1fr)}.index .t{font-size:15px}}
+.src{margin-top:26px;font-size:13.5px;color:var(--ink3);line-height:1.6}
+.src b{color:var(--ink2)}
+/* overlay */
+#ov{position:fixed;inset:0;z-index:50;background:var(--bg);overflow:auto;padding:calc(env(safe-area-inset-top,0px) + 24px) var(--g) 48px}
+#ov .in{max-width:880px;margin:0 auto;font-size:clamp(20px,2.4vw,25px);line-height:1.8}
+#ov h3{font-size:clamp(28px,4vw,44px);color:var(--coral);margin:8px 0 18px}
+#ov h4{color:var(--coral);margin:20px 0 4px;font-size:.8em}
+#ov table{font-size:clamp(17px,2vw,21px)}
+#ov th{border-color:var(--coral);color:var(--coral)}
+#ov .x{position:sticky;top:0;float:right;font-size:16px;font-weight:700;text-decoration:underline;text-underline-offset:4px;background:var(--bg);padding:6px 0 6px 12px;min-height:40px}
+footer{padding-block:48px 80px}
+footer h2{font-size:30px;margin-bottom:16px}
+footer p{max-width:62em;color:var(--ink2);font-size:15px}
+#top{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;background:var(--bg);color:var(--ink);border:1px solid var(--line);font-size:13px;font-weight:700;padding:9px 14px;min-height:40px}
+.hide{display:none!important}
+@media(max-width:600px){
+ body{font-size:16px}.brand{display:none}.bar .row{gap:12px}
+ .ch{padding-block:40px 36px}.pt{padding:0 16px}.ptrow{padding:0 16px 14px}
+ table{font-size:13.5px}.ptc{font-size:17px}.dk{display:none}
+}
+@media(prefers-reduced-motion:reduce){details>summary::after{transition:none}}
+@media print{.bar,#top,.tools,.ptrow{display:none}}
+/* ---- prenatal additions ---- */
+.stag{display:inline-block;margin-left:6px;font-size:10.5px;font-weight:700;letter-spacing:.04em;color:var(--ink3);border:1px solid var(--line);padding:0 4px;border-radius:3px;vertical-align:.15em;white-space:nowrap}
+.emsrc{font-size:12px;color:var(--ink3);margin:2px 0 8px;line-height:1.6}
+.fee{font:700 12px/1 "Noto Sans TC",system-ui,sans-serif;font-style:normal;display:inline-block;padding:4px 7px 3px;border:1.5px solid var(--coral);color:var(--coral);background:var(--bg);border-radius:999px;vertical-align:.3em;margin-left:8px;letter-spacing:.04em;white-space:nowrap}
+.fee::before{content:"$ ";font-weight:900}
+.fee.gov{border-color:var(--p2);color:var(--p2)}.fee.gov::before{content:"✓ "}
+.fee.part{border-style:dashed;border-color:var(--p3);color:var(--p3)}.fee.part::before{content:"± "}
+td .fee{margin-left:0;vertical-align:baseline}
+.note .fee{vertical-align:baseline;margin-left:0}
+.facts dt small{display:block;font-family:"Noto Sans TC",sans-serif;font-weight:700;font-size:13px;color:var(--ink3);letter-spacing:.04em;margin-top:4px}
+.deep h5{font-size:13px;letter-spacing:.08em;color:var(--c);margin:12px 0 4px}
+.deep h5:first-child{margin-top:0}
+.deep ul{margin:0 0 .4em;padding-left:1.1em}.deep li{margin:.2em 0}.deep li::marker{color:var(--c)}
+.deep table{margin:.4em 0 .8em;max-width:22em}
+.deep p+p{margin-top:.5em}
+.deep .also{margin-top:10px;padding-top:9px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.deep a,.dc a,.lede a{color:var(--c);text-decoration:underline;text-underline-offset:3px}
+.sub{font-family:"Noto Sans TC",sans-serif;font-weight:700;letter-spacing:0;font-size:19px;margin:34px 0 10px;color:var(--c)}
+.ch .spread>div>.sub:first-child{margin-top:0}
+.lede{margin:0 0 18px;color:var(--ink2);font-size:15.5px}
+.nut td:first-child{white-space:nowrap}
+.nut td:nth-child(2){font-weight:700;color:var(--c)}
+td small{display:block;font-size:12px;color:var(--ink3);font-weight:400;white-space:normal;margin-top:2px}
+.price{min-width:44em}
+.price td.n{white-space:normal}
+.price td.r{font-weight:700;color:var(--c);white-space:nowrap}
+.price tr.g td{background:var(--wash);font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--ink2);padding:6px 10px}
+.qa details>summary{font-size:16px}
+/* hero band (weeks) */
+.lane .dot{position:absolute;top:-1px;width:9px;height:9px;border-radius:50%;background:var(--p4);transform:translateX(-50%)}
+.lane .dot b{position:absolute;top:13px;left:50%;transform:translateX(-50%);font-size:11px;color:var(--ink3);font-weight:500;font-variant-numeric:tabular-nums}
+.seg.fz{background-image:repeating-linear-gradient(135deg,transparent 0 4px,rgba(251,248,243,.55) 4px 6px)}
+.band .note{margin-top:18px}
+@media(max-width:760px){.lane .dot b{display:none}.lane .dot:nth-child(odd) b{display:block}}
+/* week finder */
+.wk{padding-block:34px 30px;border-bottom:1px solid var(--line);scroll-margin-top:calc(var(--barH,96px) + 8px);--c:var(--plum)}
+.wkhead{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:flex-end;justify-content:space-between}
+.wk h2{font-family:"Noto Serif TC",serif;font-size:clamp(26px,3vw,36px)}
+.wk h2 small{display:block;font-family:"Noto Sans TC",sans-serif;font-weight:500;font-size:14px;color:var(--ink3);letter-spacing:0;margin-top:8px}
+.wkctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.step{width:40px;height:40px;border:1.5px solid var(--ink);border-radius:50%;font-size:20px;font-weight:700;line-height:1}
+.step:hover{background:var(--ink);color:var(--bg)}
+.wkin{display:flex;align-items:baseline;gap:6px;font-family:"Noto Serif TC",serif;font-weight:900}
+.wkin input{width:2.6em;font:inherit;font-size:34px;text-align:center;border:0;border-bottom:2px solid var(--plum);background:none;color:var(--plum);padding:0;-moz-appearance:textfield}
+.wkin input::-webkit-inner-spin-button,.wkin input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.wkin span{font-size:18px}
+.dt{display:flex;flex-direction:column;font-size:12px;color:var(--ink3);font-weight:700;gap:2px}
+.dt input{font:inherit;font-size:14px;font-weight:400;color:var(--ink);background:none;border:1px solid var(--line);padding:5px 6px;min-height:36px}
+.gaout{font-size:14px;color:var(--ink2);min-width:8em}
+.wkstrip{display:grid;grid-template-columns:repeat(37,minmax(30px,1fr));gap:3px;margin-top:22px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.wkstrip button{height:36px;font-size:13px;font-variant-numeric:tabular-nums;border-top:4px solid var(--t);background:var(--bg2);color:var(--ink2)}
+.wkstrip button:hover{background:var(--wash);color:var(--ink)}
+.wkstrip button.on{background:var(--ink);color:var(--bg)}
+.wkstrip button.v::after{content:"";display:block;width:4px;height:4px;border-radius:50%;background:currentColor;margin:1px auto 0;opacity:.6}
+.wkcard{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:22px;border-top:2px solid var(--ink)}
+@media(min-width:900px){.wkcard{grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,5fr)}}
+.wkcard>div{padding:16px 22px 16px 0}
+@media(min-width:900px){.wkcard>div+div{padding-left:22px;border-left:1px solid var(--line)}}
+@media(max-width:899px){.wkcard>div+div{border-top:1px solid var(--hair)}}
+.wkcard .big{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(52px,7vw,84px);line-height:.9;color:var(--t,var(--plum))}
+.wkcard .big small{font-size:.3em;margin-left:6px;color:var(--ink2)}
+.wkcard .tri{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--t);margin-top:8px}
+.wkcard .sz{font-size:18px;font-weight:700;margin-top:10px}
+.wkcard .sz span{display:block;font-size:14px;font-weight:400;color:var(--ink3)}
+.wkcard h4{font-size:13px;letter-spacing:.1em;color:var(--t,var(--plum));margin:0 0 4px}
+.wkcard h4+p{margin:0 0 14px;font-size:16px;line-height:1.75}
+.wkcard .chk{background:var(--wash);padding:10px 12px;font-size:15px;border-left:2px solid var(--t)}
+.wkbtns{display:flex;gap:24px;flex-wrap:wrap;justify-content:flex-end;margin-top:12px}
+/* weekly accordions */
+#weeks details>summary{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:12px;align-items:baseline}
+#weeks summary .w{font-family:"Noto Serif TC",serif;font-weight:900;font-size:22px;color:var(--t)}
+#weeks summary small{margin-left:0}
+#weeks .tr{font-family:"Noto Sans TC",sans-serif;font-size:13px;font-weight:700;letter-spacing:.1em;color:var(--ink3);padding:22px 0 6px;border-bottom:1.5px solid var(--ink)}
+#weeks .dc{display:grid;grid-template-columns:minmax(0,1fr);gap:6px 24px}
+@media(min-width:700px){#weeks .dc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#weeks .dc h4{font-size:13px;letter-spacing:.1em;color:var(--t);margin:6px 0 2px}
+#weeks .dc p{margin:0;color:var(--ink)}
+#weeks .dc .chk{grid-column:1/-1;background:var(--wash);padding:8px 12px;border-left:2px solid var(--t);margin-top:6px}
+#ov .wkcard{border-top:0;display:block}#ov .wkcard>div{padding:0;border:0}
+#ov .wkcard h4{font-size:.7em;margin-top:18px}#ov .wkcard h4+p{font-size:1em}
+#ov .wkcard .big{font-size:clamp(56px,9vw,96px)}
+@media(max-width:600px){.wkhead{display:block}.wkctl{margin-top:14px}.wkstrip{grid-template-columns:repeat(37,34px)}}
+@media print{.wkstrip,.wkctl,.wkbtns{display:none}}
+/* QA fixes */
+#weeks details{scroll-margin-top:calc(var(--barH,96px) + 12px)}
+#weeks summary small{margin-left:8px}
+.nw{white-space:nowrap}
+.price{min-width:40em}
+.price th:first-child,.price td:first-child{position:sticky;left:0;background:var(--bg);z-index:1}
+.price tr.g td{position:static}
+#ov{overflow-x:hidden}#ov .in{overflow-x:auto}
+#ov .x{font-size:19px;padding:10px 4px 10px 16px;min-height:48px}
+@media(max-width:600px){#top{opacity:.9}}
+/* embryology */
+.emb{grid-column:1/-1;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.emb h4 small{display:inline-block;margin-left:10px;font-weight:500;letter-spacing:0;color:var(--ink3);font-size:12.5px}
+.emb ul{margin:4px 0 10px;padding-left:1.1em;color:var(--ink)}.emb li{margin:.2em 0}.emb li::marker{color:var(--t,var(--c))}
+.emfs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:6px}
+.emf{margin:0;background:#fff;border:1px solid var(--hair);padding:8px}
+.emf img{width:100%;height:auto;max-height:340px;object-fit:contain;background:#fff;mix-blend-mode:normal}
+.emf figcaption{font-size:13.5px;line-height:1.6;color:var(--ink);margin-top:6px}
+.emf figcaption span{display:block;font-size:11.5px;color:var(--ink3);margin-top:2px}
+.emref{font-size:12.5px;color:var(--ink3);margin:6px 0 0}
+.wkcard .emb{padding:16px 0 0}
+@media(min-width:900px){.wkcard>.emb{padding-left:0;border-left:0}}
+#ov .emb ul{font-size:1em}#ov .emf figcaption{font-size:.7em}
+.credits{font-size:13px;color:var(--ink2);line-height:1.7;padding-left:1.2em}
+.emfs{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),380px))}
+.emf a{display:block;cursor:zoom-in}
+.emf figcaption::after{content:"點圖可放大";display:block;font-size:11px;color:var(--ink3);margin-top:2px}
+
+/* ===== views: list / grid / story + 4 styles (Version 1) ===== */
+/* --- themes --- */
+:root[data-style="paper"]{--bg:#f4efe6;--bg2:#ebe2d2;--wash:#efe5d6;--hair:#e3d7c4;--line:#d3c4ac;--ink:#28211c;--ink2:#4d4238;--ink3:#6a5d50;--plum:#b8452f;--p1:#23395b;--p2:#1f716c;--p3:#9a5c10;--p4:#8e4062;--coral:#b8452f;--gr:10px;--gsh:0 1px 0 rgba(60,40,20,.08),0 8px 18px -8px rgba(60,40,20,.35)}
+:root[data-style="picto"]{--bg:#f1f0ec;--bg2:#e5e4df;--wash:#e8e7e2;--hair:#d6d5cf;--line:#bdbcb5;--ink:#141414;--ink2:#333;--ink3:#555;--plum:#d8361f;--p1:#2457c5;--p2:#1f7a4d;--p3:#a86b00;--p4:#5b3fb0;--coral:#d8361f;--gr:0px;--gsh:none}
+:root[data-style="water"]{--bg:#fffdf8;--bg2:#f7f1ea;--wash:#f8f1ea;--hair:#eee4da;--line:#e0d3c5;--ink:#2e2a33;--ink2:#514b58;--ink3:#6c6573;--plum:#93466f;--p1:#2f6f9f;--p2:#2f7d62;--p3:#a85d27;--p4:#6c55a0;--coral:#c4563a;--gr:22px;--gsh:0 10px 30px -14px rgba(90,70,110,.35)}
+:root{--gr:4px;--gsh:0 1px 0 rgba(31,27,45,.05)}
+body,.bar,.ch,.plate,.facts>div{transition:background-color .5s,color .5s,border-color .5s}
+:root[data-style="picto"] h1,:root[data-style="picto"] .plate h2,:root[data-style="picto"] .gk{font-family:"Noto Sans TC",system-ui,sans-serif;letter-spacing:-.01em}
+:root[data-style="picto"] .plate figure img{filter:none}
+
+/* --- which list shows --- */
+.gv,.gnav{display:none}
+:root[data-view="grid"] .gv,:root[data-view="story"] .gv{display:grid}
+:root[data-view="story"] .gnav{display:flex}
+:root[data-view="grid"] dl.facts,:root[data-view="story"] dl.facts,
+:root[data-view="grid"] .glist,:root[data-view="story"] .glist{display:none}
+:root[data-view="grid"] .legend,:root[data-view="story"] .legend{visibility:hidden}
+
+/* --- grid --- */
+.gv{grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:18px;margin:6px 0 10px;--c2:var(--c,var(--plum))}
+.wv{grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr))}
+.gc{position:relative;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--hair);border-radius:var(--gr);box-shadow:var(--gsh);overflow:hidden;cursor:pointer;
+ transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s;outline-offset:3px}
+.gc:hover,.gc:focus-visible{transform:translateY(-4px);border-color:var(--c2);box-shadow:0 14px 28px -14px rgba(31,27,45,.35)}
+.gi{aspect-ratio:1/1;overflow:hidden;background:var(--bg2)}
+.gi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.wv .gi{background:#fff}.wv .gi img{object-fit:contain;padding:6px}
+.gc:hover .gi img{transform:scale(1.06)}
+.gb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.gk{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(24px,2.4vw,30px);line-height:1.1;color:var(--t,var(--c2));letter-spacing:.01em;word-break:keep-all;overflow-wrap:anywhere}
+.gk small{font-size:.5em;margin-left:3px;color:var(--ink2)}
+.gt{margin:0;font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.45}
+.gt small{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:var(--ink3)}
+.gt .fee{vertical-align:.1em;margin-left:6px}
+.gd{margin:0;font-size:13.5px;line-height:1.6;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.gd .fee{font-size:11px;padding:2px 5px;margin-left:4px;vertical-align:.05em}
+.gx{display:none}
+/* style flavours */
+:root[data-style="paper"] .gc:nth-child(3n+1){transform:rotate(-.6deg)}:root[data-style="paper"] .gc:nth-child(3n+2){transform:rotate(.5deg)}
+:root[data-style="paper"] .gc:hover{transform:rotate(0) translateY(-5px)}
+:root[data-style="paper"] .gk{font-family:"Noto Sans TC",sans-serif;font-weight:900}
+:root[data-style="picto"] .gc{border:2px solid var(--ink)}
+:root[data-style="picto"] .gc:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink)}
+:root[data-style="picto"] .gb{border-top:2px solid var(--ink)}
+:root[data-style="picto"] .gk{font-weight:900;text-transform:uppercase}
+:root[data-style="water"] .gc{border-color:transparent}
+:root[data-style="water"] .gk{font-weight:700}
+
+/* --- reveal motion --- */
+@media (prefers-reduced-motion:no-preference){
+ .gv .gc{opacity:0;translate:0 22px}
+ .gv .gc.in{opacity:1;translate:0 0;transition:opacity .6s ease calc(var(--i)*70ms),translate .7s cubic-bezier(.2,.8,.2,1) calc(var(--i)*70ms),transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+ .gv .gc.in .gk{animation:kup .7s cubic-bezier(.2,.8,.2,1) calc(var(--i)*70ms + 120ms) both}
+ @keyframes kup{from{opacity:0;transform:translateY(10px);letter-spacing:.2em}to{opacity:1;transform:none}}
+ ::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
+}
+
+/* --- story (翻閱) --- */
+:root[data-view="story"] .gv{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 8% 18px;margin-inline:-8px;scrollbar-width:thin;overscroll-behavior-x:contain}
+:root[data-view="story"] .gc{flex:0 0 min(92%,720px);scroll-snap-align:center;flex-direction:row;cursor:default;transform:none;opacity:.55;scale:.96;transition:opacity .4s,scale .5s cubic-bezier(.2,.8,.2,1)}
+:root[data-view="story"] .gc.cur,:root[data-view="story"] .gc:only-child{opacity:1;scale:1}
+:root[data-view="story"] .gc:hover{transform:none}
+:root[data-view="story"] .gi{flex:0 0 44%;aspect-ratio:auto;min-height:320px}
+:root[data-view="story"] .gb{padding:22px 24px;overflow:auto;max-height:520px}
+:root[data-view="story"] .gk{font-size:clamp(34px,4vw,52px)}
+:root[data-view="story"] .gt{font-size:17px}
+:root[data-view="story"] .gd{-webkit-line-clamp:unset;font-size:15px;color:var(--ink)}
+:root[data-view="story"] .gx{display:block;font-size:14.5px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:10px;margin-top:6px}
+:root[data-view="story"] .gx [hidden]{display:block!important}
+:root[data-view="story"] .qv .gd,:root[data-view="story"] .wv .gd{display:none}
+:root[data-view="story"] .gx .emfs{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+@media(max-width:640px){:root[data-view="story"] .gc{flex-direction:column;flex-basis:88%}:root[data-view="story"] .gi{min-height:0;aspect-ratio:4/3;flex:none}:root[data-view="story"] .gb{max-height:none}}
+.gnav{align-items:center;justify-content:center;gap:18px;margin:2px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;color:var(--ink3)}
+.gnav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);font-size:18px;transition:background .2s,color .2s}
+.gnav button:hover{background:var(--ink);color:var(--bg)}
+
+/* --- dialog --- */
+#gdlg{border:0;padding:0;width:min(760px,94vw);max-height:88vh;border-radius:calc(var(--gr) + 4px);background:var(--bg);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.45);overflow:auto}
+#gdlg::backdrop{background:rgba(25,20,35,.45);backdrop-filter:blur(3px)}
+@media (prefers-reduced-motion:no-preference){#gdlg[open]{animation:dlgin .4s cubic-bezier(.2,.8,.2,1)}#gdlg.out{animation:dlgout .18s ease forwards}
+ @keyframes dlgin{from{opacity:0;transform:translateY(24px) scale(.97)}}@keyframes dlgout{to{opacity:0;transform:translateY(12px) scale(.98)}}}
+#gdlg .x{position:sticky;top:0;float:right;margin:10px 10px 0 0;padding:8px 14px;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:999px;z-index:2}
+#gdlgB{padding:0 26px 26px}
+#gdlg .dh{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:20px;align-items:end;padding-top:18px}
+#gdlg .dh img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--gr);background:var(--bg2)}
+#gdlg .gk{font-size:clamp(36px,6vw,58px);color:var(--plum)}
+#gdlg h3{margin:6px 0 0;font-size:19px}#gdlg h3 small{margin-left:8px;font-size:13px;color:var(--ink3)}
+#gdlg .dd{margin-top:16px;font-size:16px;line-height:1.75}#gdlg .dd p+p{margin-top:.5em}
+#gdlg .dd .also{margin-top:10px;padding-top:9px;border-top:1px dashed var(--line);font-size:15px;color:var(--ink2)}
+#gdlg .dd .dc{display:grid;gap:6px 24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+#gdlg .dd h4{font-size:13px;letter-spacing:.1em;color:var(--plum);margin:8px 0 2px}
+@media(max-width:560px){#gdlg .dh{grid-template-columns:110px 1fr}}
+
+/* --- dock --- */
+.dock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));translate:-50% 0;z-index:30;display:flex;align-items:center;gap:10px;padding:6px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;box-shadow:0 10px 30px -12px rgba(31,27,45,.35)}
+.segc{display:flex;gap:2px;background:var(--bg2);border-radius:999px;padding:3px}
+.vb{padding:7px 14px;border-radius:999px;font-size:14px;font-weight:700;color:var(--ink2);min-height:36px;transition:background .25s,color .25s}
+.vb[aria-checked="true"]{background:var(--ink);color:var(--bg)}
+.swc{display:flex;gap:6px;padding-right:4px}
+.sw{width:34px;height:34px;border-radius:50%;overflow:hidden;border:2px solid transparent;padding:0;transition:transform .25s,border-color .25s;position:relative}
+.sw img{width:100%;height:100%;object-fit:cover;display:block}
+.sw span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.sw[aria-checked="true"]{border-color:var(--ink);transform:scale(1.12)}
+.sw:hover{transform:scale(1.12)}
+#top{bottom:84px!important}
+main{padding-bottom:80px}
+@media(max-width:480px){.dock{gap:6px;padding:5px}.vb{padding:7px 10px;font-size:13px}.sw{width:30px;height:30px}}
+@media print{.dock,.gnav,.vpick{display:none!important}}
+
+/* --- Version 1 picker --- */
+.vpick{padding-block:34px 10px;border-top:1px solid var(--line)}
+.vph h2{font-family:"Noto Sans TC",sans-serif;font-weight:700;font-size:22px;margin:0}
+.vph small{display:block;font-weight:500;font-size:14px;color:var(--ink3);margin-top:6px}
+.vps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-top:18px}
+.vpc{text-align:left;display:flex;flex-direction:column;gap:4px;padding:10px 10px 14px;border:1.5px solid var(--hair);border-radius:12px;background:var(--bg);transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s}
+.vpc:hover{transform:translateY(-3px);box-shadow:0 12px 24px -14px rgba(31,27,45,.4)}
+.vpc[aria-checked="true"]{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink)}
+.vpi{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:6px}
+.vpi img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;background:var(--bg2)}
+.vpc b{font-size:17px}.vpc small{font-size:13px;color:var(--ink3)}
+.vpv{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:20px}
+.vpv>span{font-weight:700;font-size:14px;color:var(--ink2)}
+.vpv p{margin:0;font-size:13.5px;color:var(--ink3);flex-basis:100%}
+/* mobile tune */
+.vb{white-space:nowrap}
+#top{bottom:96px!important}
+@media(max-width:600px){
+ .gv{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .wv{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gb{padding:9px 10px 11px}
+ .gk{font-size:21px}
+ .gt{font-size:13px}.gd{font-size:12.5px;-webkit-line-clamp:2}
+ .gt small{display:block;margin:2px 0 0}
+}
+@media(max-width:400px){.vb{padding:7px 9px;font-size:12.5px}.swc{gap:4px}.sw{width:28px;height:28px}}
+:root[data-view="story"] .gi{display:flex;align-items:center;justify-content:center}:root[data-view="story"] .gi img{object-fit:contain;height:auto;max-height:100%}
+:root[data-view="story"] .gi{background:var(--bg)}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="wrap row">
+    <a class="brand" data-to="top" role="link" tabindex="0">產檢衛教速查</a>
+    <label class="search"><input id="q" type="search" placeholder="搜尋：NIPT、羊膜穿刺、糖水、GBS、葉酸" aria-label="搜尋全文" autocomplete="off"><button class="tl" id="next" type="button">下一筆</button></label>
+    <span class="hits" id="hits"></span>
+  </div>
+  <nav class="wrap chips" id="chips" aria-label="章節">
+    <a data-to="wk" role="link" tabindex="0"><span>◎</span>週數快查</a><a data-to="ch1" role="link" tabindex="0"><span>1</span>第一次產檢</a><a data-to="ch2" role="link" tabindex="0"><span>2</span>首診 Q&amp;A・營養</a><a data-to="ch3" role="link" tabindex="0"><span>3</span>14 次產檢</a><a data-to="ch4" role="link" tabindex="0"><span>4</span>第一孕期</a><a data-to="ch5" role="link" tabindex="0"><span>5</span>第二孕期</a><a data-to="ch6" role="link" tabindex="0"><span>6</span>第三孕期</a><a data-to="ch7" role="link" tabindex="0"><span>7</span>疫苗</a><a data-to="ch8" role="link" tabindex="0"><span>8</span>每週指南</a><a data-to="ch9" role="link" tabindex="0"><span>9</span>院所比價</a><a data-to="ch10" role="link" tabindex="0"><span>10</span>補助</a><a data-to="refs" role="link" tabindex="0">出處</a>
+  </nav>
+</div>
+
+<main class="wrap">
+<header class="hero">
+  <div>
+    <h1>產檢<br>衛教速查<small>14 次公費產檢・自費項目・<span class="nw">每週寶寶與爸媽</span></small></h1>
+    <p class="byline">依國健署《孕婦健康手冊》產檢時程、疾管署疫苗建議、台灣 DRIs 第八版整理｜院所價格查核至 2026 年 12 月</p>
+  </div>
+  <figure><img src="img/hero.webp" alt="種子與週數弧線" width="1536" height="1024"></figure>
+</header>
+
+<section class="theses" aria-label="重點">
+  <div><div class="v">14 次產檢</div><div class="k">公費・8 週起，第 40 週止</div></div>
+  <div><div class="v">3 次超音波</div><div class="k">8–16 週・20 週前後・32 週後</div></div>
+  <div><div class="v">24–28 週</div><div class="k">75 g 糖水＋貧血檢驗（公費）</div></div>
+  <div><div class="v">35–37 週</div><div class="k">乙型鏈球菌（GBS）篩檢</div></div>
+</section>
+
+<section class="band" aria-label="孕週時間軸">
+  <h2>0 → 40 週・什麼時候做什麼</h2>
+  <div class="axis" id="axis"></div>
+  <div class="lane first" id="lane1"></div>
+  <div class="lane" id="lane2"></div>
+  <div class="lane" id="lane3"></div>
+  <div class="lane" id="lane4"></div>
+  <div class="lane" id="lane5"></div>
+  <p class="note">● ＝公費產檢（14 次）　<i class="fee">自費</i>＝需自付；<i class="fee gov">公費</i>＝國健署／疾管署補助；<i class="fee part">補差額</i>＝公費但院所常收差額</p>
+</section>
+
+<!-- week finder -->
+<section class="wk" id="wk" aria-label="週數快查">
+  <div class="wkhead">
+    <h2>週數快查<small>看診時直接點病人的週數</small></h2>
+    <div class="wkctl">
+      <button class="step" type="button" id="wkPrev" aria-label="前一週">−</button>
+      <label class="wkin"><input id="wkNum" type="number" min="4" max="41" value="12" inputmode="numeric" aria-label="孕週"><span>週</span></label>
+      <button class="step" type="button" id="wkNext" aria-label="下一週">＋</button>
+      <label class="dt">最後月經<input id="lmp" type="date" aria-label="最後一次月經第一天"></label>
+      <label class="dt">預產期<input id="edd" type="date" aria-label="預產期"></label>
+      <span class="gaout" id="gaOut"></span>
+    </div>
+  </div>
+  <div class="wkstrip" id="wkStrip" role="tablist" aria-label="選擇孕週"></div>
+  <div class="wkcard" id="wkCard" aria-live="polite"></div>
+  <div class="wkbtns"><button class="tl" type="button" id="wkBig">大字給病人看</button><a class="tl" data-to="ch8" role="link" tabindex="0">看全部 40 週</a></div>
+</section>
+
+<section class="index" aria-label="目錄">
+  <h2>目錄</h2>
+  <ol>
+    <li><a data-to="ch1" role="link" tabindex="0" style="--c:var(--plum)"><span class="n">1</span><span class="t">第一次產檢做什麼</span><span class="p">6–12 週</span></a></li>
+    <li><a data-to="ch2" role="link" tabindex="0" style="--c:var(--p3)"><span class="n">2</span><span class="t">首診 Q&amp;A・營養素劑量</span><span class="p">首診</span></a></li>
+    <li><a data-to="ch3" role="link" tabindex="0" style="--c:var(--p4)"><span class="n">3</span><span class="t">14 次公費產檢逐次表</span><span class="p">8–40 週</span></a></li>
+    <li><a data-to="ch4" role="link" tabindex="0" style="--c:var(--p2)"><span class="n">4</span><span class="t">第一孕期篩檢</span><span class="p">&lt;14 週</span></a></li>
+    <li><a data-to="ch5" role="link" tabindex="0" style="--c:var(--p1)"><span class="n">5</span><span class="t">第二孕期檢查</span><span class="p">14–28 週</span></a></li>
+    <li><a data-to="ch6" role="link" tabindex="0" style="--c:var(--p3)"><span class="n">6</span><span class="t">第三孕期檢查</span><span class="p">29–40 週</span></a></li>
+    <li><a data-to="ch7" role="link" tabindex="0" style="--c:var(--p4)"><span class="n">7</span><span class="t">孕期疫苗</span><span class="p">流感・百日咳・RSV</span></a></li>
+    <li><a data-to="ch8" role="link" tabindex="0" style="--c:var(--plum)"><span class="n">8</span><span class="t">每週寶寶・媽媽・爸爸</span><span class="p">4–40 週</span></a></li>
+    <li><a data-to="ch9" role="link" tabindex="0" style="--c:var(--p1)"><span class="n">9</span><span class="t">院所自費項目比價</span><span class="p">4 院所</span></a></li>
+    <li><a data-to="ch10" role="link" tabindex="0" style="--c:var(--p2)"><span class="n">10</span><span class="t">補助與資源</span><span class="p">2026</span></a></li>
+  </ol>
+</section>
+
+<section class="vpick" id="vpick" aria-label="風格與瀏覽方式"></section>
+
+<div class="tools">
+  <button class="tl" id="openAll" type="button">全部展開</button>
+  <button class="tl" id="closeAll" type="button">全部收合</button>
+  <button class="tl" id="openPt" type="button">只展開看診說明</button>
+  <span class="legend"><i class="more" aria-hidden="true"></i>＝怎麼做・結果判讀</span>
+</div>
+
+<!-- 1 第一次產檢 -->
+<section class="ch" id="ch1"><div class="spread">
+<div class="plate"><div class="num">1</div><h2>第一次產檢<span>做什麼</span></h2><p class="meta">公費第 1 次（約 8 週）＋第 2 次（約 12 週）</p>
+<figure><img src="img/ch01.webp" alt="孕婦手冊與幼苗" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<dl class="facts">
+<div><dt>確認懷孕</dt><dd>驗孕・陰道超音波看胚囊位置與心跳</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：確認懷孕"></button><div class="deep" hidden>
+<h5>怎麼做</h5><p>5 週左右陰道超音波可見子宮內胚囊；6–7 週可見胎兒心跳；頭臀長（CRL）在 14 週前推算週數最準。</p>
+<h5>結果代表什麼</h5><ul><li><b>子宮內胚囊＋心跳</b>：確認子宮內孕，發孕婦健康手冊。</li><li><b>CRL 推算與月經週數差 &gt;7 天</b>：以超音波週數重訂預產期。</li><li><b>看不到胚囊但 β-hCG 已 &gt;1,500–3,500 mIU/mL</b>：需排除子宮外孕，48 小時追蹤 hCG。</li><li><b>CRL ≥7 mm 無心跳</b>：符合萎縮性胚囊／流產，1–2 週再確認。</li></ul></div></div>
+<div><dt>問診</dt><dd>家族史・過去病史・過去孕產史・本胎症狀・菸酒藥物</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：問診"></button><div class="deep" hidden>
+<p>重點：慢性病（高血壓、糖尿病、甲狀腺、癲癇、紅斑性狼瘡）、正在吃的藥、過去流產／早產／子癲前症／妊娠糖尿病、家族遺傳病（海洋性貧血、SMA、唐氏症）、夫妻年齡、是否人工生殖。</p><p class="cite"><span>手冊</span>孕婦健康手冊第 2 次產檢問診項目：家庭疾病史、過去疾病史、過去孕產史、本胎不適症狀、成癮習慣查詢</p></div></div>
+<div><dt>身體檢查</dt><dd>體重・身高・血壓・甲狀腺・乳房・骨盆腔</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：身體檢查"></button><div class="deep" hidden>
+<ul><li>算孕前 BMI → 決定整個孕期增重目標（見第 2 章）。</li><li>血壓 ≥140/90 mmHg 且在 20 週前 → 慢性高血壓，屬子癲前症高風險。</li><li>骨盆腔內診不是每次都做，首診視情況。</li></ul></div></div>
+<div><dt>血液常規 CBC</dt><dd>血色素・MCV・血小板・白血球 <i class="fee gov">公費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：血液常規"></button><div class="deep" hidden>
+<h5>怎麼做</h5><p>抽血，第 2 次產檢（約 12 週）。</p>
+<h5>結果代表什麼</h5><ul><li><b>Hb &lt;11 g/dL</b>：孕期貧血 → 驗 ferritin；&lt;30 ng/mL 多為缺鐵，補鐵。</li><li><b>MCV &lt;80 fL</b>：缺鐵或<b>海洋性貧血帶因</b> → 先生也要驗 MCV；夫妻都 &lt;80 → 做基因檢查（符合者公費減免）。</li><li><b>血小板 &lt;100k</b>：需鑑別妊娠性血小板低下、ITP 等。</li></ul></div></div>
+<div><dt>血型・Rh 因子</dt><dd>ABO＋RhD <i class="fee gov">公費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：血型"></button><div class="deep" hidden>
+<ul><li><b>Rh 陽性</b>（台灣 &gt;99%）：無需處置。</li><li><b>Rh 陰性</b>（約 0.3%）：驗抗體；未致敏者 28 週及產後 72 小時內打抗 D 免疫球蛋白（多為自費），出血、羊穿後也要打。</li></ul></div></div>
+<div><dt>德國麻疹抗體</dt><dd>Rubella IgG <i class="fee gov">公費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：德國麻疹"></button><div class="deep" hidden>
+<ul><li><b>陽性</b>：已有保護力。</li><li><b>陰性</b>：孕期避免接觸出疹病人；孕期<b>不可</b>打 MMR（活性疫苗），產後儘速打 1 劑 MMR（免費）。</li></ul></div></div>
+<div><dt>B 型肝炎</dt><dd>HBsAg・HBeAg <i class="fee gov">公費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：B型肝炎"></button><div class="deep" hidden>
+<ul><li><b>HBsAg 陰性</b>：寶寶按時程打 B 肝疫苗。</li><li><b>HBsAg 陽性</b>：寶寶出生 24 小時內（愈快愈好）打 <b>HBIG＋B 肝疫苗</b>。</li><li><b>HBeAg 陽性或病毒量高</b>：母嬰垂直感染風險高 → 轉肝膽科，第三孕期起口服抗病毒藥（符合條件健保給付）。</li></ul><p class="cite"><span>手冊</span>特殊情況未能在第 2 次驗者，可改在第 8 次（32 週）驗</p></div></div>
+<div><dt>梅毒・愛滋</dt><dd>VDRL／RPR・HIV <i class="fee gov">公費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：梅毒愛滋"></button><div class="deep" hidden>
+<ul><li><b>VDRL/RPR 陽性</b>：TPPA 確認 → 盤尼西林治療，可避免先天梅毒；32 週再驗一次。</li><li><b>HIV 陽性</b>：抗病毒治療＋產程處置＋寶寶預防投藥，垂直感染可降到 1–2% 以下。</li></ul></div></div>
+<div><dt>尿液常規</dt><dd>尿蛋白・尿糖（每次產檢都驗） <i class="fee gov">公費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：尿液"></button><div class="deep" hidden>
+<ul><li><b>尿蛋白 ≥1+</b> 合併血壓高 → 懷疑子癲前症，驗尿蛋白／肌酸酐比。</li><li><b>尿糖陽性</b>：孕期腎閾值下降偶可見，持續陽性則提早血糖檢查。</li><li>白血球、亞硝酸鹽陽性 → 尿路感染，孕期無症狀菌尿也要治療。</li></ul></div></div>
+<div><dt>第 1 次超音波</dt><dd>8–16 週：心跳・著床位置・胎數・預產期 <i class="fee gov">公費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第1次超音波"></button><div class="deep" hidden><p>雙胞胎要在 14 週前判定絨毛膜性（單絨毛膜雙胞胎需每 2 週追蹤）。</p></div></div>
+<div><dt>衛教指導（第 1 次）</dt><dd>流產徵兆・高危險妊娠・孕期營養 <i class="fee gov">公費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：衛教"></button><div class="deep" hidden><p>國健署「孕婦產前健康照護衛教指導」共 2 次：確認懷孕至未滿 17 週 1 次、29 週以上 1 次。內容含菸酒檳榔、營養、情緒、母乳、生產計畫。</p></div></div>
+<div><dt>首診可加做</dt><dd>甲狀腺・SMA・X 脆折症・TORCH・維生素 D <i class="fee">自費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：首診自費"></button><div class="deep" hidden><p>詳細做法與判讀見<a data-to="ch4" role="link" tabindex="0">第 4 章 第一孕期篩檢</a>；價格見<a data-to="ch9" role="link" tabindex="0">第 9 章</a>。</p></div></div>
+</dl>
+<details class="pt"><summary>看診說明・第一次產檢</summary><div class="ptc">
+<ul><li>今天：確認<b>寶寶在子宮內、有心跳</b>，算出<b>預產期</b></li>
+<li>12 週左右：<b>抽血</b>（貧血、血型、B 肝、梅毒、愛滋、德國麻疹）＋驗尿</li>
+<li>每天吃 <b>葉酸 400 μg</b>，至少吃到 12 週</li>
+<li><b>不喝酒、不抽菸</b>，咖啡一天 1 杯以內</li>
+<li>大量出血、劇烈腹痛、吐到喝水都吐 → <b>立刻回診</b></li>
+<li>11–14 週：可考慮<b>唐氏症篩檢</b>（自費，見下次說明）</li></ul></div></details>
+<div class="ptrow"><button class="tl" type="button" data-big>大字給病人看</button></div>
+<p class="src"><b>出處</b>　國民健康署《孕婦健康手冊》產前檢查項目；國健署「產檢項目及各項檢驗補助費用」（2021-11-15 修訂）。</p>
+</div></div></section>
+
+<!-- 2 Q&A 營養 -->
+<section class="ch c3" id="ch2"><div class="spread">
+<div class="plate"><div class="num">2</div><h2>首診 Q&amp;A<span>・營養素劑量</span></h2><p class="meta">第一孕期媽媽最常問的問題</p>
+<figure><img src="img/ch08.webp" alt="孕期營養食材" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<h3 class="sub">營養素：每天要補多少</h3>
+<div class="scroll"><table class="nut">
+<thead><tr><th>營養素</th><th>孕期每日建議</th><th>怎麼補</th><th>上限 / 注意</th></tr></thead>
+<tbody>
+<tr><td>葉酸</td><td class="n">600 μg</td><td>懷孕前 1 個月起<b>補充劑 400 μg/天</b>，至少到 12 週（多數人整個孕期都吃）。曾生過神經管缺陷寶寶、服抗癲癇藥：<b>4 mg/天</b>（醫囑）</td><td class="n">補充劑上限 1,000 μg（高劑量需醫囑）</td></tr>
+<tr><td>鐵</td><td class="n">15 mg<br>第三孕期 45 mg</td><td>第三孕期每天<b>補 30 mg</b>；已貧血（Hb&lt;11）元素鐵 60–120 mg；配維生素 C，與鈣片、茶、咖啡隔 2 小時</td><td class="n">上限 40 mg（治療貧血例外）；便秘多喝水</td></tr>
+<tr><td>鈣</td><td class="n">1,000 mg</td><td>乳品 2 杯（約 500 mg）＋豆腐、深綠蔬菜、小魚乾；不喝奶者補 500–600 mg</td><td class="n">上限 2,500 mg</td></tr>
+<tr><td>維生素 D</td><td class="n">400 IU（10 μg）</td><td>曬太陽、魚、蛋黃；驗出缺乏（25-OH-D &lt;20 ng/mL）補 1,000–2,000 IU</td><td class="n">上限 2,000 IU（50 μg）</td></tr>
+<tr><td>碘</td><td class="n">225 μg</td><td>用<b>加碘鹽</b>、每週海帶／紫菜／海魚；孕婦維他命多含 150 μg</td><td class="n">上限 1,000 μg；甲狀腺病人先問醫師</td></tr>
+<tr><td>DHA（ω-3）</td><td class="n">200–300 mg</td><td>每週 2–3 份<b>低汞魚</b>（鮭魚、鯖魚、秋刀魚、鱸魚）；不吃魚者補充劑</td><td class="n">避開鯊魚、旗魚、鮪魚、油魚等大型魚</td></tr>
+<tr><td>蛋白質</td><td class="n">+10 g（約 60–70 g）</td><td>每天多 1 份豆魚蛋肉（1 顆蛋或 1 杯豆漿）</td><td class="n">—</td></tr>
+<tr><td>熱量</td><td class="n">第二、三孕期 +300 kcal</td><td>第一孕期不用多吃；約多一杯牛奶＋一份水果</td><td class="n">不必「一人吃兩人補」</td></tr>
+<tr><td>維生素 B12</td><td class="n">2.6 μg</td><td>全素者一定要補充</td><td class="n">—</td></tr>
+<tr><td>鋅</td><td class="n">15 mg</td><td>肉、海鮮、堅果、全穀</td><td class="n">上限 35 mg</td></tr>
+<tr><td>膽鹼</td><td class="n">約 410 mg（+20）</td><td>蛋黃、肉、黃豆</td><td class="n">多數孕婦維他命含量不足，靠飲食</td></tr>
+<tr><td>維生素 A</td><td class="n">500 μg RE<br>第三孕期 600</td><td>深色蔬果的 β-胡蘿蔔素即可</td><td class="n">上限 3,000 μg（10,000 IU）：<b>避免</b>高劑量 A 酸、大量豬肝</td></tr>
+<tr><td>咖啡因</td><td class="n">&lt;200 mg</td><td>約中杯美式 1 杯；茶、可樂、巧克力也算</td><td class="n">—</td></tr>
+<tr><td>酒精</td><td class="n">0</td><td>沒有安全劑量</td><td class="n">含料理酒、補酒</td></tr>
+</tbody></table></div>
+<p class="note">數值：國健署《國人膳食營養素參考攝取量》第八版（孕期增加量）；DHA 為國際共識建議（台灣未訂 DRI）；葉酸高劑量依 ACOG／USPSTF。</p>
+
+<h3 class="sub">孕期體重增加目標（依孕前 BMI）</h3>
+<div class="scroll"><table>
+<thead><tr><th>孕前 BMI</th><th>整個孕期</th><th>第二、三孕期每週</th></tr></thead>
+<tbody>
+<tr><td>&lt;18.5</td><td class="n">12.5–18 kg</td><td class="n">約 0.5 kg</td></tr>
+<tr><td>18.5–24.9</td><td class="n">11.5–16 kg</td><td class="n">約 0.5 kg</td></tr>
+<tr><td>25.0–29.9</td><td class="n">7–11.5 kg</td><td class="n">約 0.3 kg</td></tr>
+<tr><td>≥30</td><td class="n">5–9 kg</td><td class="n">約 0.2 kg</td></tr>
+</tbody></table></div>
+<p class="note">第一孕期約增加 0.5–2 kg 即可。雙胞胎目標較高（正常 BMI 約 17–25 kg）。</p>
+
+<h3 class="sub">首診 Q&amp;A</h3>
+<div class="acc qa">
+<details><summary>預產期怎麼算？</summary><div class="dc"><p>最後一次月經第一天 <b>＋9 個月 7 天</b>（或＋280 天）。月經不規則、或 14 週前超音波頭臀長與月經週數差超過 7 天 → 以超音波為準。人工生殖：以植入日推算。上方「週數快查」可直接輸入日期換算。</p></div></details>
+<details><summary>什麼時候看得到心跳？沒看到要擔心嗎？</summary><div class="dc"><p>陰道超音波約 6–7 週可見。若排卵較晚，週數會比月經算的小，1–2 週後再看即可；胚胎 ≥7 mm 仍無心跳才診斷流產。</p></div></details>
+<details><summary>流產機率多少？是不是我做錯了什麼？</summary><div class="dc"><p>已知懷孕約 10–15% 會在早期流產，年齡愈大愈高（40 歲以上約 1/3）。多數原因是<b>胚胎染色體異常</b>，與搬重物、上班、性生活、打電腦無關。</p></div></details>
+<details><summary>有一點出血怎麼辦？</summary><div class="dc"><ul><li>少量咖啡色或粉紅色分泌物、無腹痛：常見，可休息觀察，下次產檢告知。</li><li><b>鮮紅色、量像月經、有血塊、合併腹痛或單側劇痛、頭暈</b> → 立即就醫（排除流產、子宮外孕）。</li><li>Rh 陰性出血者需評估打抗 D 免疫球蛋白。</li></ul></div></details>
+<details><summary>孕吐很嚴重怎麼辦？</summary><div class="dc"><ul><li>少量多餐、起床先吃蘇打餅、避開油膩與味道重的食物、喝薑茶。</li><li>可用維生素 B6（10–25 mg，一天 3–4 次）或 B6＋doxylamine 合併劑（醫囑）。</li><li>一天吐 &gt;3–4 次、喝水都吐、尿少、體重掉 &gt;5% → <b>妊娠劇吐</b>，需打點滴。多數 12–16 週改善。</li></ul></div></details>
+<details><summary>可以喝咖啡、茶、手搖飲嗎？</summary><div class="dc"><p>咖啡因每天 &lt;200 mg：約中杯美式 1 杯，或茶 2 杯。手搖飲注意糖分，全糖一杯約 50–60 g 糖。</p></div></details>
+<details><summary>哪些東西不能吃？</summary><div class="dc"><ul><li><b>生食</b>：生魚片、生蠔、半熟蛋、生菜沙拉沒洗淨、未全熟的肉 → 李斯特菌、弓漿蟲。</li><li><b>未殺菌</b>的奶、軟質乳酪；冷藏煙燻肉品要加熱。</li><li><b>大型魚</b>（汞）：鯊魚、旗魚、鮪魚、油魚、劍旗魚。</li><li><b>酒精</b>：完全不喝，含麻油雞酒、燒酒雞。</li><li><b>中藥、補品、草藥茶</b>：先問醫師（如當歸、紅花、薏仁大量）。</li><li>豬肝每週不超過 1 次（維生素 A 過量）。</li></ul></div></details>
+<details><summary>要吃哪些保健品？孕婦維他命要選什麼？</summary><div class="dc"><p>基本款：<b>葉酸 400 μg＋碘 150 μg＋維生素 D 400 IU</b>（孕婦綜合維他命多已含）。第二孕期後依飲食補鈣、DHA；第三孕期補鐵。不要同時吃多種綜合維他命，避免維生素 A、葉酸重複超量。</p></div></details>
+<details><summary>可以運動嗎？什麼運動好？</summary><div class="dc"><p>沒有禁忌症者，每週累積 <b>150 分鐘中等強度</b>（能說話但不能唱歌）：快走、游泳、孕婦瑜伽、固定式腳踏車。避免碰撞、跌倒風險高的運動（籃球、滑雪、騎馬）、仰躺過久（16 週後）、高溫環境。出血、前置胎盤、子宮頸短、早產徵兆者先暫停。</p></div></details>
+<details><summary>可以有性生活嗎？</summary><div class="dc"><p>正常懷孕可以，不會造成流產。有出血、前置胎盤、早期破水、早產徵兆、子宮頸閉鎖不全者暫停。</p></div></details>
+<details><summary>可以泡溫泉、三溫暖、坐飛機嗎？</summary><div class="dc"><ul><li>溫泉／三溫暖：第一孕期避免核心體溫 &gt;39°C（與神經管缺陷有關），泡澡水溫 &lt;38°C、10 分鐘內。</li><li>飛機：16–28 週最舒適；多數航空公司 36 週後（多胞胎 32 週）限制登機，28 週後常需醫師證明。長途飛行多起身、多喝水、穿彈性襪。</li></ul></div></details>
+<details><summary>生病可以吃藥、照 X 光、看牙嗎？</summary><div class="dc"><ul><li>普拿疼（acetaminophen）是孕期首選退燒止痛；避免 NSAIDs（尤其 20 週後）、A 酸、部分抗生素（tetracycline）。</li><li>牙科 X 光、胸部 X 光劑量極低，穿鉛衣即可；牙周病建議在第二孕期治療。</li><li>慢性病用藥不要自行停藥，先跟醫師討論。</li></ul></div></details>
+<details><summary>可以染燙頭髮、擦保養品、做指甲嗎？</summary><div class="dc"><p>染燙髮的吸收量很少，建議第一孕期後、通風良好處進行。保養品避免 <b>A 酸類（retinoids）、高濃度水楊酸</b>；防曬、保濕可正常用。</p></div></details>
+<details><summary>家裡有養貓狗可以嗎？</summary><div class="dc"><p>可以。貓砂由家人清理（弓漿蟲），若自己清要戴手套、每天清。不餵貓生肉。</p></div></details>
+<details><summary>先生抽菸怎麼辦？</summary><div class="dc"><p>二手菸、三手菸都會增加流產、早產、低體重、嬰兒猝死風險。請先生戒菸（戒菸專線 0800-636363，戒菸門診有補助），至少不在家中與車內抽。電子菸、加熱菸同樣有害。</p></div></details>
+<details><summary>要做哪些自費檢查？一定要做嗎？</summary><div class="dc"><p>都不是強制。最常被討論的是<b>唐氏症篩檢</b>（第一孕期唐篩 或 NIPT）、<b>高層次超音波</b>、<b>子癲前症篩檢</b>、<b>SMA 帶因</b>。依年齡、家族史、預算選擇，見<a data-to="ch4" role="link" tabindex="0">第 4 章</a>與<a data-to="ch9" role="link" tabindex="0">第 9 章價目</a>。</p></div></details>
+<details><summary>上班族：產檢假、陪產檢假有幾天？</summary><div class="dc"><p>依《性別平等工作法》：孕婦<b>產檢假 7 天</b>、配偶<b>陪產檢及陪產假 7 天</b>，薪資照給。可用半天或小時請。產假 8 週（56 天）。</p></div></details>
+<details><summary>什麼情況要馬上回醫院？</summary><div class="dc"><ul><li>大量陰道出血、持續腹痛或單側劇痛</li><li>吐到無法進食喝水、尿很少</li><li>發燒 ≥38°C</li><li>（20 週後）嚴重頭痛、視力模糊、上腹痛、突然水腫 → 子癲前症</li><li>（28 週後）胎動明顯變少、規則宮縮、破水</li></ul></div></details>
+</div>
+<details class="pt"><summary>看診說明・營養補充</summary><div class="ptc">
+<div class="scroll"><table><thead><tr><th>吃什麼</th><th>每天多少</th><th>什麼時候</th></tr></thead><tbody>
+<tr><td>葉酸</td><td>400 μg</td><td>現在起，至少到 12 週</td></tr>
+<tr><td>碘</td><td>150 μg 補充＋加碘鹽</td><td>整個孕期</td></tr>
+<tr><td>維生素 D</td><td>400 IU</td><td>整個孕期</td></tr>
+<tr><td>鈣</td><td>1,000 mg（奶 2 杯）</td><td>整個孕期</td></tr>
+<tr><td>DHA</td><td>200–300 mg 或每週魚 2–3 次</td><td>第二孕期起</td></tr>
+<tr><td>鐵</td><td>30 mg</td><td>第三孕期（貧血者更早）</td></tr></tbody></table></div>
+<ul><li>體重：前 3 個月只要增加 <b>0.5–2 公斤</b></li><li>不吃生食、大型魚、酒</li></ul></div></details>
+<div class="ptrow"><button class="tl" type="button" data-big>大字給病人看</button></div>
+<p class="src"><b>出處</b>　國健署《國人膳食營養素參考攝取量》第八版；國健署《孕婦健康手冊》營養衛教；ACOG Committee Opinion（運動、咖啡因、孕期體重）；IOM 2009 孕期增重建議；性別平等工作法第 15 條。</p>
+</div></div></section>
+
+<!-- 3 14 次產檢 -->
+<section class="ch c4" id="ch3"><div class="spread">
+<div class="plate"><div class="num">3</div><h2>14 次公費產檢<span>逐次表</span></h2><p class="meta">國健署 2021-07-01 起：10 次 → 14 次，2026 年未變</p>
+<figure><img src="img/ch06.webp" alt="十四塊踏腳石的小徑" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<p class="lede">每次都有的<b>例行檢查</b>：問診（出血、腹痛、頭痛、痙攣）・體重・血壓・胎心音・胎位・水腫・靜脈曲張・尿蛋白・尿糖。下表只列「該次多出來」的項目。</p>
+<dl class="facts visits">
+<div><dt>第 1 次<small>8 週</small></dt><dd>例行檢查＋流產徵兆・高危險妊娠・孕期營養衛教</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第1次"></button><div class="deep" hidden><p>此時常同時做<b>第 1 次公費超音波</b>（8–16 週）與<b>第 1 次衛教指導</b>（&lt;17 週）。補助：醫療院所 340 元。</p><p class="also">同時期可考慮：NIPT（≥10 週）<i class="fee">自費</i>・SMA／X 脆折症／甲狀腺 <i class="fee">自費</i></p></div></div>
+<div><dt>第 2 次<small>12 週</small></dt><dd>首次完整檢查＋抽血：CBC・血型・Rh・德國麻疹・B 肝・梅毒・HIV・尿液常規</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第2次"></button><div class="deep" hidden><p>問診（家族史、過去病史、孕產史、成癮習慣）、身體檢查（身高體重、血壓、甲狀腺、乳房、骨盆腔、胸腹部）。每項結果判讀見<a data-to="ch1" role="link" tabindex="0">第 1 章</a>。德國麻疹陰性 → 產後免費 MMR。</p><p class="also">11–13⁺⁶ 週：<b>第一孕期唐氏症篩檢</b>・<b>早期子癲前症篩檢</b>・頸部透明帶 <i class="fee">自費</i></p></div></div>
+<div><dt>第 3 次<small>16 週</small></dt><dd>例行檢查＋早產防治衛教</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第3次"></button><div class="deep" hidden><p>此時機可做：<b>四指標母血唐氏篩檢</b>（15–20 週）<i class="fee">自費</i>、<b>羊膜穿刺</b>（16–20 週，符合資格補助）。</p></div></div>
+<div><dt>第 4 次<small>20 週</small></dt><dd>例行檢查＋早產防治衛教＋<b>第 2 次公費超音波</b></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第4次"></button><div class="deep" hidden><p>公費超音波（20 週前後）：胎數、胎兒大小、心跳、胎盤位置、羊水量。初產婦多在 18–20 週感到胎動。</p><p class="also">20–24 週：<b>高層次超音波</b> <i class="fee">自費</i></p></div></div>
+<div><dt>第 5 次<small>24 週</small></dt><dd>例行檢查＋早產徵兆・孕期營養衛教＋<b>75 g 糖水</b>＋<b>貧血檢驗</b></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第5次"></button><div class="deep" hidden><p>妊娠糖尿病篩檢與貧血檢驗於 24–28 週擇一次產檢做（第 5 或第 6 次），判讀見<a data-to="ch5" role="link" tabindex="0">第 5 章</a>。需空腹 8 小時。</p><p class="also">22–26 週：胎兒心臟超音波 <i class="fee">自費</i></p></div></div>
+<div><dt>第 6 次<small>28 週</small></dt><dd>例行檢查（未做糖水者此次做）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第6次"></button><div class="deep" hidden><p>進入第三孕期。開始數胎動。Rh 陰性者 28 週打抗 D 免疫球蛋白。</p><p class="also">28–36 週：<b>百日咳 Tdap</b> <i class="fee">自費</i>・<b>RSV 疫苗</b> <i class="fee">自費</i></p></div></div>
+<div><dt>第 7 次<small>30 週</small></dt><dd>例行檢查＋第 2 次衛教指導（29 週以上）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第7次"></button><div class="deep" hidden><p>衛教內容：早產徵兆、子癲前症警訊、母乳哺育、生產計畫、產後憂鬱。</p></div></div>
+<div><dt>第 8 次<small>32 週</small></dt><dd>例行檢查＋<b>VDRL 梅毒等實驗室檢驗</b>＋<b>第 3 次公費超音波</b></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第8次"></button><div class="deep" hidden><p>公費超音波（32 週後）：心跳、胎兒大小、胎位、胎盤位置、羊水量。第 2 次未驗 B 肝者此次補驗。</p></div></div>
+<div><dt>第 9 次<small>34 週</small></dt><dd>例行檢查</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第9次"></button><div class="deep" hidden><p>可開始準備待產包、討論生產方式。</p></div></div>
+<div><dt>第 10 次<small>36 週</small></dt><dd>例行檢查＋<b>乙型鏈球菌篩檢</b>（35–37 週）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第10次"></button><div class="deep" hidden><p>GBS 公費補助 500 元（35 週至未滿 38 週），院所可能收差額。36 週起常做胎兒監視器 NST <i class="fee">自費</i>。胎位不正者討論外轉術或剖腹。</p></div></div>
+<div><dt>第 11 次<small>37 週</small></dt><dd>例行檢查</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第11次"></button><div class="deep" hidden><p>37 週＝足月。認識產兆：規則宮縮、破水、落紅。</p></div></div>
+<div><dt>第 12 次<small>38 週</small></dt><dd>例行檢查</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第12次"></button><div class="deep" hidden><p>評估子宮頸、胎頭下降；預約剖腹者多排在 38–39 週。</p></div></div>
+<div><dt>第 13 次<small>39 週</small></dt><dd>例行檢查</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第13次"></button><div class="deep" hidden><p>39 週起可與醫師討論選擇性引產（低風險初產婦引產不增加剖腹率）。</p></div></div>
+<div><dt>第 14 次<small>40 週</small></dt><dd>例行檢查</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第14次"></button><div class="deep" hidden><p>過預產期：41 週前建議安排引產；等待期間每週 1–2 次 NST＋羊水量評估。</p></div></div>
+</dl>
+<h3 class="sub">公費加碼項目</h3>
+<dl class="facts">
+<div><dt>超音波 ×3</dt><dd>8–16 週・20 週前後・32 週後，各補助 550 元 <i class="fee gov">公費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：超音波3次"></button><div class="deep" hidden><ul><li>第 1 次：確定心跳、著床位置、胎數、胎兒大小、預產期</li><li>第 2 次：胎數、大小測量、心跳、胎盤位置、羊水量</li><li>第 3 次：心跳、大小測量、胎位、胎盤位置、羊水量</li></ul><p>公費超音波<b>不是</b>高層次超音波，不做細部器官篩檢。其餘每次產檢的超音波多為自費（約 550–800 元／次）。</p></div></div>
+<div><dt>妊娠糖尿病篩檢</dt><dd>24–28 週，75 g OGTT 空腹・1 小時・2 小時 <i class="fee part">補差額</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：妊娠糖尿病"></button><div class="deep" hidden><p>見<a data-to="ch5" role="link" tabindex="0">第 5 章</a>。補助 280 元；禾馨等院所常收差額約 300 元。</p></div></div>
+<div><dt>貧血檢驗</dt><dd>24–28 週，全套血液＋血小板 <i class="fee part">補差額</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：貧血"></button><div class="deep" hidden><p>補助 130 元。Hb &lt;10.5 g/dL（第二孕期）或 &lt;11（第三孕期）為貧血。</p></div></div>
+<div><dt>乙型鏈球菌</dt><dd>35 週至未滿 38 週，補助 500 元 <i class="fee part">補差額</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：GBS"></button><div class="deep" hidden><p>見<a data-to="ch6" role="link" tabindex="0">第 6 章</a>。</p></div></div>
+<div><dt>衛教指導 ×2</dt><dd>確認懷孕至 &lt;17 週・≥29 週，各 100 元 <i class="fee gov">公費</i></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：衛教2次"></button><div class="deep" hidden><p>另母嬰親善院所每次產檢有母乳衛教（共 14 次）。</p></div></div>
+</dl>
+<details class="pt"><summary>看診說明・14 次產檢時間表</summary><div class="ptc">
+<div class="scroll"><table><thead><tr><th>週數</th><th>這次特別做</th></tr></thead><tbody>
+<tr><td>8</td><td>超音波看心跳、算預產期</td></tr>
+<tr><td>12</td><td>抽血＋驗尿（唐氏症篩檢可同時期做）</td></tr>
+<tr><td>16・20</td><td>20 週超音波；20–24 週高層次（自費）</td></tr>
+<tr><td>24–28</td><td>喝糖水驗血糖＋驗貧血（空腹 8 小時）</td></tr>
+<tr><td>28・30</td><td>開始數胎動；打百日咳、RSV 疫苗</td></tr>
+<tr><td>32</td><td>抽血驗梅毒＋超音波</td></tr>
+<tr><td>34・36</td><td>35–37 週驗乙型鏈球菌</td></tr>
+<tr><td>37–40</td><td>每週一次，注意產兆</td></tr></tbody></table></div></div></details>
+<div class="ptrow"><button class="tl" type="button" data-big>大字給病人看</button></div>
+<p class="src"><b>出處</b>　國民健康署「產檢項目及各項檢驗補助費用」（彰化縣衛生局轉載，2021-11-15 修訂）；國健署「110 年 7 月 1 日擴大產檢懶人包」；衛福部〈14 次公費產檢 給媽咪與寶寶最安心的守護〉。</p>
+</div></div></section>
+
+<!-- 4 第一孕期 -->
+<section class="ch c2" id="ch4"><div class="spread">
+<div class="plate"><div class="num">4</div><h2>第一孕期<span>篩檢</span></h2><p class="meta">懷孕未滿 14 週・多數為自費</p>
+<figure><img src="img/ch02.webp" alt="發芽的種子" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<h3 class="sub">唐氏症（染色體）篩檢與診斷：怎麼選</h3>
+<div class="scroll"><table>
+<thead><tr><th>項目</th><th>週數</th><th>檢出率</th><th>性質</th><th>參考價</th></tr></thead>
+<tbody>
+<tr><td>第一孕期唐氏症篩檢（初唐）</td><td class="n">11–13⁺⁶</td><td class="n">約 85–90%</td><td>篩檢</td><td class="n">2,500–3,300</td></tr>
+<tr><td>二指標（中唐）</td><td class="n">15–20</td><td class="n">約 60–65%</td><td>篩檢</td><td class="n">約 1,500–2,000</td></tr>
+<tr><td>四指標（中唐）</td><td class="n">15–20</td><td class="n">約 80%</td><td>篩檢</td><td class="n">2,000–2,500</td></tr>
+<tr><td>NIPT／NIPS</td><td class="n">≥10</td><td class="n">&gt;99%（T21）</td><td>篩檢</td><td class="n">18,000–38,000</td></tr>
+<tr><td>絨毛膜取樣 CVS</td><td class="n">10–13</td><td class="n">≈100%</td><td>診斷（侵入性）</td><td class="n">約 7,000–10,600</td></tr>
+<tr><td>羊膜穿刺</td><td class="n">16–20</td><td class="n">≈100%</td><td>診斷（侵入性）</td><td class="n">7,900–10,000</td></tr>
+</tbody></table></div>
+<p class="note">篩檢＝算機率，高風險要再做診斷；診斷＝直接看胎兒染色體。價格見<a data-to="ch9" role="link" tabindex="0">第 9 章逐院比較</a>。</p>
+<dl class="facts">
+<div><dt>第一孕期唐篩<i class="fee">自費</i></dt><dd>頸部透明帶＋PAPP-A＋free β-hCG＋年齡</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第一孕期唐篩"></button><div class="deep" hidden>
+<h5>怎麼做</h5><p>11–13⁺⁶ 週（頭臀長 45–84 mm）。超音波量<b>頸部透明帶（NT）</b>＋抽血驗 PAPP-A、free β-hCG，以軟體結合年齡算 21、18、13 號三染色體風險。多數院所同時做<b>早期結構超音波</b>與<b>子癲前症風險</b>。禾馨的 OSCAR 一站式：約 90 分鐘內出報告。</p>
+<h5>結果代表什麼</h5><ul><li><b>低風險（&lt;1/1,000）</b>：不需進一步檢查。</li><li><b>中間風險（1/270–1/1,000）</b>：可加做 NIPT。</li><li><b>高風險（≥1/270）</b>：建議羊膜穿刺或 CVS（符合國健署產前遺傳診斷補助）；也可先 NIPT。</li><li><b>NT ≥3.5 mm</b>（不論風險值）：建議侵入性檢查＋基因晶片、胎兒心臟超音波（心臟病、其他症候群風險高）。</li><li>PAPP-A 偏低：與胎兒生長遲滯、子癲前症相關，需追蹤。</li></ul>
+<p class="cite"><span>限制</span>偽陽性約 5%；無法篩檢神經管缺陷（需中期 AFP 或超音波）</p></div></div>
+<div><dt>早期結構超音波<i class="fee">自費</i></dt><dd>11–13⁺⁶ 週看頭骨、腹壁、四肢、心臟四腔</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：早期結構"></button><div class="deep" hidden><p>可提早發現無腦症、腹壁裂、全前腦、嚴重心臟缺陷、胎兒水腫、肢體缺損。約可找出一半的重大結構異常，但不能取代 20–24 週高層次超音波。國泰 1,500 元、禾馨 1,800 元。</p></div></div>
+<div><dt>NIPT／NIPS<i class="fee">自費</i></dt><dd>抽媽媽血分析胎兒游離 DNA，≥10 週</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：NIPT"></button><div class="deep" hidden>
+<h5>怎麼做</h5><p>抽媽媽 10 mL 血，分析胎盤來源的游離 DNA（cfDNA）。基本型看 21、18、13 號與性染色體；進階型加其他染色體、微缺失（如 22q11.2）；PRO 版加單基因疾病。報告約 7–14 天。</p>
+<h5>結果代表什麼</h5><ul><li><b>低風險</b>：T21 漏掉機率極低（&lt;1/1,000），但<b>不保證</b>其他異常。</li><li><b>高風險</b>：T21 陽性預測值依年齡約 50–90%（年輕孕婦較低），<b>一定要羊穿或 CVS 確認</b>，不可直接終止妊娠。</li><li><b>無法判讀（no-call）</b>：胎兒 DNA 比例 &lt;4%（體重高、週數太早），可 1–2 週後重抽；重複失敗本身染色體異常風險較高，建議侵入性檢查。</li><li>性染色體、微缺失結果偽陽性較多。</li></ul>
+<p class="cite"><span>限制</span>不檢查神經管缺陷、結構異常；雙胞胎、器官移植、母親本身染色體異常會影響</p></div></div>
+<div><dt>絨毛膜取樣 CVS<i class="fee">自費</i></dt><dd>10–13 週經腹取胎盤絨毛，最早的確診</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：CVS"></button><div class="deep" hidden><p>超音波導引細針取絨毛 → 染色體核型（2–3 週）／快速 QF-PCR（2–3 天）／基因晶片。流產風險約 0.2–0.5%。約 1% 為胎盤局限性嵌合，需再羊穿確認。適合 NT 很厚、家族單基因疾病（如海洋性貧血）需早期診斷者。</p></div></div>
+<div><dt>早期子癲前症篩檢<i class="fee">自費</i></dt><dd>11–13⁺⁶ 週：血壓＋子宮動脈血流＋PlGF</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：子癲前症篩檢"></button><div class="deep" hidden>
+<h5>怎麼做</h5><p>FMF 演算法：平均動脈壓（MAP）、子宮動脈搏動指數（UtA-PI）、胎盤生長因子 PlGF（±PAPP-A）＋病史。</p>
+<h5>結果代表什麼</h5><ul><li><b>高風險（≥1/100）</b>：16 週前開始<b>每晚低劑量阿斯匹靈 100–150 mg</b>，吃到 36 週 → 早發型子癲前症（&lt;34 週）約減少 6 成（ASPRE 試驗）。</li><li><b>低風險</b>：常規量血壓。</li><li>病史高風險（慢性高血壓、糖尿病、腎病、自體免疫、前胎子癲前症）不論篩檢結果都建議阿斯匹靈。</li></ul><p class="cite"><span>價格</span>禾馨 2,200・國泰 2,400・馬偕 2,400；台北市補助 800 元</p></div></div>
+<div><dt>SMA 帶因篩檢<i class="fee">自費</i></dt><dd>脊髓性肌肉萎縮症 SMN1 基因套數</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：SMA"></button><div class="deep" hidden><p>抽媽媽血。台灣帶因率約 1/40–1/50。</p><ul><li><b>2 套</b>：一般風險（極少數為 2+0 帶因，無法排除）。</li><li><b>1 套＝帶因者</b>：先生也要驗；夫妻皆帶因 → 胎兒 1/4 機率罹病 → CVS／羊穿診斷。</li></ul><p>新生兒 SMA 篩檢自 2026-07-01 起納入公費新生兒篩檢，但孕期帶因篩檢仍自費（約 2,000–2,500 元）。</p></div></div>
+<div><dt>X 染色體脆折症<i class="fee">自費</i></dt><dd>FMR1 基因 CGG 重複次數</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：X脆折"></button><div class="deep" hidden><ul><li><b>&lt;45 次</b>：正常。</li><li><b>45–54 次</b>：灰色地帶，下一代擴增風險低。</li><li><b>55–200 次＝前突變帶因</b>：傳給胎兒時可能擴增成全突變（&gt;200，男孩智能障礙），重複數愈多風險愈高 → 遺傳諮詢＋產前診斷。</li></ul></div></div>
+<div><dt>海洋性貧血<i class="fee part">部分公費</i></dt><dd>先看 MCV；夫妻都 &lt;80 fL → 基因檢查</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：海洋性貧血"></button><div class="deep" hidden><p>台灣帶因率約 6%（甲型約 4.5%、乙型約 1–2%）。夫妻同型帶因 → 胎兒 1/4 為重型（甲型重型＝胎兒水腫；乙型重型需終身輸血）。符合條件者基因檢查每案最高減免 2,000 元，產前診斷可再補助。</p></div></div>
+<div><dt>擴展型帶因者篩檢<i class="fee">自費</i></dt><dd>一次驗數十到數百種隱性遺傳病</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：帶因篩檢"></button><div class="deep" hidden><p>禾馨分 6 種、53 種、341 種等版本（16,000–46,000 元）。結果多數人會帶 1–2 個隱性基因，重點是夫妻是否帶<b>同一種</b>。建議孕前做最好。</p></div></div>
+<div><dt>甲狀腺功能<i class="fee">自費</i></dt><dd>TSH・free T4・抗 TPO 抗體</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：甲狀腺"></button><div class="deep" hidden><ul><li>第一孕期 TSH 正常上限約 <b>4.0 mIU/L</b>（無院內孕期參考值時）。</li><li><b>TSH &gt;4 或 &gt;2.5 合併抗 TPO 陽性</b>：考慮 levothyroxine。</li><li>TSH 低、free T4 高：多為妊娠暫時性（hCG 刺激），需與 Graves 病鑑別。</li><li>已在吃甲狀腺藥者：確認懷孕後劑量常需增加 20–30%。</li></ul></div></div>
+<div><dt>TORCH／CMV・弓漿蟲<i class="fee">自費</i></dt><dd>IgG／IgM 抗體</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：TORCH"></button><div class="deep" hidden><ul><li><b>IgG＋、IgM−</b>：過去感染，有保護力（CMV 仍可能再感染但風險低）。</li><li><b>IgG−</b>：沒有抗體 → 加強衛生（勤洗手、不吃生肉、貓砂交給別人、避免親吻幼兒口水）。</li><li><b>IgM＋</b>：可能近期感染或偽陽性 → 驗 IgG avidity（親和力），低親和力＝近 3–4 個月內感染 → 轉胎兒醫學評估。</li></ul></div></div>
+<div><dt>維生素 D・基礎血清<i class="fee">自費</i></dt><dd>25-OH-D・肝腎功能・空腹血糖・HbA1c</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：維生素D"></button><div class="deep" hidden><ul><li>25-OH-D &lt;20 ng/mL：缺乏，補 1,000–2,000 IU/天。</li><li>第一孕期 HbA1c ≥6.5% 或空腹 ≥126 mg/dL：孕前即有糖尿病（overt DM）。</li><li>HbA1c 5.7–6.4% 或空腹 92–125：高風險，提早做 OGTT 並控制飲食。</li></ul></div></div>
+</dl>
+<details class="pt"><summary>看診說明・唐氏症篩檢怎麼選</summary><div class="ptc">
+<ul><li><b>篩檢</b>只是算機率；<b>羊膜穿刺</b>才是確定診斷</li>
+<li><b>初唐</b>（11–14 週）：抽血＋超音波，準確度約 9 成，約 2,500–3,300 元</li>
+<li><b>NIPT</b>（10 週以上）：只要抽血，準確度 &gt;99%，約 1.8–3.8 萬元</li>
+<li><b>四指標</b>（15–20 週）：抽血，約 8 成，錯過初唐的選擇</li>
+<li>結果高風險 → <b>羊膜穿刺</b>（16–20 週），34 歲以上或高風險政府補助最高 7,000 元</li>
+<li>任何篩檢都不能取代 <b>20–24 週高層次超音波</b></li></ul></div></details>
+<div class="ptrow"><button class="tl" type="button" data-big>大字給病人看</button></div>
+<p class="src"><b>出處</b>　FMF（Fetal Medicine Foundation）第一孕期篩檢；ACOG Practice Bulletin No. 226（2020）；ISUOG 第一孕期超音波指引；ASPRE trial（Rolnik DL, NEJM 2017;377:613）；ATA 2017 孕期甲狀腺指引；三總王晨宇醫師〈產前遺傳診斷檢查補助升級〉（2026-09）；禾馨官網第一孕期產檢、NIPS 說明頁。</p>
+</div></div></section>
+
+<!-- 5 第二孕期 -->
+<section class="ch c1" id="ch5"><div class="spread">
+<div class="plate"><div class="num">5</div><h2>第二孕期<span>檢查</span></h2><p class="meta">14–28 週・第 3–6 次產檢</p>
+<figure><img src="img/ch03.webp" alt="長出花苞的植物與超音波弧線" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<dl class="facts">
+<div><dt>四指標唐篩<i class="fee">自費</i></dt><dd>15–20 週：AFP・hCG・uE3・Inhibin A</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：四指標"></button><div class="deep" hidden>
+<h5>怎麼做</h5><p>只抽血，不需超音波。<b>二指標</b>＝AFP＋free β-hCG（舊式，檢出率約 6 成）；<b>四指標</b>多驗 uE3、Inhibin A（約 8 成）。</p>
+<h5>結果代表什麼</h5><ul><li><b>唐氏症風險 ≥1/270</b>：高風險 → 羊膜穿刺（公費補助）或 NIPT。</li><li><b>AFP ≥2.0–2.5 MoM</b>：神經管缺陷（脊柱裂、無腦症）、腹壁缺損風險 → 高層次超音波詳查；也與胎盤問題、死胎相關。</li><li><b>uE3 極低</b>：18 號三染色體、Smith-Lemli-Opitz 症候群。</li><li>已做初唐或 NIPT 的人，<b>不需要</b>再做唐篩，但可單驗 AFP 篩神經管缺陷。</li></ul></div></div>
+<div><dt>羊膜穿刺<i class="fee part">符合資格補助</i></dt><dd>16–20 週抽 20 mL 羊水，染色體確診</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：羊膜穿刺"></button><div class="deep" hidden>
+<h5>怎麼做</h5><p>超音波導引細針經腹抽羊水，約 1–2 分鐘。之後休息 1–2 天，避免提重物。流產風險約 0.1–0.3%；少數羊水滲漏、感染。Rh 陰性要打抗 D。</p>
+<h5>可以驗什麼</h5><ul><li><b>傳統染色體核型</b>：2–3 週，看數目與大片段結構異常。</li><li><b>快速檢測（FISH／QF-PCR）</b>：2–3 天，只看 13、18、21、X、Y。</li><li><b>基因晶片（CMA／aCGH）</b><i class="fee">自費</i>：1–2 週，可多找到微缺失／微重複；超音波正常時額外檢出約 1%，超音波有異常時約 6%。</li></ul>
+<h5>結果代表什麼</h5><ul><li><b>正常 46,XX／46,XY</b>：排除染色體數目異常，但不排除單基因疾病與結構異常。</li><li><b>三染色體</b>：確診 → 遺傳諮詢。</li><li><b>晶片發現 VUS（意義不明變異）</b>：驗父母血比對，多數遺傳自健康父母則屬良性。</li><li><b>嵌合型</b>：需遺傳諮詢、可能加驗臍帶血。</li></ul>
+<p class="cite"><span>補助</span>34 歲以上、家族遺傳病、曾生異常兒、篩檢風險 ≥1/270、超音波異常：2026-07-01 起每案最高 7,000 元（原 5,000）</p></div></div>
+<div><dt>高層次超音波<i class="fee">自費</i></dt><dd>20–24 週，40–60 分鐘逐一檢查器官</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：高層次"></button><div class="deep" hidden>
+<h5>怎麼做</h5><p>腹部超音波系統性檢查：腦（腦室、小腦、後顱窩）、臉（唇、鼻、眼眶）、脊椎、心臟（四腔、流出道、三血管）、胸腔、腹壁、胃、腎、膀胱、四肢與手指、胎盤位置、臍帶、羊水，並量子宮頸長度。禾馨：醫師＋技術員雙重確認；LEVEL II+ 再加 24–30 週小兒心臟科胎兒心臟超音波。</p>
+<h5>結果代表什麼</h5><ul><li><b>正常</b>：約可找出 6–8 成重大結構異常；手指、耳朵、小的心室中膈缺損、唇裂部分、肛門閉鎖等可能看不到。</li><li><b>軟指標</b>（脈絡叢囊腫、心臟亮點、腎盂輕度擴張、鼻骨短）：單一個且唐篩低風險 → 多屬正常變異；多個或合併高風險 → 考慮羊穿。</li><li><b>結構異常</b>：轉胎兒醫學、考慮羊穿＋基因晶片、跨科產前諮詢（小兒外科、心臟科）。</li><li><b>前置胎盤</b>：32 週再追蹤，多數會「往上移」。</li></ul></div></div>
+<div><dt>胎兒心臟超音波<i class="fee">自費</i></dt><dd>22–26 週（禾馨 24–30 週）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：胎兒心臟"></button><div class="deep" hidden><p>先天性心臟病約 0.8%，是最常見的先天異常。建議對象：NT ≥3.5 mm、媽媽糖尿病、自體免疫抗體（SSA/Ro）、家族先天心臟病、IVF、單絨毛膜雙胞胎、高層次發現疑似異常。由兒童心臟科或胎兒醫學醫師執行。台大 3,500・禾馨 4,200 元。</p></div></div>
+<div><dt>妊娠糖尿病篩檢<i class="fee part">補差額</i></dt><dd>24–28 週：75 g 葡萄糖耐受試驗（喝糖水）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：OGTT"></button><div class="deep" hidden>
+<h5>怎麼做</h5><p>空腹 8 小時 → 抽血 → 5 分鐘內喝完 75 g 糖水 → 1 小時、2 小時再各抽一次。期間坐著休息，不吃不喝（可少量白開水）、不走動。前 3 天正常飲食，不必刻意少吃。</p>
+<h5>判讀（國健署一階段法，任一項超過即診斷）</h5><table><thead><tr><th>時間</th><th>標準</th></tr></thead><tbody><tr><td>空腹</td><td class="n">≥92 mg/dL</td></tr><tr><td>1 小時</td><td class="n">≥180 mg/dL</td></tr><tr><td>2 小時</td><td class="n">≥153 mg/dL</td></tr></tbody></table>
+<ul><li><b>診斷妊娠糖尿病</b>：營養師飲食衛教、每天自我監測血糖（目標：空腹 &lt;95、餐後 1 小時 &lt;140、2 小時 &lt;120），控制不佳 → 胰島素。</li><li>產後 4–12 週再做一次 75 g OGTT；之後每 1–3 年追蹤，未來第 2 型糖尿病風險高 7 倍。</li><li>（舊二階段法：50 g 喝糖水 1 小時 ≥140 → 再做 100 g 三小時。部分院所仍使用。）</li></ul></div></div>
+<div><dt>貧血檢驗<i class="fee part">補差額</i></dt><dd>24–28 週，全套血球計數</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：貧血檢驗"></button><div class="deep" hidden><ul><li><b>Hb ≥10.5 g/dL</b>（第二孕期）：正常（孕期血液稀釋，數值本來會下降）。</li><li><b>Hb &lt;10.5</b>：貧血 → 補鐵 60–120 mg 元素鐵，4 週後追蹤 Hb 應上升 ≥1 g/dL。</li><li>補鐵無效、MCV 很低 → 想到海洋性貧血。</li><li>血小板 &lt;100k：需鑑別。</li></ul></div></div>
+<div><dt>子宮頸長度<i class="fee">自費</i></dt><dd>18–24 週陰道超音波量子宮頸</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：子宮頸長度"></button><div class="deep" hidden><ul><li><b>≥25 mm</b>：正常。</li><li><b>&lt;25 mm（24 週前）</b>：早產風險高 → 陰道黃體素每晚 200 mg；有早產史者考慮子宮頸環紮。</li></ul><p>國泰 300 元；禾馨「早產風險評估」1,200 元。</p></div></div>
+<div><dt>中晚期子癲前症評估<i class="fee">自費</i></dt><dd>sFlt-1／PlGF 比值（有症狀或高風險者）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：sFlt"></button><div class="deep" hidden><ul><li><b>比值 ≤38</b>：未來 1 週內發生子癲前症機率極低（陰性預測值 99%）。</li><li><b>&gt;38</b>：4 週內風險升高，加密追蹤血壓、尿蛋白、胎兒生長。</li><li><b>&gt;85（&lt;34 週）／&gt;110（≥34 週）</b>：高度懷疑子癲前症。</li></ul><p>禾馨 3,000・馬偕 4,000 元。</p></div></div>
+<div><dt>3D／4D 超音波<i class="fee">自費</i></dt><dd>26–30 週拍臉部立體影像（紀念為主）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：4D"></button><div class="deep" hidden><p>非醫療必要，對唇裂等臉部結構有輔助價值。國泰 2,000・禾馨 3,000 元。胎位、羊水量、媽媽腹壁會影響畫面。</p></div></div>
+</dl>
+<details class="pt"><summary>看診說明・第二孕期</summary><div class="ptc">
+<ul><li><b>18–20 週</b>：會開始感覺胎動</li>
+<li><b>20–24 週</b>：高層次超音波，詳細看寶寶器官（自費，約 3,000–4,700 元）</li>
+<li><b>24–28 週</b>：喝糖水驗妊娠糖尿病：<b>空腹 8 小時</b>，喝完要坐著等 2 小時</li>
+<li>空腹 ≥92、1 小時 ≥180、2 小時 ≥153 → 任一項超過就是妊娠糖尿病</li>
+<li>規則肚子硬（1 小時 &gt;4 次）、出血、流水 → 早產徵兆，要回診</li></ul></div></details>
+<div class="ptrow"><button class="tl" type="button" data-big>大字給病人看</button></div>
+<p class="src"><b>出處</b>　ISUOG Practice Guidelines: mid-trimester fetal ultrasound scan（2022 更新）；IADPSG 2010 診斷標準（國健署採用）；ACOG Practice Bulletin No. 190（GDM）、No. 234（早產預防）；PROGNOSIS 研究（Zeisler H, NEJM 2016;374:13）；禾馨官網高層次超音波說明頁。</p>
+</div></div></section>
+
+<!-- 6 第三孕期 -->
+<section class="ch c3" id="ch6"><div class="spread">
+<div class="plate"><div class="num">6</div><h2>第三孕期<span>檢查</span></h2><p class="meta">29–40 週・第 7–14 次產檢</p>
+<figure><img src="img/ch04.webp" alt="成熟中的果實" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<dl class="facts">
+<div><dt>乙型鏈球菌 GBS<i class="fee part">補差額</i></dt><dd>35 週至未滿 38 週，陰道＋肛門口棉棒採檢</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：GBS"></button><div class="deep" hidden>
+<h5>怎麼做</h5><p>一支棉棒先擦陰道下 1/3，再擦肛門口，培養 2–3 天。結果有效期約 5 週。</p>
+<h5>結果代表什麼</h5><ul><li><b>陰性</b>：生產時不需預防性抗生素。</li><li><b>陽性</b>（台灣約 2 成孕婦帶菌，多無症狀）：<b>待產或破水時靜脈注射盤尼西林</b>，至少在生產前 4 小時給，可大幅降低新生兒早發型 GBS 感染（敗血症、肺炎、腦膜炎）。盤尼西林過敏者改用其他抗生素。</li><li>本胎曾有 GBS 菌尿、前一胎寶寶 GBS 感染 → 直接視為陽性，不需再篩。</li><li>預定剖腹且未破水、未產程發動：不需抗生素。</li></ul></div></div>
+<div><dt>梅毒複驗<i class="fee gov">公費</i></dt><dd>32 週前後 VDRL／RPR（第 8 次產檢）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：梅毒複驗"></button><div class="deep" hidden><p>孕期中新感染者也能及時治療，避免先天梅毒。陽性 → TPPA 確認 → 盤尼西林；新生兒出生後評估。</p></div></div>
+<div><dt>第 3 次超音波<i class="fee gov">公費</i></dt><dd>32 週後：胎兒大小・胎位・胎盤・羊水</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：第3次超音波"></button><div class="deep" hidden><ul><li><b>估計體重 &lt;第 10 百分位</b>：胎兒生長受限（FGR）→ 臍動脈都卜勒、每 1–2 週追蹤。</li><li><b>&gt;第 90 百分位</b>：巨嬰 → 檢視血糖控制。</li><li><b>羊水指數 AFI &lt;5 cm 或最大羊水深度 &lt;2 cm</b>：羊水過少；<b>AFI ≥24–25</b>：羊水過多。</li><li><b>胎位</b>：臀位 36 週可討論外轉術；仍臀位多建議剖腹。</li><li><b>前置胎盤</b>（覆蓋子宮頸口）：計畫 36–37 週剖腹。</li></ul></div></div>
+<div><dt>胎兒監視器 NST<i class="fee">自費</i></dt><dd>36 週起，20–40 分鐘記錄胎心與宮縮</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：NST"></button><div class="deep" hidden><ul><li><b>反應型（正常）</b>：20 分鐘內 ≥2 次胎心加速（≥15 bpm、持續 ≥15 秒），基礎心率 110–160。</li><li><b>無反應型</b>：可能寶寶在睡覺 → 延長 40 分鐘、聲音刺激；仍無反應 → 生理評估（BPP）。</li><li>同時可看到有無規則宮縮。</li></ul><p>禾馨每次 600 元；高危妊娠、過期妊娠、胎動減少時有健保給付。</p></div></div>
+<div><dt>數胎動</dt><dd>28 週起每天固定時段數</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：胎動"></button><div class="deep" hidden><p>飯後側躺，<b>2 小時內至少 10 次</b>胎動（翻身、踢、扭都算，打嗝不算）。胎動明顯減少或比平常少一半 → 當天就醫，不要等隔天。足月前胎動不會「因為空間變小而變少」，只是方式改變。</p></div></div>
+<div><dt>子癲前症警訊</dt><dd>血壓 ≥140/90＋頭痛・視力模糊・上腹痛</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：子癲前症警訊"></button><div class="deep" hidden><p>20 週後新發生高血壓（≥140/90，間隔 4 小時兩次）＋尿蛋白（≥300 mg/24 h 或蛋白/肌酸酐比 ≥0.3），或合併血小板下降、肝腎功能異常、肺水腫、頭痛視力症狀。嚴重者（≥160/110）需住院、硫酸鎂、依週數決定生產時機。家中自量血壓很有幫助。</p></div></div>
+<div><dt>妊娠膽汁滯積<i class="fee">自費</i></dt><dd>手腳掌劇癢 → 驗血中膽酸</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：膽酸"></button><div class="deep" hidden><ul><li>膽酸 <b>≥10 μmol/L</b>：診斷；ursodeoxycholic acid 緩解癢。</li><li><b>≥100 μmol/L</b>：死胎風險上升 → 約 36 週生產；40–99 → 38–39 週。</li></ul><p>禾馨 450 元。</p></div></div>
+<div><dt>術前／產前抽血<i class="fee">自費</i></dt><dd>34–36 週：血球・凝血・肝腎功能</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：術前抽血"></button><div class="deep" hidden><p>為無痛分娩（血小板 &lt;70–80k 不宜硬脊膜外麻醉）、剖腹產做準備。禾馨約 800–1,100 元。</p></div></div>
+<div><dt>產兆</dt><dd>規則宮縮・破水・落紅</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：產兆"></button><div class="deep" hidden><ul><li><b>破水</b>：不論有無宮縮，立即到院（墊護墊，平躺或側躺）。</li><li><b>規則宮縮</b>：初產婦約每 5 分鐘一次、持續 1 小時；經產婦約每 10 分鐘一次就出發。</li><li><b>落紅</b>：少量帶血黏液，常在 1–3 天內產程開始；大量鮮血要立刻就醫（胎盤早期剝離、前置胎盤）。</li><li>37 週前出現以上 → 早產徵兆，立即就醫。</li></ul></div></div>
+</dl>
+<details class="pt"><summary>看診說明・第三孕期</summary><div class="ptc">
+<ul><li>每天數胎動：<b>2 小時內至少 10 次</b>，變少 → <b>當天</b>回醫院</li>
+<li><b>35–37 週</b>驗乙型鏈球菌：陽性 → 生產時打點滴抗生素保護寶寶</li>
+<li>頭痛、看東西模糊、上腹痛、突然很腫 → 量血壓，<b>≥140/90 回診</b></li>
+<li><b>破水</b> → 直接到醫院</li>
+<li>初產婦宮縮 <b>每 5 分鐘一次、持續 1 小時</b> → 到醫院</li>
+<li>36 週前準備好待產包、寶寶汽座</li></ul></div></details>
+<div class="ptrow"><button class="tl" type="button" data-big>大字給病人看</button></div>
+<p class="src"><b>出處</b>　國健署孕婦乙型鏈球菌篩檢補助方案；ACOG Committee Opinion No. 797（GBS, 2020）；ACOG Practice Bulletin No. 222（妊娠高血壓）；RCOG Green-top Guideline No. 43（ICP, 2022）；ACOG Practice Bulletin No. 229（產前胎兒監測）。</p>
+</div></div></section>
+
+<!-- 7 疫苗 -->
+<section class="ch c4" id="ch7"><div class="spread">
+<div class="plate"><div class="num">7</div><h2>孕期<span>疫苗</span></h2><p class="meta">媽媽打，抗體經胎盤傳給寶寶</p>
+<figure><img src="img/ch05.webp" alt="葉片組成的盾牌" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<div class="scroll"><table>
+<thead><tr><th>疫苗</th><th>何時打</th><th>費用</th><th>保護誰</th></tr></thead>
+<tbody>
+<tr><td>流感</td><td>流行季，任何孕週</td><td><i class="fee gov">公費</i></td><td>媽媽重症＋寶寶出生後 6 個月</td></tr>
+<tr><td>新冠（COVID-19）</td><td>任何孕週</td><td><i class="fee gov">公費</i></td><td>媽媽重症、早產；寶寶住院</td></tr>
+<tr><td>百日咳 Tdap</td><td><b>每一胎</b> 28–36 週</td><td><i class="fee">自費</i> 1,800–2,000</td><td>寶寶出生 2 個月內（尚未能打疫苗）</td></tr>
+<tr><td>RSV（艾沛兒 Abrysvo）</td><td>28–36 週（美國核准 32–36 週）</td><td><i class="fee">自費</i> 約 6,500–7,700</td><td>寶寶出生 6 個月內 RSV 下呼吸道感染</td></tr>
+</tbody></table></div>
+<dl class="facts">
+<div><dt>流感疫苗<i class="fee gov">公費</i></dt><dd>不活化疫苗，第一孕期也可打</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：流感"></button><div class="deep" hidden><p>孕婦是流感重症高風險族群。孕期接種可減少媽媽住院，並讓寶寶在無法打疫苗的前 6 個月內流感住院減少約 7 成。流感季（每年 10 月起）開打即可接種，與其他疫苗可同時打不同手臂。</p></div></div>
+<div><dt>新冠疫苗<i class="fee gov">公費</i></dt><dd>依當季疫苗，孕期任何時間</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：新冠"></button><div class="deep" hidden><p>孕期感染新冠較易重症、早產。孕期接種的媽媽，寶寶 6 個月內因新冠住院風險下降。可與流感疫苗同時接種。</p></div></div>
+<div><dt>百日咳 Tdap<i class="fee">自費</i></dt><dd>每一次懷孕都要打一劑，28–36 週</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：Tdap"></button><div class="deep" hidden><p>疾管署成人預防接種時程：不論過去接種史，<b>每次懷孕</b>都應接種 1 劑 Tdap；任何孕程都可打，但 <b>28–36 週</b>母體抗體傳給胎兒效果最好。孕期未打者產後立即補打。寶寶 2 個月才打第一劑百日咳疫苗，空窗期靠媽媽抗體；新生兒百日咳可致命。也建議同住家人（爸爸、祖父母）在寶寶出生前 2 週接種。</p><p class="cite"><span>價格</span>禾馨 1,800–2,000 元（部落客分享 2023–2024）；部分縣市有補助</p></div></div>
+<div><dt>RSV 疫苗<i class="fee">自費</i></dt><dd>艾沛兒 Abrysvo 一劑，28–36 週</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：RSV"></button><div class="deep" hidden><p>RSV 是嬰兒細支氣管炎、肺炎住院首因。孕期接種一劑，可降低寶寶出生後 90 天內嚴重 RSV 下呼吸道感染約 8 成、6 個月內約 7 成。台灣疾管署時程表列懷孕 28–36 週可自費接種；美國 FDA 核准 32–36 週（與早產訊號疑慮有關，很多醫師選 32 週後打）。與 Tdap 可同日打。若孕期沒打，寶寶出生後可與小兒科討論 RSV 單株抗體。</p><p class="cite"><span>價格</span>約 6,500–7,700 元（北市聯醫自費 7,681 元）；台北市低收／中低收孕婦全額補助</p></div></div>
+<div><dt>孕期不能打的</dt><dd>活性減毒疫苗：MMR・水痘・帶狀皰疹活疫苗</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：禁打"></button><div class="deep" hidden><p>理論上可能感染胎兒，孕期禁打；接種後應避孕 4 週（MMR／水痘）。不小心在不知懷孕時打了，目前資料未見致畸性，不需終止妊娠。德國麻疹抗體陰性 → 產後立即補打 MMR（公費）；哺乳期可打。</p></div></div>
+<div><dt>B 肝媽媽的寶寶</dt><dd>出生 24 小時內 HBIG＋B 肝疫苗</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：HBIG"></button><div class="deep" hidden><p>HBsAg 陽性媽媽所生寶寶，出生後儘速（最好 12 小時內）同時打 B 型肝炎免疫球蛋白與第一劑疫苗；1 歲左右驗 HBsAg 與抗體確認保護力。</p></div></div>
+</dl>
+<details class="pt"><summary>看診說明・孕期疫苗</summary><div class="ptc">
+<ul><li><b>流感、新冠</b>：免費，懷孕任何時候都可以打</li>
+<li><b>百日咳</b>：每一胎都要打，<b>28–36 週</b>（自費約 2,000 元）</li>
+<li><b>RSV</b>：<b>28–36 週</b>打一劑，保護寶寶出生後半年（自費約 7,000 元）</li>
+<li>這些疫苗可以同一天打不同手臂</li>
+<li>孕期<b>不能</b>打：德國麻疹（MMR）、水痘</li></ul></div></details>
+<div class="ptrow"><button class="tl" type="button" data-big>大字給病人看</button></div>
+<p class="src"><b>出處</b>　疾病管制署〈成人預防接種建議時程表〉（113 年 6 月版）；ACIP／CDC Maternal vaccines；Kampmann B, NEJM 2023;388:1451（MATISSE 試驗）；臺大醫院健康電子報〈呼吸道融合病毒疫苗〉；TVBS 健康（RSV 疫苗價格）。</p>
+</div></div></section>
+
+<!-- 8 每週指南 -->
+<section class="ch" id="ch8"><div class="spread">
+<div class="plate"><div class="num">8</div><h2>每週寶寶<span>・媽媽・爸爸</span></h2><p class="meta">4–40 週・寶寶發育＋胚胎學圖譜</p>
+<figure><img src="img/ch07.webp" alt="月相與漸大的豆莢" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<p class="lede">每一週：<b>寶寶</b>大小與發育、<b>媽媽</b>要注意的事、<b>爸爸</b>可以做的事、這週前後的檢查。大小為平均值（20 週前為頭臀長，之後為頭到腳身長）。</p>
+<div class="acc" id="weeks"></div>
+<p class="src"><b>說明</b>　「胚胎學」每一條都標註出處代碼：<b>OS</b>＝OpenStax《Anatomy &amp; Physiology 2e》第 28.2–28.3 節（CC BY 4.0，openstax.org）；<b>UNSW</b>＝UNSW Embryology〈Timeline human development〉（Mark Hill，embryology.med.unsw.edu.au）；<b>WP</b>＝Wikipedia〈Prenatal development〉；<b>HED</b>＝Wikipedia〈Human embryonic development〉；<b>CS</b>＝Wikipedia〈Carnegie stages〉。<b>GR</b>＝Gray《Anatomy of the Human Body》（1918，Lewis 編，公有領域）〈Form of the embryo at different stages〉與各器官發育章節；<b>HE</b>＝Heisler《A Text-book of Embryology》（1907，公有領域）〈The stage of the fetus〉；<b>KO</b>＝Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》（1907，公有領域圖譜，圖說）；<b>WI</b>＝Williams《Obstetrics》（1903，公有領域教科書）；<b>KM</b>＝Keibel &amp; Mall《Manual of Human Embryology》（1910，公有領域教科書）；<b>LE</b>＝Leopold《Uterus und Kind》（1897，公有領域圖譜）。Leopold 用「妊娠月」（每月 4 週、由最後一次月經起算），第 8 妊娠月末約 32 週、第 9 妊娠月為 32–36 週、第 10 妊娠月為 36–40 週。兩本古典教科書以「受精後第 N 個月」記載，本站依月份換算放在對應孕週（第 3 個月≈孕 11–14 週、第 4 個月≈15–19、第 5 個月≈20–23、第 6 個月≈24–27、第 7 個月≈28–32、第 8 個月≈33–36、第 9 個月≈37–40 週），屬近似；與現代資料不一致的舊說法（如早產兒存活率）未採用。只收錄來源明確寫到的事實並以中文改寫；來源以受精後週數記載者一律＋2 換算為孕週。各來源對分期天數略有出入（如 Carnegie 分期天數），以多數來源為準。圖片：教科書圖取自開放教科書 OpenStax《Anatomy &amp; Physiology》（CC BY）與已進入公有領域的 Gray《Anatomy of the Human Body》（1918），超音波與標本照取自 Wikimedia Commons 開放授權檔，逐張標註作者與授權；仍受版權保護的教科書（如 Moore、Langman）原圖不轉載。胎兒大小參考 Hadlock／WHO 胎兒生長曲線平均值。每週「媽媽／爸爸」為本站原創撰寫。</p>
+</div></div></section>
+
+<!-- 9 院所比價 -->
+<section class="ch c1" id="ch9"><div class="spread">
+<div class="plate"><div class="num">9</div><h2>院所自費項目<span>比價</span></h2><p class="meta">禾馨・國泰・台大・馬偕</p>
+<figure><img src="img/ch09.webp" alt="一排診所與天秤" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<p class="lede">單位：新台幣元。<b>國泰、台大、馬偕</b>為官方公告收費標準；<b>禾馨</b>官網未公開價目，數字取自 2023–2025 年就診者公開分享，<b>僅供參考</b>。「—」＝未查到。實際價格以院所當日報價為準。</p>
+<div class="scroll"><table class="price">
+<thead><tr><th>項目</th><th>禾馨</th><th>國泰</th><th>台大</th><th>馬偕</th><th>區間</th></tr></thead>
+<tbody>
+<tr class="g"><td colspan="6">第一孕期</td></tr>
+<tr><td>第一孕期唐篩（NT＋抽血）</td><td class="n">3,300</td><td class="n">2,500</td><td class="n">≈2,980<small>NT 1,500＋血 1,020＋諮詢 460</small></td><td class="n">—</td><td class="n r">2,500–3,300</td></tr>
+<tr><td>第一孕期結構／NT 超音波</td><td class="n">1,800</td><td class="n">1,500</td><td class="n">1,500</td><td class="n">—</td><td class="n r">1,500–1,800</td></tr>
+<tr><td>第一孕期風險評估套組<small>唐篩＋子癲前症＋早產＋結構</small></td><td class="n">5,000</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n r">5,000</td></tr>
+<tr><td>早期子癲前症篩檢</td><td class="n">2,200</td><td class="n">2,400</td><td class="n">—<small>PlGF 單項 1,300</small></td><td class="n">2,400</td><td class="n r">2,200–2,400</td></tr>
+<tr><td>NIPT／NIPS</td><td class="n">24,000（V2）<br>38,000（V3）</td><td class="n">25,000</td><td class="n">18,000（一代）<br>30,000（二代）</td><td class="n">24,000<small>檢測 21,000＋判讀 3,000</small></td><td class="n r">18,000–38,000</td></tr>
+<tr><td>絨毛膜取樣＋染色體</td><td class="n">—</td><td class="n">10,590<small>術 4,590＋培養 6,000</small></td><td class="n">7,200<small>採取 1,200＋分析 6,000</small></td><td class="n">—<small>培養 4,500</small></td><td class="n r">7,200–10,600</td></tr>
+<tr class="g"><td colspan="6">遺傳帶因・其他抽血</td></tr>
+<tr><td>SMA 帶因</td><td class="n">2,000</td><td class="n">2,000</td><td class="n">2,500</td><td class="n">2,400</td><td class="n r">2,000–2,500</td></tr>
+<tr><td>X 染色體脆折症</td><td class="n">4,000</td><td class="n">—</td><td class="n">3,350</td><td class="n">4,000</td><td class="n r">3,350–4,000</td></tr>
+<tr><td>海洋性貧血基因（甲型）</td><td class="n">—</td><td class="n">—</td><td class="n">3,500</td><td class="n">—</td><td class="n r">約 2,000–3,500</td></tr>
+<tr><td>擴展帶因篩檢</td><td class="n">16,000／28,000／46,000</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n r">16,000–46,000</td></tr>
+<tr><td>TORCH（CMV＋弓漿蟲）</td><td class="n">2,200</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n r">2,200–3,000</td></tr>
+<tr><td>甲狀腺功能</td><td class="n">900</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n r">約 900</td></tr>
+<tr><td>維生素 D</td><td class="n">1,000<small>含血鈣</small></td><td class="n">—</td><td class="n">—</td><td class="n">960</td><td class="n r">960–1,000</td></tr>
+<tr class="g"><td colspan="6">第二孕期</td></tr>
+<tr><td>四指標母血唐篩</td><td class="n">—</td><td class="n">—</td><td class="n">≈2,480<small>血 1,880＋諮詢 600</small></td><td class="n">2,400</td><td class="n r">2,000–2,500</td></tr>
+<tr><td>羊膜穿刺＋傳統染色體</td><td class="n">10,000</td><td class="n">9,060<small>術 3,060＋培養 6,000</small></td><td class="n">10,000<small>術 3,500＋培養 6,500</small></td><td class="n">7,900<small>術 1,900＋培養 6,000</small></td><td class="n r">7,900–10,000</td></tr>
+<tr><td>羊水基因晶片</td><td class="n">18,000–33,000</td><td class="n">18,000</td><td class="n">18,000</td><td class="n">—</td><td class="n r">18,000–33,000</td></tr>
+<tr><td>高層次超音波（單胞胎）</td><td class="n">4,700<small>民權 2025 分享 4,000</small></td><td class="n">3,600</td><td class="n">3,000</td><td class="n">4,200</td><td class="n r">3,000–4,700</td></tr>
+<tr><td>高層次超音波（雙胞胎）</td><td class="n">9,000</td><td class="n">—</td><td class="n">6,000</td><td class="n">8,400</td><td class="n r">6,000–9,000</td></tr>
+<tr><td>胎兒心臟超音波</td><td class="n">4,200</td><td class="n">—</td><td class="n">3,500</td><td class="n">—</td><td class="n r">3,500–4,200</td></tr>
+<tr><td>3D／4D 超音波</td><td class="n">3,000</td><td class="n">2,000</td><td class="n">—</td><td class="n">—</td><td class="n r">2,000–3,000</td></tr>
+<tr><td>中晚期子癲前症評估</td><td class="n">3,000</td><td class="n">—</td><td class="n">—</td><td class="n">4,000</td><td class="n r">3,000–4,000</td></tr>
+<tr><td>子宮頸長度／早產評估</td><td class="n">1,200<small>早產風險評估</small></td><td class="n">300</td><td class="n">—</td><td class="n">—</td><td class="n r">300–1,200</td></tr>
+<tr class="g"><td colspan="6">第三孕期・其他</td></tr>
+<tr><td>乙型鏈球菌（公費 500 外）</td><td class="n">差額 300</td><td class="n">—</td><td class="n">600<small>自費全額</small></td><td class="n">差額 450</td><td class="n r">差額 0–450</td></tr>
+<tr><td>妊娠糖尿病 OGTT（公費外）</td><td class="n">差額 300</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n r">差額 0–300</td></tr>
+<tr><td>胎兒監視器 NST／次</td><td class="n">600</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n r">約 600</td></tr>
+<tr><td>自費超音波／次</td><td class="n">550</td><td class="n">—</td><td class="n">800</td><td class="n">—</td><td class="n r">550–800</td></tr>
+<tr><td>百日咳 Tdap</td><td class="n">1,800–2,000</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n r">1,800–2,000</td></tr>
+<tr><td>RSV 疫苗 Abrysvo</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n r">6,500–7,700</td></tr>
+<tr><td>拉梅茲／產前課程</td><td class="n">—</td><td class="n">500</td><td class="n">—</td><td class="n">800（2 堂）</td><td class="n r">500–800</td></tr>
+<tr><td>無痛分娩</td><td class="n">12,000</td><td class="n">—</td><td class="n">—</td><td class="n">8,800</td><td class="n r">8,800–12,000</td></tr>
+</tbody></table></div>
+
+<h3 class="sub">各院值得參考的做法</h3>
+<dl class="facts">
+<div><dt>禾馨</dt><dd>一站式第一孕期評估・高層次雙重確認・心臟另由小兒心臟科做</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：禾馨"></button><div class="deep" hidden><ul><li><b>OSCAR 一站式</b>：初唐＋早期子癲前症＋早產風險＋早期結構打包，自有檢驗所約 90 分鐘出報告，高風險當天諮詢。</li><li><b>高層次超音波</b>：醫師＋技術員雙重確認，40–60 分鐘；<b>LEVEL II+</b> 再加 24–30 週由小兒心臟專科醫師做胎兒心臟超音波，兩次間隔 4–6 週。</li><li>NIPS 分 V1.0（7 合 1）、V2.0（31 合 1）、V3.0（66 合 1）、PRO（66 合 1＋30 個單基因）。</li><li>首診加做清單完整：葉酸代謝 MTHFR、帶因者篩檢 3 版本、甲狀腺、維生素 D、CMV/弓漿蟲、母體過敏原。</li></ul></div></div>
+<div><dt>國泰</dt><dd>初唐 2,500 含 NT＋醫師諮詢；早期子癲前症含子宮動脈血流</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：國泰"></button><div class="deep" hidden><p>收費公告寫明各項包含內容（技術費、試劑、NT、諮詢），利於向病人說明。另有第一孕期結構篩檢（單胞胎 1,500／多胞胎 2,500）、子宮頸長度 300、早產快速篩檢 800、遺傳諮詢 1,000。</p></div></div>
+<div><dt>台大</dt><dd>價格偏低；NIPT 分一代／二代；胎兒心臟高階掃描</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：台大"></button><div class="deep" hidden><p>高層次 3,000、多胞胎 6,000、胎兒心臟高階掃描 3,500、基因晶片 18,000。公告版本為 108.09.01，現行價格可能已調整。</p></div></div>
+<div><dt>馬偕</dt><dd>拆分清楚：技術費＋培養＋判讀；有中晚期子癲前症評估</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：馬偕"></button><div class="deep" hidden><p>羊膜穿刺寫明「1,900＋6,000＝7,900」；NIPT「21,000＋判讀 3,000」；高層次含妊娠評估診察；GBS 為公費外差額 450。</p></div></div>
+</dl>
+<p class="src"><b>出處</b>　國泰綜合醫院醫療收費標準（公告 PDF）；臺大醫院自費醫療項目收費標準（108.09.01）；馬偕紀念醫院西醫收費標準公告版（2025）；禾馨：YUYU 逛世界〈2024 禾馨自費產檢項目及費用〉(2024-11，2025-02 更新)、嚕嚕的好日子〈禾馨產檢費用〉(2023)、阿菲〈禾馨婦幼高層次超音波〉(2023)、Dcard 2025 分享；MamiGuide〈公費、自費產檢一覽表〉(2025-02)。</p>
+</div></div></section>
+
+<!-- 10 補助 -->
+<section class="ch c2" id="ch10"><div class="spread">
+<div class="plate"><div class="num">10</div><h2>補助<span>與資源</span></h2><p class="meta">2026 年 12 月現況</p>
+<figure><img src="img/ch10.webp" alt="兩雙手一起捧著幼苗" loading="lazy" width="1536" height="1024"></figure></div>
+<div>
+<dl class="facts">
+<div><dt>產前遺傳診斷</dt><dd>羊穿／CVS 每案最高 <b>7,000</b> 元（2026-07-01 起，原 5,000）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：產前遺傳診斷"></button><div class="deep" hidden><p>國健署「生育保健之遺傳相關檢驗補助精進方案」。對象：<b>34 歲以上</b>孕婦；本人、配偶或家族有遺傳疾病；曾生育異常兒；血清篩檢風險 <b>≥1/270</b>；超音波疑似胎兒異常；其他經評估高風險。由院所直接從費用扣除，不用另外申請。低收入戶或醫療資源不足地區另減免採檢費最高 3,500 元。只補檢驗費，掛號、晶片等擴充檢驗仍自付。</p></div></div>
+<div><dt>血液遺傳學檢驗</dt><dd>最高 3,500 元（原 1,500）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：血液遺傳"></button><div class="deep" hidden><p>本人或四親等內血親疑似遺傳性疾病、經評估需進一步檢查者。</p></div></div>
+<div><dt>海洋性貧血</dt><dd>夫妻 MCV 皆 &lt;80 或一方確診帶因：最高減免 2,000 元</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：海貧補助"></button><div class="deep" hidden><p>符合者再銜接產前遺傳診斷補助。</p></div></div>
+<div><dt>新生兒篩檢</dt><dd>公費 22 項（2026-07-01 新增 SMA），檢驗費 750 元全額補助</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：新生兒篩檢"></button><div class="deep" hidden><p>採檢、運送等行政費可能自付。自費擴大新生兒篩檢（如禾馨全套）另計。</p></div></div>
+<div><dt>NIPT・唐篩</dt><dd>中央<b>未</b>補助，部分縣市加碼</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：唐篩補助"></button><div class="deep" hidden><p>例：<b>台北市</b>（設籍本人或配偶）三擇一：初唐 2,200 元、中唐 1,000 元、NIPT 定額 2,500 元；子癲前症篩檢 800 元。其他縣市請查衛生局公告。</p></div></div>
+<div><dt>好孕專車</dt><dd>各縣市產檢交通補助</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：好孕專車"></button><div class="deep" hidden><ul><li>台北市：10,000 元電子乘車金（2026-10 起，單趟最高 250）</li><li>新北市：每趟最高 250 × 36 趟＝9,000 元</li><li>桃園市：9,000 元；高雄市：9,000 元好孕幣</li><li>台中市：每趟最高 200 × 30 趟＝6,000 元</li><li>基隆、宜蘭、新竹市另有方案（以各縣市公告為準）</li></ul></div></div>
+<div><dt>產檢假・陪產檢假</dt><dd>孕婦 7 天・配偶 7 天，薪資照給</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：產檢假"></button><div class="deep" hidden><p>《性別平等工作法》。產假 8 週；配偶「陪產檢及陪產假」7 天，於配偶懷孕產檢期間或分娩前後 15 日內請。</p></div></div>
+<div><dt>孕產婦關懷專線</dt><dd>0800-870-870（抱緊您・抱緊您）</dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：專線"></button><div class="deep" hidden><p>國健署孕產婦關懷諮詢專線與孕產兒關懷網站（mammy.hpa.gov.tw），提供孕期、產後、哺乳與情緒支持。</p></div></div>
+</dl>
+<p class="src"><b>出處</b>　三總王晨宇醫師〈產前遺傳診斷檢查補助升級〉（Mombaby，2026-09-15）；大 V 生活〈2026 懷孕補助懶人包〉（2026-09-12 更新）；國健署孕產兒關懷網站。補助會變動，請以國健署及各縣市衛生局最新公告為準。</p>
+</div></div></section>
+
+<footer id="refs">
+<h2>出處</h2>
+<p><b>官方</b>　衛生福利部國民健康署《孕婦健康手冊》、「產檢項目及各項檢驗補助費用」（2021-11-15）、「110 年 7 月 1 日擴大產檢懶人包」；衛福部〈14 次公費產檢 給媽咪與寶寶最安心的守護〉；國健署《國人膳食營養素參考攝取量》第八版；疾病管制署〈成人預防接種建議時程表〉。</p>
+<p><b>院所</b>　國泰綜合醫院醫療收費標準；臺大醫院自費醫療項目收費標準（108.09.01）；馬偕紀念醫院西醫收費標準（2025 公告版）；禾馨醫療官網（第一孕期產檢、NIPS、唐氏症／子癲前症篩檢、高層次超音波說明頁；價目未公開）。</p>
+<p><b>指引</b>　ACOG Practice Bulletins No. 190、222、226、229、234；ISUOG 第一／第二孕期超音波指引；FMF 第一孕期篩檢與子癲前症演算法；IADPSG 2010；RCOG GTG No. 43；ATA 2017；IOM 2009 孕期增重。</p>
+<p><b>胚胎學文字</b>　OS＝OpenStax《Anatomy &amp; Physiology 2e》28.2 Embryonic Development、28.3 Fetal Development（CC BY 4.0，<a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development" rel="noopener">openstax.org</a>）；UNSW＝Mark Hill, UNSW Embryology〈<a href="https://embryology.med.unsw.edu.au/embryology/index.php/Timeline_human_development" rel="noopener">Timeline human development</a>〉；WP＝Wikipedia〈<a href="https://en.wikipedia.org/wiki/Prenatal_development" rel="noopener">Prenatal development</a>〉；HED＝Wikipedia〈<a href="https://en.wikipedia.org/wiki/Human_embryonic_development" rel="noopener">Human embryonic development</a>〉；CS＝Wikipedia〈<a href="https://en.wikipedia.org/wiki/Carnegie_stages" rel="noopener">Carnegie stages</a>〉。GR＝Gray《<a href="https://archive.org/details/anatomyofhumanbo1918gray" rel="noopener">Anatomy of the Human Body</a>》1918；HE＝Heisler《<a href="https://archive.org/details/textbookofembryo00heisrich" rel="noopener">A Text-book of Embryology</a>》1907；KO＝Kollmann《<a href="https://archive.org/details/handatlasderent01kollgoog" rel="noopener">Handatlas der Entwicklungsgeschichte des Menschen</a>》1907（<a href="https://archive.org/details/handatlasderent00kollgoog" rel="noopener">第 2 冊</a>）；WI＝Williams《<a href="https://archive.org/details/obstetricstextb00will" rel="noopener">Obstetrics</a>》1903；KM＝Keibel &amp; Mall《<a href="https://archive.org/details/cu31924024561817" rel="noopener">Manual of Human Embryology</a>》1910；LE＝Leopold《<a href="https://archive.org/details/BIUSante_02308Ax03x02" rel="noopener">Uterus und Kind</a>》1897 圖譜（皆為公有領域，Internet Archive 全文）。以中文改寫，未轉載原文。</p>
+<p><b>胚胎學圖片出處</b>　每週第一張為教科書圖（Gray 1918、Heisler 1907、Kollmann 1907、Williams 1903、Leopold 1897、Keibel &amp; Mall 1910、OpenStax），其後為超音波或標本照。</p><ul class="credits"><li>Leopold《Uterus und Kind》1897，圖 35（本站自掃描頁裁切）— 公有領域（BIU Santé 數位化，Licence Ouverte），<a href="https://archive.org/details/BIUSante_02308Ax03x02/page/n29/mode/1up" rel="noopener">Internet Archive</a></li><li>Keibel &amp; Mall《Manual of Human Embryology》第 1 冊 1910，圖 200（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/cu31924024561817/page/n268/mode/1up" rel="noopener">Internet Archive</a></li><li>Keibel &amp; Mall《Manual of Human Embryology》第 1 冊 1910，圖 209（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/cu31924024561817/page/n291/mode/1up" rel="noopener">Internet Archive</a></li><li>Leopold《Uterus und Kind》1897，圖 15（本站自掃描頁裁切）— 公有領域（BIU Santé 數位化，Licence Ouverte），<a href="https://archive.org/details/BIUSante_02308Ax03x02/page/n12/mode/1up" rel="noopener">Internet Archive</a></li><li>Leopold《Uterus und Kind》1897，圖 18（本站自掃描頁裁切）— 公有領域（BIU Santé 數位化，Licence Ouverte），<a href="https://archive.org/details/BIUSante_02308Ax03x02/page/n14/mode/1up" rel="noopener">Internet Archive</a></li><li>Leopold《Uterus und Kind》1897，圖 20（本站自掃描頁裁切）— 公有領域（BIU Santé 數位化，Licence Ouverte），<a href="https://archive.org/details/BIUSante_02308Ax03x02/page/n15/mode/1up" rel="noopener">Internet Archive</a></li><li>Leopold《Uterus und Kind》1897，圖 20（局部）（本站自掃描頁裁切）— 公有領域（BIU Santé 數位化，Licence Ouverte），<a href="https://archive.org/details/BIUSante_02308Ax03x02/page/n15/mode/1up" rel="noopener">Internet Archive</a></li><li>Leopold《Uterus und Kind》1897，圖 20（局部）（本站自掃描頁裁切）— 公有領域（BIU Santé 數位化，Licence Ouverte），<a href="https://archive.org/details/BIUSante_02308Ax03x02/page/n15/mode/1up" rel="noopener">Internet Archive</a></li><li>Leopold《Uterus und Kind》1897，圖 21（本站自掃描頁裁切）— 公有領域（BIU Santé 數位化，Licence Ouverte），<a href="https://archive.org/details/BIUSante_02308Ax03x02/page/n16/mode/1up" rel="noopener">Internet Archive</a></li><li>Leopold《Uterus und Kind》1897，圖 24（本站自掃描頁裁切）— 公有領域（BIU Santé 數位化，Licence Ouverte），<a href="https://archive.org/details/BIUSante_02308Ax03x02/page/n19/mode/1up" rel="noopener">Internet Archive</a></li><li>Leopold《Uterus und Kind》1897，圖 23（本站自掃描頁裁切）— 公有領域（BIU Santé 數位化，Licence Ouverte），<a href="https://archive.org/details/BIUSante_02308Ax03x02/page/n18/mode/1up" rel="noopener">Internet Archive</a></li><li>Leopold《Uterus und Kind》1897，圖 30（本站自掃描頁裁切）— 公有領域（BIU Santé 數位化，Licence Ouverte），<a href="https://archive.org/details/BIUSante_02308Ax03x02/page/n25/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 228（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent01kollgoog/page/n303/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 229（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent01kollgoog/page/n303/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 120（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent01kollgoog/page/n129/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 231（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent01kollgoog/page/n307/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 171（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent01kollgoog/page/n202/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 233（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent01kollgoog/page/n311/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 234（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent01kollgoog/page/n312/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 618（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent00kollgoog/page/n302/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 663–665（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent00kollgoog/page/n355/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 719（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent00kollgoog/page/n406/mode/1up" rel="noopener">Internet Archive</a></li><li>Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907，圖 720（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/handatlasderent00kollgoog/page/n406/mode/1up" rel="noopener">Internet Archive</a></li><li>Williams《Obstetrics》1903，圖 172（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/obstetricstextb00will/page/n213/mode/1up" rel="noopener">Internet Archive</a></li><li>Williams《Obstetrics》1903，圖 225（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/obstetricstextb00will/page/n271/mode/1up" rel="noopener">Internet Archive</a></li><li>2904 Preembryonic Development-02.jpg — OpenStax College，CC BY 3.0，<a href="https://commons.wikimedia.org/wiki/File:2904_Preembryonic_Development-02.jpg" rel="noopener">Wikimedia Commons</a></li><li>2909 Embryo Week 3-02.jpg — OpenStax College，CC BY 3.0，<a href="https://commons.wikimedia.org/wiki/File:2909_Embryo_Week_3-02.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound of embryo at 5 weeks, colored.png — Derivative by Mikael Häggström，CC BY 2.5，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_of_embryo_at_5_weeks,_colored.png" rel="noopener">Wikimedia Commons</a></li><li>1301 Neural Tube Dev.jpg — OpenStax，CC BY 4.0，<a href="https://commons.wikimedia.org/wiki/File:1301_Neural_Tube_Dev.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound of human fetus, 8 weeks and 1 day.jpg — Ragesoss，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_of_human_fetus,_8_weeks_and_1_day.jpg" rel="noopener">Wikimedia Commons</a></li><li>Human Embryo 6 - 7 weeks (01).jpg — lunar caustic，CC BY 2.0，<a href="https://commons.wikimedia.org/wiki/File:Human_Embryo_6_-_7_weeks_(01).jpg" rel="noopener">Wikimedia Commons</a></li><li>9-Week Human Embryo from Ectopic Pregnancy.jpg — Ed Uthman，CC BY 2.0，<a href="https://commons.wikimedia.org/wiki/File:9-Week_Human_Embryo_from_Ectopic_Pregnancy.jpg" rel="noopener">Wikimedia Commons</a></li><li>Fetus 10 - 12 weeks.jpg — lunar caustic，CC BY 2.0，<a href="https://commons.wikimedia.org/wiki/File:Fetus_10_-_12_weeks.jpg" rel="noopener">Wikimedia Commons</a></li><li>2910 The Placenta-02.jpg — OpenStax College，CC BY 3.0，<a href="https://commons.wikimedia.org/wiki/File:2910_The_Placenta-02.jpg" rel="noopener">Wikimedia Commons</a></li><li>2915 Sexual Differentation-02.jpg — OpenStax College，CC BY 3.0，<a href="https://commons.wikimedia.org/wiki/File:2915_Sexual_Differentation-02.jpg" rel="noopener">Wikimedia Commons</a></li><li>Obstetric ultrasound scan monitor showing 20-week human fetus profile in Navi Mumbai 2015.jpg — Goleisureintl，CC BY 4.0，<a href="https://commons.wikimedia.org/wiki/File:Obstetric_ultrasound_scan_monitor_showing_20-week_human_fetus_profile_in_Navi_Mumbai_2015.jpg" rel="noopener">Wikimedia Commons</a></li><li>3dultrasound 20 weeks.jpg — Staecker，Public domain，<a href="https://commons.wikimedia.org/wiki/File:3dultrasound_20_weeks.jpg" rel="noopener">Wikimedia Commons</a></li><li>2916 Fetal Circulatory System-02.jpg — OpenStax College，CC BY 3.0，<a href="https://commons.wikimedia.org/wiki/File:2916_Fetal_Circulatory_System-02.jpg" rel="noopener">Wikimedia Commons</a></li><li>Embryo at 6 weeks.JPG — X. Compagnion，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Embryo_at_6_weeks.JPG" rel="noopener">Wikimedia Commons</a></li><li>Scan07semanas.png — Guimi，CC BY-SA 2.5，<a href="https://commons.wikimedia.org/wiki/File:Scan07semanas.png" rel="noopener">Wikimedia Commons</a></li><li>Embryo at 10 weeks.JPG — X. Compagnion，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Embryo_at_10_weeks.JPG" rel="noopener">Wikimedia Commons</a></li><li>Embryo at 11 weeks.JPG — X. Compagnion，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Embryo_at_11_weeks.JPG" rel="noopener">Wikimedia Commons</a></li><li>CRL Crown rump length 12 weeks ecografia Dr. Wolfgang Moroder.jpg — Wolfgang Moroder，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:CRL_Crown_rump_length_12_weeks_ecografia_Dr._Wolfgang_Moroder.jpg" rel="noopener">Wikimedia Commons</a></li><li>Nuchal translucency Dr. Wolfgang Moroder.jpg — Wolfgang Moroder，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Nuchal_translucency_Dr._Wolfgang_Moroder.jpg" rel="noopener">Wikimedia Commons</a></li><li>Embryo at 14 weeks profile.JPG — X. Compagnion，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Embryo_at_14_weeks_profile.JPG" rel="noopener">Wikimedia Commons</a></li><li>Genital tubercle 14 weeks.JPG — X. Compagnion，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Genital_tubercle_14_weeks.JPG" rel="noopener">Wikimedia Commons</a></li><li>Coronal and sagittal views of identical twins.png — Mikael Häggström，CC0，<a href="https://commons.wikimedia.org/wiki/File:Coronal_and_sagittal_views_of_identical_twins.png" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 126.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_126.jpg" rel="noopener">Wikimedia Commons</a></li><li>18 Week Ultrasound (4974224706).jpg — robmcbell，CC BY-SA 2.0，<a href="https://commons.wikimedia.org/wiki/File:18_Week_Ultrasound_(4974224706).jpg" rel="noopener">Wikimedia Commons</a></li><li>Cervelletto e cisterna magna ecografia ad ultrasuoni Dr. Wolfgang Moroder.jpg — Wolfgang Moroder，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Cervelletto_e_cisterna_magna_ecografia_ad_ultrasuoni_Dr._Wolfgang_Moroder.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound of fetal spine at 20 weeks 3D Dr. Moroder.jpg — Wolfgang Moroder，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_of_fetal_spine_at_20_weeks_3D_Dr._Moroder.jpg" rel="noopener">Wikimedia Commons</a></li><li>Fetal face profile.jpg — X. Compagnion，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Fetal_face_profile.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 084.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_084.jpg" rel="noopener">Wikimedia Commons</a></li><li>3Dultrasound 24weeks +3.jpg — Prskavka，公有領域，<a href="https://commons.wikimedia.org/wiki/File:3Dultrasound_24weeks_%2B3.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 081.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_081.jpg" rel="noopener">Wikimedia Commons</a></li><li>Willis US 124320875.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Willis_US_124320875.jpg" rel="noopener">Wikimedia Commons</a></li><li>27εβδ4ημΕμβρυοΠΖ 1.jpg — PetrosZarganis，CC BY-SA 4.0，<a href="https://commons.wikimedia.org/wiki/File:27%CE%B5%CE%B2%CE%B44%CE%B7%CE%BC%CE%95%CE%BC%CE%B2%CF%81%CF%85%CE%BF%CE%A0%CE%96_1.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 112.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_112.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 146.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_146.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound (5323400577).jpg — robmcbell，CC BY-SA 2.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_(5323400577).jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 045.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_045.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 122.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_122.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 111.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_111.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 048.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_048.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 151.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_151.jpg" rel="noopener">Wikimedia Commons</a></li><li>Ultrasound Scan ND 150.jpg — Nevit Dilmen，CC BY-SA 3.0，<a href="https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_150.jpg" rel="noopener">Wikimedia Commons</a></li><li>2920 Stages of Childbirth-02.jpg — OpenStax College，CC BY 4.0，<a href="https://commons.wikimedia.org/wiki/File:2920_Stages_of_Childbirth-02.jpg" rel="noopener">Wikimedia Commons</a></li><li>Scan17semanas1.png — Guimi，CC BY-SA 2.5，<a href="https://commons.wikimedia.org/wiki/File:Scan17semanas1.png" rel="noopener">Wikimedia Commons</a></li><li>2917 Size of Uterus Throughout Pregnancy-02.jpg — OpenStax College，CC BY 3.0，<a href="https://commons.wikimedia.org/wiki/File:2917_Size_of_Uterus_Throughout_Pregnancy-02.jpg" rel="noopener">Wikimedia Commons</a></li><li>Gray198.png — Henry Vandyke Carter (Gray&#39;s Anatomy, 1918)，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray198.png" rel="noopener">Wikimedia Commons</a></li><li>Gray197.png — Henry Vandyke Carter (Gray&#39;s Anatomy, 1918)，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray197.png" rel="noopener">Wikimedia Commons</a></li><li>Gray652.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray652.png" rel="noopener">Wikimedia Commons</a></li><li>Gray62.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray62.png" rel="noopener">Wikimedia Commons</a></li><li>Gray30.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray30.png" rel="noopener">Wikimedia Commons</a></li><li>Gray63.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray63.png" rel="noopener">Wikimedia Commons</a></li><li>Gray50.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray50.png" rel="noopener">Wikimedia Commons</a></li><li>Gray654.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray654.png" rel="noopener">Wikimedia Commons</a></li><li>Gray655.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray655.png" rel="noopener">Wikimedia Commons</a></li><li>Gray34.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray34.png" rel="noopener">Wikimedia Commons</a></li><li>Gray657.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray657.png" rel="noopener">Wikimedia Commons</a></li><li>Gray237.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray237.png" rel="noopener">Wikimedia Commons</a></li><li>Gray43.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray43.png" rel="noopener">Wikimedia Commons</a></li><li>Gray658.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray658.png" rel="noopener">Wikimedia Commons</a></li><li>Gray949.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray949.png" rel="noopener">Wikimedia Commons</a></li><li>Gray118.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray118.png" rel="noopener">Wikimedia Commons</a></li><li>Gray289.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray289.png" rel="noopener">Wikimedia Commons</a></li><li>Gray143.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray143.png" rel="noopener">Wikimedia Commons</a></li><li>Gray881.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray881.png" rel="noopener">Wikimedia Commons</a></li><li>Gray148.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray148.png" rel="noopener">Wikimedia Commons</a></li><li>Gray136.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray136.png" rel="noopener">Wikimedia Commons</a></li><li>Gray252.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray252.png" rel="noopener">Wikimedia Commons</a></li><li>Heisler《A Text-book of Embryology》1907，圖 64（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/textbookofembryo00heisrich/page/n135/mode/1up" rel="noopener">Internet Archive</a></li><li>Heisler《A Text-book of Embryology》1907，圖 123（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/textbookofembryo00heisrich/page/n256/mode/1up" rel="noopener">Internet Archive</a></li><li>Heisler《A Text-book of Embryology》1907，圖 156（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/textbookofembryo00heisrich/page/n330/mode/1up" rel="noopener">Internet Archive</a></li><li>Gray180.png — Henry Vandyke Carter，Gray《Anatomy of the Human Body》1918，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Gray180.png" rel="noopener">Wikimedia Commons</a></li><li>Heisler《A Text-book of Embryology》1907，圖 183（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/textbookofembryo00heisrich/page/n413/mode/1up" rel="noopener">Internet Archive</a></li><li>Heisler《A Text-book of Embryology》1907，圖 136（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/textbookofembryo00heisrich/page/n291/mode/1up" rel="noopener">Internet Archive</a></li><li>Heisler《A Text-book of Embryology》1907，圖 132（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/textbookofembryo00heisrich/page/n280/mode/1up" rel="noopener">Internet Archive</a></li><li>Heisler《A Text-book of Embryology》1907，圖 52（本站自掃描頁裁切）— 公有領域，<a href="https://archive.org/details/textbookofembryo00heisrich/page/n110/mode/1up" rel="noopener">Internet Archive</a></li></ul>
+<p>價格＝查核時之公告或公開分享，會變動；禾馨數字非官方。每週「媽媽／爸爸」內容為本站原創撰寫。插圖＝AI 生成示意。臨床決策以最新指引、健保與國健署規定為準。</p>
+</footer>
+</main>
+
+<button id="top" type="button" aria-label="回到頂端">頂端</button>
+<div id="ov" hidden role="dialog" aria-modal="true" aria-label="看診說明大字版"><div class="in"><button class="x" type="button" id="ovClose">關閉</button><div id="ovBody"></div></div></div>
+
+<script>
+/* [週, 像什麼, 大小, 寶寶, 媽媽, 爸爸, 這週前後的檢查] */
+const W=[
+[4,'罌粟籽','約 0.1 cm','受精卵著床，分成將來的胎盤與胚胎兩部分。','月經沒來、驗孕可能剛轉陽性；開始或持續吃葉酸 400 μg。停酒、停菸、藥物先問醫師。','一起戒菸戒酒；家裡不抽菸。陪她確認驗孕結果、一起約第一次產檢。','驗孕；過早超音波可能看不到胚囊'],
+[5,'芝麻','約 0.2 cm','神經管開始閉合（葉酸最關鍵的時期），原始心臟管形成。','疲倦、乳房脹痛、頻尿。可能開始輕微噁心。','把家裡清潔劑、殺蟲劑等味道重的工作接手；貓砂由你清。','陰道超音波可見子宮內胚囊'],
+[6,'扁豆','約 0.5 cm','心臟開始跳動（約每分鐘 100–120 下），眼、耳的雛形出現。','孕吐常在這週開始：少量多餐、床邊放蘇打餅。','準備好她吃得下的小點心；煮飯時開抽風機或接手下廚。','超音波約 6–7 週可見心跳'],
+[7,'藍莓','約 1 cm','手臂與腿的芽長出，腦部快速發育，臍帶形成。','嗅覺敏感、口水多、便秘。有少量出血先觀察，鮮紅大量要就醫。','陪她去第一次產檢，一起聽心跳；記下醫師交代的事。','首次產檢：確認心跳、算預產期'],
+[8,'覆盆子','約 1.6 cm','手指腳趾開始分化，胚胎會小幅度活動（媽媽還感覺不到）。','公費第 1 次產檢；拿到孕婦健康手冊。情緒起伏大是荷爾蒙影響。','一起閱讀孕婦健康手冊；了解產檢假與陪產檢假（各 7 天）。','第 1 次產檢＋第 1 次公費超音波＋衛教'],
+[9,'櫻桃','約 2.3 cm','尾巴消失，主要器官都已開始形成；外生殖器開始發育。','孕吐高峰期。一天吐 &gt;3–4 次、喝水都吐、尿很少 → 回診打點滴。','家務多分擔，讓她能多睡；不要拿食物味道開玩笑。','可規劃 NIPT（≥10 週）或初唐（11–13⁺⁶ 週）'],
+[10,'金桔','約 3.1 cm・4 g','從「胚胎」進入「胎兒」期，器官大致成形，開始長牙胚與指甲床。','可以做 NIPT。下腹偶有拉扯感是子宮變大，持續劇痛才需就醫。','一起討論要做哪些自費篩檢、預算多少，最後尊重她的決定。','NIPT 可抽血'],
+[11,'無花果','約 4.1 cm・7 g','手指分開、會打嗝；頭部約佔身長一半。頸部透明帶此時可量。','頻尿、牙齦容易流血；去看牙齒正常洗牙沒問題。','預約初唐或子癲前症篩檢，排好假陪她去。','第一孕期唐篩・早期子癲前症篩檢（11–13⁺⁶ 週）'],
+[12,'萊姆','約 5.4 cm・14 g','腎臟開始製造尿液、腸子回到腹腔、會吸吮與握拳反射。','公費第 2 次產檢要抽血。流產風險過了這週明顯下降，可考慮告訴親友。','陪她抽血；決定何時、怎麼告訴雙方家人。','第 2 次產檢：抽血（CBC、血型、B 肝、梅毒、HIV、德麻）'],
+[13,'檸檬','約 7.4 cm・23 g','指紋開始形成，聲帶發育，骨骼開始鈣化。','第一孕期最後一週，孕吐多半慢慢改善；胃口回來注意別吃太多。','規劃一起運動：飯後散步 30 分鐘。','初唐最晚 13⁺⁶ 週'],
+[14,'桃子','約 8.7 cm・43 g','能做出皺眉、斜眼等表情，頸部變長、頭抬起。','進入第二孕期，體力回升。開始每天補鈣；可以開始孕婦瑜伽。','開始存寶寶基金、了解育兒津貼與育嬰假。','—'],
+[15,'蘋果','約 10 cm・70 g','骨骼加速硬化，對光有感覺，會練習呼吸動作。','鼻塞、流鼻血常見（血流量增加）。肚子開始看得出來。','陪她買孕婦內衣、寬鬆衣服；幫她擦妊娠霜（防癢）。','四指標唐篩（15–20 週）'],
+[16,'酪梨','約 11.6 cm・100 g','脖子、眼睛與耳朵到達正確位置，心臟每天打出約 25 公升血液。','公費第 3 次產檢。經產婦有時可感到胎動。睡覺開始側睡較舒服。','跟寶寶說話（16 週後內耳開始有聽覺發育）；一起想名字。','第 3 次產檢；羊膜穿刺（16–20 週）'],
+[17,'洋蔥','約 13 cm・140 g','開始累積脂肪，臍帶變粗變強。','體重開始每週增加約 0.5 kg；腰痠背痛 → 注意姿勢、穿低跟鞋。','幫她按摩腰背；搬重物由你來。','—'],
+[18,'地瓜','約 14 cm・190 g','耳朵就位，聽得到媽媽心跳與聲音；女寶寶卵巢已有卵子。','初產婦 18–20 週開始感覺胎動，像魚在游、冒泡泡。','把手放她肚子上等胎動（可能要再等幾週才摸得到）。','預約高層次超音波'],
+[19,'芒果','約 15 cm・240 g','皮膚覆蓋一層白色胎脂保護，感官神經快速發育。','偶有頭暈：起身慢一點、多喝水。腿抽筋 → 補鈣鎂、睡前伸展小腿。','她抽筋時幫她把腳掌往上扳；準備小枕頭讓她側睡。','—'],
+[20,'香蕉','約 25 cm・300 g','到孕期一半。會吞羊水、排出胎便（存在腸內），作息開始有睡醒週期。','公費第 4 次產檢＋第 2 次超音波。肚臍可能凸出。','陪她做高層次超音波，一起看寶寶的臉和心臟。','第 4 次產檢＋公費超音波；高層次（20–24 週）'],
+[21,'胡蘿蔔','約 27 cm・360 g','手腳協調，胎動變得明顯；眉毛、睫毛長出。','胃食道逆流：少量多餐、飯後不馬上躺。','晚餐吃早一點、份量少一點，陪她飯後散步。','高層次超音波'],
+[22,'椰子','約 28 cm・430 g','五官清楚，觸覺發育，會抓臍帶、摸臉。','靜脈曲張、腳腫：抬腿、穿彈性襪、少久站。','睡前幫她抬腿按摩小腿（由下往上）。','胎兒心臟超音波（22–26 週）'],
+[23,'葡萄柚','約 29 cm・500 g','肺部血管發育中，聽得到外界聲音，可能被大聲音嚇到。','可能有假性宮縮（偶爾肚子硬、不規則、不痛）。','學會分辨假宮縮與早產：1 小時 &gt;4 次規則宮縮要就醫。','—'],
+[24,'玉米','約 30 cm・600 g','肺開始製造表面張力素；此週起早產兒在加護病房有機會存活。','公費第 5 次產檢：喝糖水驗血糖＋貧血（前一晚 10 點後禁食）。','陪她做糖水檢查（要坐 2 小時）；帶書或影片給她打發時間。','第 5 次產檢；75 g OGTT＋貧血（24–28 週）'],
+[25,'花椰菜','約 35 cm・660 g','頭髮長出顏色，脂肪增加讓皮膚變得較不透明。','手腕麻（腕隧道症候群）、痔瘡常見；多喝水吃纖維。','開始規劃嬰兒房、嬰兒床位置；查托嬰或保母資訊。','—'],
+[26,'萵苣','約 36 cm・760 g','眼睛開始張開，對光線會轉頭；免疫系統開始接收媽媽抗體。','失眠、多夢；睡前不滑手機、側睡夾枕頭。','一起報名產前課程、拉梅茲呼吸；了解醫院產房與病房。','3D／4D 超音波（26–30 週）'],
+[27,'高麗菜','約 37 cm・875 g','腦部活動增加，開始有規律的睡眠清醒週期，會吸手指。','第二孕期最後一週。開始規劃疫苗：百日咳、RSV。','<b>你也要打百日咳疫苗</b>（出生前 2 週完成），以及流感疫苗。','—'],
+[28,'茄子','約 38 cm・1 kg','會眨眼、做夢（快速動眼期），肺與神經系統持續成熟。','公費第 6 次產檢。開始<b>每天數胎動</b>：2 小時至少 10 次。Rh 陰性打抗 D。','記住：胎動明顯變少 → 當天陪她去醫院，不要等隔天。','第 6 次產檢；Tdap、RSV 疫苗（28–36 週）'],
+[29,'小南瓜','約 39 cm・1.15 kg','骨骼完全成形但仍柔軟，開始吸收大量鈣。','進入第三孕期：補鐵 30 mg、鈣 1,000 mg。呼吸變喘是正常。','陪她打 Tdap／RSV 疫苗；開始準備育嬰假文件。','第 2 次衛教指導（≥29 週）'],
+[30,'大高麗菜','約 40 cm・1.3 kg','大腦表面開始出現皺摺，骨髓接手製造紅血球。','公費第 7 次產檢。容易累、頻尿又回來了。','整理待產包清單；確認到醫院的路線與時間（含塞車時段）。','第 7 次產檢'],
+[31,'椰子','約 41 cm・1.5 kg','五種感官都在運作，能追蹤光線，體重快速增加。','背痛、恥骨痛；可用托腹帶。','安裝寶寶汽座（出院就要用），先練習安裝。','—'],
+[32,'小哈密瓜','約 42 cm・1.7 kg','大部分寶寶轉成頭朝下，腳趾甲長好，胎毛開始脫落。','公費第 8 次產檢：抽血驗梅毒＋第 3 次超音波。','一起讀母乳哺育資料；了解夜間餵奶時你可以做的（拍嗝、換尿布）。','第 8 次產檢：VDRL＋公費超音波'],
+[33,'鳳梨','約 44 cm・1.9 kg','頭骨未完全密合（方便通過產道），免疫抗體持續由胎盤傳入。','注意子癲前症警訊：頭痛、視力模糊、上腹痛、突然水腫。','家裡備一台血壓計，幫她量血壓並記錄。','—'],
+[34,'哈密瓜','約 45 cm・2.1 kg','肺部已接近成熟，34 週後出生多數不需長期呼吸器。','公費第 9 次產檢。決定生產計畫：自然產／剖腹、無痛分娩、陪產。','和她一起寫生產計畫；決定誰陪產、誰照顧家裡寵物或大寶。','第 9 次產檢；產前抽血（34–36 週）'],
+[35,'蜜瓜','約 46 cm・2.4 kg','腎臟發育完成，肝臟能處理部分代謝廢物；空間變窄，胎動方式改變。','開始做乙型鏈球菌篩檢。待產包放門口或車上。','待產包確認：證件、健保卡、媽媽手冊、寶寶衣物、汽座。','GBS 篩檢（35 週至未滿 38 週）'],
+[36,'木瓜','約 47 cm・2.6 kg','胎頭可能開始下降入骨盆（入盆），胎脂逐漸減少。','公費第 10 次產檢；可能開始做胎兒監視器。呼吸變順但更頻尿。','手機存好醫院產房電話；油加滿、計程車 App 準備好。','第 10 次產檢；NST'],
+[37,'蘿蔓生菜','約 49 cm・2.9 kg','足月！練習呼吸、吸吮、抓握，準備出生。','公費第 11 次產檢。認識產兆：破水立刻到院；初產婦每 5 分鐘一次宮縮、持續 1 小時到院。','保持手機暢通、不要喝酒；工作上做好隨時請陪產假的交接。','第 11 次產檢'],
+[38,'南瓜','約 50 cm・3.1 kg','器官都已成熟，腸內累積胎便。','公費第 12 次產檢。多走路、休息交替。預約剖腹者常排在這週後。','輪流接手家事，讓她多休息；準備好月子期間的分工。','第 12 次產檢'],
+[39,'小西瓜','約 51 cm・3.3 kg','皮下脂肪增厚幫助出生後保暖，外層皮膚更新。','公費第 13 次產檢。可和醫師討論 39 週選擇性引產。','陪產時：幫她按摩腰、提醒呼吸、遞水，當她的代言人。','第 13 次產檢'],
+[40,'西瓜','約 51 cm・3.4 kg','預產期！只有約 5% 寶寶剛好在這天出生。','公費第 14 次產檢。過了預產期每週 1–2 次胎兒監測，41 週前安排引產。','保持耐心與好心情，別一直問「怎麼還沒生」。學會包尿布、洗澡。','第 14 次產檢；過期妊娠監測']
+];
+/* 胚胎學：孕週(GA) → [受精後週數, 分期, [[已發育的構造, 出處代碼]…]]
+   只收錄下列公開資源明確寫到的事實；孕週＝受精後週數＋2（UNSW 換算規則）
+   OS＝OpenStax《Anatomy & Physiology 2e》28.2–28.3（CC BY 4.0）
+   UNSW＝UNSW Embryology〈Timeline human development〉（Mark Hill）
+   WP＝Wikipedia〈Prenatal development〉　HED＝Wikipedia〈Human embryonic development〉　CS＝Wikipedia〈Carnegie stages〉 */
+const SRC={OS:'OpenStax A&P 2e 第 28 章',UNSW:'UNSW Embryology 發育時間軸',WP:'Wikipedia: Prenatal development',HED:'Wikipedia: Human embryonic development',CS:'Wikipedia: Carnegie stages',GR:'Gray《Anatomy of the Human Body》1918（公有領域教科書）',HE:'Heisler《A Text-book of Embryology》1907（公有領域教科書）',KO:'Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907（公有領域圖譜）',WI:'Williams《Obstetrics》1903（公有領域教科書）',KM:'Keibel & Mall《Manual of Human Embryology》1910（公有領域教科書）',LE:'Leopold《Uterus und Kind》1897（公有領域圖譜，以 4 週為一個妊娠月）'};
+const E={
+4:['受精後第 2 週','CS 5–6',[['胚胎植入子宮內膜，第 2 週中完成','OS UNSW WP'],['內細胞團形成<b>二層胚盤</b>（上胚層＋下胚層）','HED OS CS'],['羊膜腔出現，第 2 週末羊膜完成','OS HED'],['出現初級絨毛與次級卵黃囊','HED'],['卵黃囊提供最早期的循環；滋養層分泌 hCG','OS']]],
+5:['受精後第 3 週','CS 6–9',[['<b>原腸胚形成</b>：原條出現，二層胚盤變成外、中、內<b>三胚層</b>','HED OS CS UNSW'],['脊索、神經板形成；開始造血','CS'],['開始形成血管（血管母細胞）','HED'],['兩條心內膜管形成，第 21 天融合成單一<b>管狀心臟</b>','HED UNSW'],['尿囊由卵黃囊外突形成','OS'],['原始腸管出現，消化系統開始發育','HED'],['第一對<b>體節</b>、神經溝與神經褶出現','UNSW']]],
+6:['受精後第 4 週','CS 9–13',[['<b>心臟約第 22 天開始跳動</b>，是第一個運作的器官','HED OS UNSW'],['<b>神經管閉合</b>，前後神經孔約第 26 天前關閉（葉酸關鍵期）','HED OS UNSW'],['腦部前端膨大，形成 3 個初級腦泡','HED OS UNSW'],['咽弓形成，舌頭開始發育，出現喉氣管溝','HED UNSW'],['前腸長出<b>肺芽</b>；眼窩形成；<b>肢芽</b>出現','HED OS UNSW'],['耳板（內耳前身）形成；肝憩室出現','HED UNSW CS'],['心臟完成迴轉；甲狀腺、性腺開始形成','HED'],['胎盤開始接手供應胚胎養分','OS']]],
+7:['受精後第 5 週','CS 13–15',[['心臟開始<b>打出血液</b>（跳動後約一週）；肝臟開始製造紅血球','OS'],['心臟開始分隔腔室','UNSW'],['<b>後腎（恆久腎）</b>出現；輸尿管芽長出','HED CS UNSW'],['支氣管芽長成主支氣管；肺進入<b>假腺期</b>（受精後 5–17 週）','HED UNSW'],['晶狀體窩出現；上下肢芽持續生長；大腦半球初現','CS UNSW'],['耳蝸管延長','UNSW']]],
+8:['受精後第 6 週','CS 16–17',[['手腳板以細胞凋亡分出<b>手指、腳趾</b>','OS'],['開始出現不自主的肢體動作','OS'],['中腸突入臍帶（<b>生理性臍疝</b>）','HED'],['鼻囊形成；<b>視網膜色素</b>出現，晶狀體泡與視杯形成','HED UNSW'],['副甲狀腺、胸腺芽與腎上腺皮質形成；心肺下降到胸腔','UNSW'],['大腦皮質區域可辨；眼瞼溝加深（頭臀長約 14 mm）','CS UNSW'],['性腺仍未分化','HED'],['受精後第 6 週：除第一條外的咽溝都已消失，可辨認<b>手指、腳趾的雛形</b>','GR']]],
+9:['受精後第 7 週','CS 18–20',[['鼻孔、外耳、晶狀體形成；本週末胚胎約 10 mm','OS'],['甲狀腺到達最終位置','HED'],['眼瞼褶形成；耳蝸尖端捲曲','CS UNSW'],['軟骨內<b>骨化</b>開始','UNSW'],['上肢開始旋轉；肛門膜穿孔','CS UNSW'],['胰臟激素分泌開始上升；肝臟增大','UNSW']]],
+10:['受精後第 8 週','CS 21–23',[['<b>胚胎期結束</b>（Carnegie 最後一期）：頭臀長約 3 cm、約 8 g','OS WP CS UNSW'],['手指腳趾延長並<b>完全分開</b>；手肘可彎曲','CS UNSW'],['眼瞼、外耳成形，頭變圓','CS UNSW'],['頭幾乎和身體一樣大；<b>所有主要腦部構造已就位</b>','OS'],['外生殖器出現，但男女外觀尚無法分辨','OS'],['<b>腎臟開始運作</b>，尿液加入羊水','OS'],['造血移到肝臟','WP OS'],['男性睪丸間質細胞開始分泌睪固酮','UNSW'],['第 7–8 週：上唇完成、鼻子變突出、鼻孔朝前；顎尚未完全閉合；眼瞼為上下兩道皺褶，耳廓各部分可辨','GR'],['第 2 個月末身長 28–30 mm','GR']]],
+11:['受精後第 9 週','胎兒期',[['正式稱為<b>胎兒</b>，進入胎兒期','HED OS UNSW'],['性別分化開始（受精後 9–12 週）','OS'],['骨髓開始造血；肝臟分泌膽汁','OS'],['會<b>吞嚥羊水並排尿</b>；有不規則的動作','OS'],['眼睛已形成但眼瞼閉合；指甲開始長','OS'],['頭臀長約 50 mm','UNSW']]],
+12:['受精後第 10 週','胎兒期',[['<b>腸子回到腹腔</b>（生理性臍疝消失）','HED UNSW'],['胰島細胞分化，<b>開始分泌胰島素</b>','UNSW WP'],['手指甲出現；腦下垂體可測到生長激素與 ACTH','UNSW'],['頭臀長約 55 mm','UNSW'],['臉已成形，但嘴唇厚、下巴尖、鼻子寬而呈三角形','HE'],['頭部伸直、頸部變長；<b>上下眼瞼合起並黏合</b>，到第 6 個月末才再分開','GR']]],
+13:['受精後第 11 週','胎兒期',[['<b>甲狀腺開始合成甲狀腺素</b>','UNSW'],['大腦第一條腦溝出現（孕週 13–17）','UNSW'],['頭臀長約 68 mm','UNSW'],['四肢發育完好，指（趾）長出<b>指甲</b>；外生殖器已分化到<b>可分辨性別</b>','GR']]],
+14:['受精後第 12 週','胎兒期',[['<b>外生殖器可分辨男女</b>','UNSW'],['消化器官就定位；頭臀長約 9 cm','OS HED'],['出現第一批分化的味覺上皮細胞','UNSW'],['臨床上的第二孕期開始','UNSW'],['第 3 個月末身長約 7 cm（含腿 9–10 cm）','GR'],['大腦<b>距狀溝</b>於第 3 個月後段出現','HE']]],
+15:['受精後第 13 週','胎兒期',[['鼓膜形成','UNSW'],['女性生殖道形成','UNSW'],['皮下脂肪約第 4 個月開始出現','GR']]],
+16:['受精後第 14 週','胎兒期',[['腳趾甲出現；味孔發育','UNSW'],['卵巢出現初級濾泡','UNSW'],['兩眼往中間靠近，會做類似眨眼的動作（眼瞼仍閉著）；會吸吮嘴唇','OS'],['耳朵上移；長出頭髮；腎臟成形；開始形成胎便','OS'],['胎盤發育完成（受精後 14–16 週）','OS'],['<b>毛髮開始出現</b>（第 3–4 個月之間）','GR'],['頭皮等處長出細毛；肛門打通；外生殖器呈現明顯的性別特徵','HE']]],
+17:['受精後第 15 週','胎兒期',[['胎兒血漿可測到胰臟升糖素','UNSW'],['神經突觸開始形成','WP'],['大腦<b>頂枕溝</b>於第 4 個月出現，分隔頂葉與枕葉','HE']]],
+18:['受精後第 16 週','胎兒期',[['肺進入<b>小管期</b>（受精後 16–25 週）','UNSW'],['腦下垂體前葉完全分化；外耳道完全打通','UNSW'],['媽媽可能開始感到<b>胎動</b>','OS'],['皮膚覆蓋<b>胎脂</b>','OS'],['第 4 個月末身長 12–13 cm（含腿 16–20 cm）','GR']]],
+19:['受精後第 17 週','胎兒期',[['皮膚長滿<b>胎毛</b>（之後會脫落）','OS'],['腦島周圍腦溝發育','UNSW'],['胎毛於第 5 個月出現，先長在頭部再擴及全身','GR'],['恥骨上枝在第 4–5 個月間開始骨化','GR']]],
+20:['受精後第 18 週','胎兒期',[['持續覆蓋胎脂、胎毛','OS'],['內耳開始表現聽覺相關的離子通道','UNSW'],['媽媽通常在這個月<b>第一次感到胎動</b>','GR HE']]],
+21:['受精後第 19 週','胎兒期',[['胎動愈來愈明顯','OS'],['頭髮開始長出，<b>胎脂</b>開始沉積','GR'],['小腦半球到第 5 個月才出現','GR']]],
+22:['受精後第 20 週','胎兒期',[['已開發地區的圍產期由滿 22 週（約 500 g）起算','WP'],['大腦<b>中央溝</b>（Rolando 裂）於第 5 個月後段出現，分隔額葉與頂葉','HE'],['脊神經前根、後根約第 5 個月開始包覆髓鞘','GR']]],
+23:['受精後第 21 週','胎兒期',[['進入<b>快速增重</b>期（受精後 21–30 週）','OS'],['骨髓接手主要的紅血球製造','OS'],['第 5 個月末身長（含腿）25–27 cm','GR'],['第 5 個月末脊髓下端位於薦骨底部','GR']]],
+24:['受精後第 22 週','胎兒期',[['感覺皮質與視丘的連結最早在 24 週開始發育','WP'],['肺開始製造<b>表面張力素</b>（受精後 21–30 週）','OS'],['全身覆蓋<b>胎毛</b>，胎脂沉積量多','GR'],['第 6 個月以後肺部開始出現<b>肺泡</b>（air-sacs）','GR']]],
+25:['受精後第 23 週','胎兒期',[['脊髓神經開始包覆<b>髓鞘</b>','OS'],['<b>眉毛、睫毛</b>約此時出現','HE'],['皮膚真皮乳頭發育；指甲游離緣突出','GR'],['胸骨柄與胸骨第一節在第 6 個月開始骨化','GR']]],
+26:['受精後第 24 週','胎兒期',[['<b>周邊聽覺系統發育完成</b>','WP'],['<b>跟骨</b>在第 6 個月出現骨化中心','GR'],['盲腸約第 6 個月下降到右下腹（右髂窩）','GR']]],
+27:['受精後第 25 週','胎兒期',[['長出睫毛','OS'],['第 6 個月末身長 30–32 cm','GR'],['大腦側副溝於第 6 個月出現','HE'],['中耳鼓竇在第 6–7 個月出現','GR'],['第 6 個月大腦表面出現第一批<b>腦溝</b>：中央溝、中央前溝','KO']]],
+28:['受精後第 26 週','胎兒期',[['<b>眼瞼可以張開</b>（受精後 21–30 週間）','OS'],['肺持續製造表面張力素','OS'],['<b>瞳孔膜萎縮、眼瞼張開</b>（第 7 個月）','GR']]],
+29:['受精後第 27 週','胎兒期',[['持續快速增重','OS'],['胎毛幾乎遍布全身；<b>指甲穿出表皮</b>','HE'],['胸骨第 2、3 節在第 7 個月骨化','GR']]],
+30:['受精後第 28 週','胎兒期',[['約 30 週開始出現<b>快速動眼期睡眠</b>（作夢），佔睡眠可達 80%','WP'],['出現最低程度意識與痛覺的最早證據','WP'],['<b>距骨</b>約第 7 個月骨化','GR'],['第 7 個月的腎臟外圍仍不斷形成新的腎小管（教科書圖）','HE']]],
+31:['受精後第 29 週','胎兒期',[['男性睪丸在此期末下降至陰囊','OS'],['<b>睪丸</b>隨鞘膜突開始下降，第 7 個月時位於腹股溝管或內環','GR HE']]],
+32:['受精後第 30 週','胎兒期',[['頭臀長約 28 cm，身體比例接近足月但較瘦','OS'],['第 7 個月末身長 35–36 cm，體重略超過 3 磅（約 1.4 kg）','GR'],['第 8 個月初：中央溝、外側溝、頂枕溝、距狀溝等主要腦溝都已出現（教科書圖）','HE'],['第 8 妊娠月末（約 32 週）的胎兒，由頭頂到腳跟約 40 cm','LE']]],
+33:['受精後第 31 週','胎兒期',[['開始堆積<b>皮下脂肪</b>，直到出生','OS'],['皮膚變柔軟','OS'],['皮膚轉為粉紅色，全身覆蓋胎脂，<b>胎毛開始消失</b>','GR HE'],['<b>視網膜</b>各層於第 8 個月完成','GR']]],
+34:['受精後第 32 週','胎兒期',[['34 週前很少在子宮內排出胎便','OS'],['<b>皮下脂肪</b>大量發育，外觀變得圓潤','GR'],['蝶骨前後兩部分約第 8 個月癒合','GR'],['第 8 個月<b>瞳孔膜</b>（水晶體前的血管膜）從中央開始退化，正常會在出生前消失','KO'],['第 8 個月胎兒表皮已分層，角質層最外層會脫落，混入胎脂','KM']]],
+35:['受精後第 33 週','胎兒期',[['胎毛逐漸脫落','OS'],['第 8 個月末<b>睪丸到達陰囊</b>','GR'],['子宮在第 8 個月到達上腹部','GR'],['第 8 個月胎毛已完整長成，每根毛囊都有皮脂腺與立毛肌','KM']]],
+36:['受精後第 34 週','胎兒期',[['快速動眼期睡眠比例降到約 58%（36–38 週）','WP'],['指甲長到指尖','OS'],['第 8 個月末身長約 40 cm，體重約 2–2.5 kg','GR'],['子宮底在第 9 個月升到劍突下；最後一個月（尤其初產婦）胎頭下降，子宮底略降','WI']]],
+37:['受精後第 35 週','胎兒期',[['胎兒生長速度到 37 週前呈直線，之後趨緩','WP'],['<b>軀幹的胎毛大多已消失</b>','GR'],['足月胎兒在子宮內全身屈曲成蛋形，長度只有伸直時的一半（約 25 cm）','KO']]],
+38:['受精後第 36 週','胎兒期',[['皮下脂肪持續增加','OS'],['肚臍約在身體正中；睪丸已在陰囊','GR'],['眼內的玻璃體動脈在第 9 個月消失','GR'],['出生時顱骨的<b>囟門</b>尚未閉合（教科書圖）','GR']]],
+39:['受精後第 37 週','胎兒期',[['胎兒期至此或出生結束（UNSW 定義）','UNSW'],['<b>股骨下端骨化中心</b>在第 9 個月出現；骰骨也在第 9 個月骨化','GR']]],
+40:['受精後第 38 週','胎兒期',[['出生前頭臀長 35.5–40.5 cm、體重 2.5–4 kg','OS'],['新生兒身長約 51 cm','OS'],['足月體重 6.5–8 磅（約 3–3.6 kg），頭到腳跟約 50 cm','GR'],['女嬰大陰唇互相靠攏；胎便呈深綠色','HE']]]
+};
+/* 圖：週 → [[檔名, 中文說明, 出處短標]] */
+const OS='OpenStax《Anatomy & Physiology》CC BY',WM='Wikimedia Commons';
+const FIG={
+4:[['e04','受精卵分裂：2 細胞 → 桑椹胚 → 囊胚，第 6–7 天植入子宮內膜',OS+' 3.0']],
+5:[['e05a','受精後第 3 週：羊膜腔、卵黃囊、絨毛膜；外中內三胚層各自將形成的器官',OS+' 3.0'],['e05b','陰道超音波：約 5 週，胚囊（藍）內可見卵黃囊（紅）與 3 mm 胚胎（綠）','Mikael Häggström・CC BY 2.5・'+WM]],
+6:[['e06a','神經板 → 神經溝 → 神經管：此時閉合，缺葉酸易造成神經管缺陷',OS+' 4.0'],['u06b','超音波：約 6 週，孕囊內的胚胎，游標量的是頭臀長（西文 LCC）','X. Compagnion・公有領域・'+WM]],
+7:[['gr652','教科書圖（Gray 圖 652，His 模型）：受精後第 5 週的腦，分前腦、中腦、後腦，視柄由前腦長出','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u07','陰道超音波：頭臀長 12.5 mm，約 7 週 4 天','Guimi・CC BY-SA 2.5・'+WM]],
+8:[['gr62','教科書圖（Gray 圖 62，His）：受精後約 6 週的胚胎，可見眼、鼻、耳廓雛形與手指、腳趾的雛形','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['e08a','超音波：頭臀長（CRL）1.67 cm，約 8 週 1 天（畫面上的 GA 為機器另以其他參數估算）','Ragesoss・CC BY-SA 3.0・'+WM],['e08b','約 8–9 週（頭臀長 19 mm）胚胎標本：可見指線與大腦半球','lunar caustic・CC BY 2.0・'+WM]],
+9:[['h09','教科書圖（Heisler 圖 64）：受精後約 7 週的胚胎（放大 3 倍），臉部與手指成形，腹部膨大','Heisler《A Text-book of Embryology》1907・公有領域・Internet Archive'],['e09','約 9 週胚胎（子宮外孕標本）：手指分開、眼睛有色素、臍帶中可見腸管','Ed Uthman, MD・CC BY 2.0・'+WM]],
+10:[['gr30','教科書圖（Gray 圖 30）：受精後約 8 週的胎兒，包在羊膜內，可見臍帶、卵黃囊與絨毛膜','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u10','超音波：約 10 週，胚胎期剛結束，頭與軀幹可分辨','X. Compagnion・公有領域・'+WM]],
+11:[['gr63','教科書圖（Gray 圖 63，His）：受精後約 8.5 週的胎兒，五官與四肢完整','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['e11','約 10–12 週胎兒（頭臀長 3.6 cm）：進入胎兒期，五官與四肢完整','lunar caustic・CC BY 2.0・'+WM],['u11b','超音波：約 11 週胎兒','X. Compagnion・公有領域・'+WM]],
+12:[['gr50','教科書圖（Gray 圖 50，His）：受精後約 2.5 個月的口腔頂部，兩側顎突正在合攏形成硬顎','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u12a','12 週 6 天正中矢狀切面：量頭臀長（CRL 6.61 cm），第一孕期篩檢就用這個切面','Wolfgang Moroder・CC BY-SA 3.0・'+WM]],
+13:[['gr654','教科書圖（Gray 圖 654）：第 3 個月胎兒腦的正中切面，可見視丘、下視丘與小腦雛形','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['e13','胎盤構造：絨毛浸在母體血池中交換氧氣與養分，母子血液不直接相混',OS+' 3.0'],['u13b','13 週 3 天：頸部透明帶（NT 2.1 mm，正常）、鼻骨與臉部角度量測','Wolfgang Moroder・CC BY-SA 3.0・'+WM]],
+14:[['e14','性別分化：男性中腎管保留、女性副中腎管形成子宮輸卵管，外生殖器此時可分辨',OS+' 3.0'],['u14b','超音波：約 14 週胎兒側面輪廓','X. Compagnion（Hidro 裁切）・公有領域・'+WM],['u14c','約 14 週生殖結節：外陰、陰蒂正在成形（此期外生殖器開始可分辨）','X. Compagnion・公有領域・'+WM]],
+15:[['gr655','教科書圖（Gray 圖 655，Kollmann）：第 4 個月初的胎兒腦底面，嗅葉、腦橋、小腦已可辨','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u15','15 週同卵雙胞胎超音波：左為冠狀切面、右為矢狀切面','Mikael Häggström・CC0・'+WM]],
+16:[['k228','教科書圖（Kollmann 圖 228）：第 4 個月的胎兒正面，原尺寸——眼瞼已完整並閉合黏住，頭部抬起、雙腿縮在腹前','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['gr34','教科書圖（Gray 圖 34）：第 3–4 個月的懷孕子宮剖面，胎盤（絨毛葉）、羊膜腔與蛻膜的關係','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u16c','孕 16 週 6 天超音波：胎兒橫切面量測','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+17:[['gr657','教科書圖（Gray 圖 657，Marchand）：第 4 個月胎兒腦的正中切面，胼胝體與穹窿正在形成','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u17','17 週 0 天腹部超音波：左為胎兒身體、右為頭部切面','Guimi・CC BY-SA 2.5・'+WM]],
+18:[['gr180','教科書圖（Gray 圖 180，Low 模型）：95 mm 胎兒（約第 4 個月）的下頜骨，藍色為 Meckel 軟骨，後端會變成中耳的錘骨','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u18b','18 週超音波','robmcbell・CC BY-SA 2.0・'+WM]],
+19:[['k229','教科書圖（Kollmann 圖 229）：同一個第 4 個月胎兒的背面——頭與上半身相對很大，骨盆段仍小，雙腳明顯內翻','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['gr237','教科書圖（Gray 圖 237）：髖骨的骨化中心；書中記載恥骨上枝在第 4–5 個月開始骨化','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u19','19 週頭部切面：正常的小腦與後顱窩（cisterna magna），高層次超音波必看','Wolfgang Moroder・CC BY-SA 3.0・'+WM]],
+20:[['gr43','教科書圖（Gray 圖 43，Kölliker）：受精後 18 週胎兒的頭頸，可見中耳聽小骨與 Meckel 軟骨','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['e20a','20 週超音波：胎兒側面輪廓','Goleisureintl・CC BY 4.0・'+WM],['e20b','20 週 3D 超音波','Staecker・公有領域・'+WM]],
+21:[['k664','教科書圖（Kollmann 圖 663–665，Stöhr）：第 5 個月胎兒皮膚的胎毛發育——表皮往下長出毛芽，再形成毛乳頭、皮脂腺與立毛肌的雛形','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['u21','21 週 1 天 3D 超音波：骨骼模式下的脊椎與肋骨，高層次超音波會逐節檢查脊椎','Wolfgang Moroder・CC BY-SA 3.0・'+WM]],
+22:[['gr658','教科書圖（Gray 圖 658）：約第 5 個月的大腦半球外側面，表面仍平滑，只見外側溝（Sylvian 窩）','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u22','約 22 週胎兒臉部正中矢狀切面：額頭、鼻子、嘴唇、下巴輪廓','X. Compagnion・公有領域・'+WM]],
+23:[['h23','教科書圖（Heisler 圖 183）：第 5–6 個月胎兒的蝶骨（上面觀）——前蝶骨（ps）、蝶骨大翼（as）仍是分開的骨塊，約第 8 個月才癒合','Heisler《A Text-book of Embryology》1907・公有領域・Internet Archive'],['u23b','約 23 週 M 模式超音波：記錄胎兒心跳的節律與速率','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+24:[['gr949','教科書圖（Gray 圖 949，His）：胎兒肺的支氣管樹分枝；書中記載第 6 個月以後開始出現肺泡','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u24','24 週 3 天 3D 超音波：臉部','Prskavka・公有領域・'+WM]],
+25:[['k120','教科書圖（Kollmann 圖 120）：打開胎膜後的第 6 個月胎兒，全身蜷曲，臍帶連到上方的胎盤','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['gr118','教科書圖（Gray 圖 118）：胸骨的骨化中心與出現時間——胸骨柄與第一節為第 6 個月、第二至四節為第 7 個月起','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u25a','25 週 2 天超音波：可見一節一節的脊椎骨','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+26:[['k231','教科書圖（Kollmann 圖 231，Chievitz）：第 6 個月胎兒在子宮內的姿勢（移除子宮左半）——胎盤附在子宮底，臍帶繞過左腿','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['gr289','教科書圖（Gray 圖 289）：足部骨化中心——跟骨第 6 個月、距骨第 7 個月、骰骨第 9 個月出現','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u26','約 26 週彩色都卜勒：胎兒腦部的 Willis 動脈環','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+27:[['k618','教科書圖（Kollmann 圖 618）：第 6 個月胎兒的腦（原位，放大）——大腦表面剛出現第一批腦溝（中央溝、中央前溝），下方可見小腦與天幕','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['gr143','教科書圖（Gray 圖 143）：出生時的顳骨，黃色為鼓環（鼓膜附著處）；中耳鼓竇於第 6–7 個月出現','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u27','27 週 4 天 3D 超音波：臉部','PetrosZarganis・CC BY-SA 4.0・'+WM]],
+28:[['l15','教科書圖（Leopold 圖 15）：第 7 妊娠月（約 25–28 週）的胎兒，保持子宮內的自然姿勢，正面——四肢屈曲收在胸腹前，臍帶繞過身體','Leopold《Uterus und Kind》1897 圖譜・公有領域・BIU Santé / Internet Archive'],['e28','胎兒循環：靜脈導管、卵圓孔、動脈導管三個分流，出生後關閉',OS+' 3.0',['gr891','教科書圖（Gray 圖 891）：眼球矢狀切面（成人）；書中記載第 7 個月瞳孔膜萎縮、眼瞼張開','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM]]],
+29:[['h29','教科書圖（Heisler 圖 136，Hertwig）：人類胚胎毛髮發育的兩個階段——表皮往下長出毛芽（A），再形成毛囊與毛根（B）；第 7 個月胎毛幾乎遍布全身','Heisler《A Text-book of Embryology》1907・公有領域・Internet Archive'],['u29','孕 29 週超音波（院所列印片）','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+30:[['h30','教科書圖（Heisler 圖 123）：第 7 個月胎兒腎臟切面——集尿管末端仍在長出新的腎小管（a→b→c 為 S 形期）','Heisler《A Text-book of Embryology》1907・公有領域・Internet Archive'],['u30','孕 30 週超音波（院所列印片）','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+31:[['h31','教科書圖（Heisler 圖 132，Tourneux）：男性胎兒外生殖器的四個發育階段 A→D，陰囊（4）由兩側陰囊隆起合併而成，睪丸之後降入其中','Heisler《A Text-book of Embryology》1907・公有領域・Internet Archive']],
+32:[['l18','教科書圖（Leopold 圖 18）：第 8 妊娠月末（約 32 週）的胎兒（臀位），保持子宮內姿勢，右側面','Leopold《Uterus und Kind》1897 圖譜・公有領域・BIU Santé / Internet Archive'],['h32','教科書圖（Heisler 圖 156，Mihalkovics）：第 8 個月初的胎兒腦——A 上面、B 側面、C 內側面，中央溝（R）、外側溝（Sy）、頂枕溝（poc）、距狀溝（calc）都已出現','Heisler《A Text-book of Embryology》1907・公有領域・Internet Archive'],['u32b','32 週 5 天超音波：臉部','robmcbell・CC BY-SA 2.0・'+WM]],
+33:[['l20','教科書圖（Leopold 圖 20）：第 9 妊娠月初（約 33 週）孕婦的冷凍切面——胎兒為臀位，胎兒的腦、脊柱、肝臟與子宮壁都可見','Leopold《Uterus und Kind》1897 圖譜・公有領域・BIU Santé / Internet Archive'],['k720','教科書圖（Kollmann 圖 720）：胎兒眼的瞳孔膜——蓋在水晶體前方的血管膜，只在胎兒期存在','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['gr881','教科書圖（Gray 圖 881）：視網膜分層；書中記載視網膜各層於第 8 個月完成','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u33','約 33 週 M 模式：量胎兒心跳速率','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+34:[['km200','教科書圖（Keibel & Mall 圖 200）：第 8 個月男胎胸前皮膚切面（放大 430 倍）——表皮已分出角質層、棘細胞層與基底層，最外層正在脫落','Keibel & Mall《Manual of Human Embryology》1910・公有領域・Internet Archive'],['l20h','教科書圖（Leopold 圖 20 局部）：第 9 妊娠月胎兒頭部切面——大腦、小腦、眼球與顱底','Leopold《Uterus und Kind》1897 圖譜・公有領域・BIU Santé / Internet Archive'],['k719','教科書圖（Kollmann 圖 719，O. Schultze）：第 8 個月胎兒的瞳孔膜（已移除虹膜）——血管由四周伸向中央，中央已無血管，代表開始退化','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['gr148','教科書圖（Gray 圖 148）：出生時的蝶骨；前、後蝶骨約第 8 個月癒合','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u34','孕 34 週超音波（院所列印片）','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+35:[['km209','教科書圖（Keibel & Mall 圖 209）：第 8 個月胎兒胸前一根已長成的胎毛與毛囊，旁邊有皮脂腺、立毛肌，底部為毛乳頭','Keibel & Mall《Manual of Human Embryology》1910・公有領域・Internet Archive'],['l20t','教科書圖（Leopold 圖 20 局部）：第 9 妊娠月胎兒軀幹切面——肝臟很大，佔據上腹部，下方為腸道','Leopold《Uterus und Kind》1897 圖譜・公有領域・BIU Santé / Internet Archive'],['k171','教科書圖（Kollmann 圖 171）：第 8 個月末的懷孕子宮由上往下看，子宮底表面的靜脈網——此時子宮已頂到上腹部','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['h35','教科書圖（Heisler 圖 52）：成熟胎盤——a 胎兒面（臍帶與血管）、b 附著於子宮的母體面（分葉狀）','Heisler《A Text-book of Embryology》1907・公有領域・Internet Archive'],['o31','教科書圖（OpenStax A&P）：第一、二、三孕期末子宮的大小；Gray 書中記載子宮在第 8 個月到達上腹部',OS+' 3.0'],['u35a','孕 35 週超音波（院所列印片）','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+36:[['l21','教科書圖（Leopold 圖 21）：第 10 妊娠月初（約 36 週）的子宮冷凍切面，可見子宮內胎兒的軀幹器官與脊柱','Leopold《Uterus und Kind》1897 圖譜・公有領域・BIU Santé / Internet Archive'],['w172','教科書圖（Williams 圖 172）：各週子宮底高度——36 週最高（劍突下），40 週因胎頭入盆略降','Williams《Obstetrics》1903・公有領域・Internet Archive'],['gr136','教科書圖（Gray 圖 136）：出生時的額骨，中線的額縫尚未癒合','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u36a','約 36 週頭部橫切面：量雙頂徑（BPD）與頭圍（HC），用來估計胎兒體重','Nevit Dilmen・CC BY-SA 3.0・'+WM],['u36c','約 36 週超音波（院所列印片）','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+37:[['l24','教科書圖（Leopold 圖 24）：足月（第 10 妊娠月末）胎兒在子宮內的自然姿勢，側面——頭部前屈，四肢收在胸腹前','Leopold《Uterus und Kind》1897 圖譜・公有領域・BIU Santé / Internet Archive'],['k233','教科書圖（Kollmann 圖 233，Chievitz）：足月胎兒在子宮內蜷曲的姿勢（縮小一半）——全身屈曲成蛋形','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['g37','教科書圖：出生時的顱骨側面，可見蝶囟與乳突囟（Gray 圖 198）','Gray《Anatomy of the Human Body》1918（H. V. Carter 繪）・公有領域・'+WM]],
+38:[['l35','教科書圖（Leopold 圖 35）：另一個足月胎兒的正面——頭髮、指甲與外生殖器都已發育完成；這個前置胎盤病例做過胎位轉換，所以一條腿被拉直','Leopold《Uterus und Kind》1897 圖譜・公有領域・BIU Santé / Internet Archive'],['l23','教科書圖（Leopold 圖 23）：同一個足月胎兒的正面，頭朝下','Leopold《Uterus und Kind》1897 圖譜・公有領域・BIU Santé / Internet Archive'],['w225','教科書圖（Williams 圖 225，Zweifel）：足月孕婦冷凍切面，胎兒頭朝下（右枕前位）','Williams《Obstetrics》1903・公有領域・Internet Archive'],['g38','教科書圖：出生時的顱骨上面觀，前囟門（菱形）與後囟門尚未閉合（Gray 圖 197）','Gray《Anatomy of the Human Body》1918（H. V. Carter 繪）・公有領域・'+WM]],
+39:[['l30','教科書圖（Leopold 圖 30）：另一個足月胎兒在子宮內的姿勢，右側面——頭朝下，雙腳交疊在胸前','Leopold《Uterus und Kind》1897 圖譜・公有領域・BIU Santé / Internet Archive'],['k234','教科書圖（Kollmann 圖 234，Chievitz）：同一個足月胎兒的背面，背部強烈彎曲以配合子宮腔','Kollmann《Handatlas der Entwicklungsgeschichte des Menschen》1907・公有領域・Internet Archive'],['gr252','教科書圖（Gray 圖 252）：股骨的骨化中心——下端骨化中心「第 9 個月出現」，臨床上常用作足月的指標','Gray《Anatomy of the Human Body》1918・H. V. Carter 繪・公有領域・'+WM],['u39','約 39 週 M 模式：足月胎兒的心跳波形','Nevit Dilmen・CC BY-SA 3.0・'+WM]],
+40:[['u40','分娩的第一、二產程：子宮頸全開（10 cm）→ 胎頭娩出 → 前肩、後肩 → 身體與臍帶（第三產程為胎盤娩出）',OS+' 4.0']]
+};
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const TRI=w=>w<14?['第一孕期','var(--p2)']:w<29?['第二孕期','var(--p1)']:['第三孕期','var(--p3)'];
+const VISITS={8:1,12:2,16:3,20:4,24:5,28:6,30:7,32:8,34:9,36:10,37:11,38:12,39:13,40:14};
+/* band: 0-40 weeks */
+const pos=w=>w/41*100;
+$('#axis').innerHTML=[0,4,8,12,16,20,24,28,32,36,40].map(a=>`<span style="left:${pos(a)}%">${a}</span>`).join('');
+const seg=(a,b,lg,sh,c,r,cls='')=>`<div class="seg${r?' r':''} ${cls}" style="left:${pos(a)}%;width:${pos(b)-pos(a)}%;background:${c}"><span class="l" style="color:${c}"><span class="lg">${lg}</span><span class="sh">${sh}</span></span></div>`;
+$('#lane1').innerHTML=seg(0,14,'第一孕期 &lt;14 週','第一孕期','var(--p2)')+seg(14,29,'第二孕期 14–28','第二孕期','var(--p1)')+seg(29,41,'第三孕期 ≥29','第三孕期','var(--p3)',1);
+$('#lane2').innerHTML=Object.entries(VISITS).map(([w,n])=>`<span class="dot" style="left:${pos(+w)}%" title="第 ${n} 次・${w} 週"><b>${w}</b></span>`).join('');
+$('#lane3').innerHTML=seg(10,14,'NIPT・初唐','唐篩','var(--coral)','','fz')+seg(16,21,'羊穿 16–20','羊穿','var(--coral)','','fz')+seg(21,25,'高層次 20–24','高層次','var(--coral)','','fz');
+$('#lane4').innerHTML=seg(8,16,'超音波① 8–16','超①','var(--p2)')+seg(24,28.6,'糖水＋貧血 24–28','糖水','var(--p1)')+seg(35,38,'GBS 35–37','GBS','var(--p3)',1);
+$('#lane5').innerHTML=seg(28,36.6,'疫苗 Tdap・RSV 28–36','疫苗','var(--p4)','','fz');
+/* embryology + figures */
+const figWeek=w=>{for(let k=Math.min(w,40);k>=4;k--)if(FIG[k])return k;return 0;};
+const figHTML=w=>{const k=figWeek(w);if(!k)return '';const ref=k!==Math.min(w,40)?`<p class="emref">參考圖：第 ${k} 週</p>`:'';
+ return ref+'<div class="emfs">'+FIG[k].map(([f,cap,cr])=>`<figure class="emf"><a href="img/embryo/${f}.webp" target="_blank" rel="noopener" title="點開看大圖"><img src="img/embryo/${f}.webp" alt="${cap}" loading="lazy"></a><figcaption>${cap}<span>圖：${cr}</span></figcaption></figure>`).join('')+'</div>';};
+const embHTML=w=>{const e=E[Math.min(w,40)];if(!e)return '';
+ return `<div class="emb"><h4>胚胎學：這週已經發育了什麼<small>${e[0]}・${e[1]}</small></h4><ul>${e[2].map(([x,t])=>`<li>${x}<span class="stag" title="${t.split(' ').map(k=>SRC[k]).join('；')}">${t.split(' ').join('・')}</span></li>`).join('')}</ul>${figHTML(w)}</div>`;};
+/* weekly accordions */
+const wk=$('#weeks');let html='',lastT='';
+W.forEach(([w,fr,sz,b,m,d,c])=>{const [t,col]=TRI(w);if(t!==lastT){html+=`<div class="tr">${t}</div>`;lastT=t;}
+ html+=`<details id="w${w}" style="--t:${col}"><summary><span class="w">${w} 週</span><span>像${fr}<small>${sz}</small></span></summary><div class="dc"><div><h4>寶寶</h4><p>${b}</p></div><div><h4>媽媽</h4><p>${m}</p></div><div><h4>爸爸</h4><p>${d}</p></div>${VISITS[w]?`<div><h4>公費產檢</h4><p>第 ${VISITS[w]} 次</p></div>`:''}<p class="chk"><b>檢查</b>　${c}</p>${embHTML(w)}</div></details>`;});
+wk.innerHTML=html;
+/* finder */
+const strip=$('#wkStrip'),card=$('#wkCard'),num=$('#wkNum'),ga=$('#gaOut');
+strip.innerHTML=W.map(([w])=>`<button type="button" role="tab" data-w="${w}" style="--t:${TRI(w)[1]}" class="${VISITS[w]?'v':''}" aria-label="${w} 週">${w}</button>`).join('');
+const cardHTML=w=>{const r=W.find(x=>x[0]===w)||W[W.length-1];const [t,col]=TRI(r[0]);
+ return `<div style="--t:${col}"><div class="big">${w>40?'40+':r[0]}<small>週</small></div><div class="tri">${t}${VISITS[r[0]]?`・公費第 ${VISITS[r[0]]} 次產檢`:''}</div><div class="sz">像${r[1]}<span>${r[2]}</span></div></div>
+ <div style="--t:${col}"><h4>寶寶現在</h4><p>${r[3]}</p><h4>媽媽注意</h4><p>${r[4]}</p></div>
+ <div style="--t:${col}"><h4>爸爸可以做</h4><p>${r[5]}</p><h4>這週前後的檢查</h4><p class="chk">${r[6]}</p></div>${embHTML(w)}`;};
+let cur=12;
+function show(w,scrollStrip=true){w=Math.max(4,Math.min(41,Math.round(+w||12)));cur=w;num.value=w;const k=Math.min(w,40);
+ card.innerHTML=cardHTML(w);
+ $$('button',strip).forEach(b=>{const on=+b.dataset.w===k;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);if(on&&scrollStrip){const r=b.getBoundingClientRect(),s=strip.getBoundingClientRect();if(r.left<s.left||r.right>s.right)strip.scrollLeft+=r.left-s.left-s.width/2;}});
+ try{localStorage.setItem('pg-week',w);}catch(_){}}
+strip.addEventListener('click',e=>{const b=e.target.closest('button');if(b){ga.textContent='';show(b.dataset.w);}});
+$('#wkPrev').onclick=()=>{ga.textContent='';show(cur-1);};$('#wkNext').onclick=()=>{ga.textContent='';show(cur+1);};
+num.addEventListener('change',()=>{ga.textContent='';show(num.value);});
+const DAY=864e5,today=()=>{const d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate());};
+const parse=v=>{const [y,m,d]=v.split('-').map(Number);return Date.UTC(y,m-1,d);};
+const fmt=t=>{const d=new Date(t);return `${d.getUTCFullYear()}/${d.getUTCMonth()+1}/${d.getUTCDate()}`;};
+function fromDays(days,edd){if(days<0||days>310){ga.textContent='日期超出孕期範圍';return;}const w=Math.floor(days/7),d=days%7;ga.innerHTML=`今天 <b>${w}⁺${d} 週</b>・預產期 ${fmt(edd)}`;show(Math.max(4,w));}
+$('#lmp').addEventListener('change',e=>{if(!e.target.value)return;const l=parse(e.target.value);$('#edd').value='';fromDays(Math.round((today()-l)/DAY),l+280*DAY);});
+$('#edd').addEventListener('change',e=>{if(!e.target.value)return;const ed=parse(e.target.value);$('#lmp').value='';fromDays(280-Math.round((ed-today())/DAY),ed);});
+let saved=12;try{saved=+localStorage.getItem('pg-week')||12;}catch(_){}
+show(saved);
+/* accordions & deep */
+const all=()=>$$('main details');
+const setDeep=(d,o)=>{d.hidden=!o;d.previousElementSibling.setAttribute('aria-expanded',o);};
+$('#openAll').onclick=()=>{all().forEach(d=>d.open=true);$$('.deep').forEach(d=>setDeep(d,true));};
+$('#closeAll').onclick=()=>{all().forEach(d=>d.open=false);$$('.deep').forEach(d=>setDeep(d,false));};
+document.addEventListener('click',e=>{const row=e.target.closest('.facts>div');if(!row||e.target.closest('.deep a,.deep [data-to]'))return;if(e.target.closest('.deep')&&!e.target.closest('.more'))return;const d=row.querySelector('.deep');if(d)setDeep(d,d.hidden);});
+$('#openPt').onclick=()=>{all().forEach(d=>d.open=false);$$('.deep').forEach(d=>setDeep(d,false));$$('details.pt').forEach(d=>d.open=true);};
+/* overlay */
+const ov=$('#ov'),ovBody=$('#ovBody');let lastBtn=null;
+const setInert=v=>[$('.bar'),$('main'),$('#top')].forEach(el=>{el.inert=v;});
+const openOv=(h,btn)=>{ovBody.innerHTML=h;$$('mark',ovBody).forEach(m=>m.replaceWith(...m.childNodes));lastBtn=btn;ov.hidden=false;document.body.style.overflow='hidden';ov.scrollTop=0;setInert(true);$('#ovClose').focus();};
+$$('[data-big]').forEach(b=>b.onclick=()=>{const d=b.closest('.ptrow').previousElementSibling;const title=d.querySelector('summary').textContent.replace(/^看診說明・/,'');openOv(`<h3>${title}</h3>`+d.querySelector('.ptc').innerHTML,b);});
+$('#wkBig').onclick=e=>openOv(`<div class="wkcard">${cardHTML(cur)}</div>`,e.currentTarget);
+const closeOv=()=>{ov.hidden=true;document.body.style.overflow='';setInert(false);lastBtn&&lastBtn.focus();};
+$('#ovClose').onclick=closeOv;
+document.addEventListener('keydown',e=>{if(ov.hidden)return;if(e.key==='Escape')closeOv();if(e.key==='Tab'){const f=$$('a[href],button',ov);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}else if(!e.shiftKey&&(document.activeElement===z||!ov.contains(document.activeElement))){e.preventDefault();a.focus();}}});
+/* search */
+const q=$('#q'),hits=$('#hits');let marks=[],mi=-1,timer,nCh=0;
+if(innerWidth<480){q.placeholder='搜尋檢查・名詞';}
+const chips=$$('#chips a');
+function clear(){$$('main mark').forEach(m=>{const p=m.parentNode;m.replaceWith(...m.childNodes);p.normalize();});$$('.ch').forEach(s=>s.classList.remove('hide'));chips.forEach(a=>a.classList.remove('dim'));marks=[];mi=-1;}
+function run(){
+  clear();const t=q.value.trim();if(!t){hits.textContent='';return;}
+  const lc=t.toLowerCase();
+  $$('.ch, #refs').forEach(sec=>{
+    const w=document.createTreeWalker(sec,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.gv,.gnav')?3:n.nodeValue.toLowerCase().includes(lc)?1:3});
+    const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+    nodes.forEach(n=>{let v=n.nodeValue,i,frag=document.createDocumentFragment(),low=v.toLowerCase(),last=0;
+      while((i=low.indexOf(lc,last))>-1){frag.append(v.slice(last,i));const m=document.createElement('mark');m.textContent=v.slice(i,i+t.length);frag.append(m);last=i+t.length;}
+      frag.append(v.slice(last));n.replaceWith(frag);});
+    const ms=$$('mark',sec);
+    if(sec.classList.contains('ch'))sec.classList.toggle('hide',!ms.length);
+    ms.forEach(m=>{const dp=m.closest('.deep');if(dp)setDeep(dp,true);let d=m.parentElement.closest('details');while(d){d.open=true;d=d.parentElement.closest('details');}});
+  });
+  marks=$$('main mark');
+  chips.forEach(a=>{const s=document.getElementById(a.dataset.to);a.classList.toggle('dim',!!s&&s.classList.contains('hide'));});
+  nCh=new Set(marks.map(m=>m.closest('.ch,#refs'))).size;
+  if(marks.length)go(0);else hits.textContent='找不到';
+}
+function go(i){if(!marks.length)return;marks[mi]?.classList.remove('cur');mi=(i+marks.length)%marks.length;const m=marks[mi];m.classList.add('cur');
+  m.scrollIntoView({block:'center',behavior:'instant'});hits.textContent=`${mi+1}/${marks.length}・${nCh} 章`;}
+q.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(run,220);});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();clearTimeout(timer);if(!marks.length)run();else go(mi+1);}if(e.key==='Escape'){q.value='';run();}});
+$('#next').onclick=()=>{if(!marks.length)run();else go(mi+1);};
+/* chips & scrolling */
+const mark=id=>{chips.forEach(a=>a.classList.toggle('on',a.dataset.to===id));const on=chips.find(a=>a.classList.contains('on'));if(on){const box=$('#chips'),r=on.getBoundingClientRect(),b=box.getBoundingClientRect();if(r.left<b.left+8||r.right>b.right-40)box.scrollLeft+=r.left-b.left-24;}};
+const first=$('#wk');
+const root=document.scrollingElement||document.documentElement;
+const SC=()=>{let e=$('.bar').parentElement;while(e&&e!==root){const o=getComputedStyle(e).overflowY;if(/(auto|scroll|overlay)/.test(o)&&e.scrollHeight>e.clientHeight+2)return e;e=e.parentElement;}return root;};
+const sy=()=>SC().scrollTop, vh=()=>SC()===root?innerHeight:SC().clientHeight;
+const atTop=()=>first&&first.getBoundingClientRect().top>vh()*.5, atEnd=()=>{const s=SC();return s.scrollTop+s.clientHeight>=s.scrollHeight-4;};
+const io=new IntersectionObserver(es=>{if(atTop()||atEnd())return;es.forEach(e=>{if(e.isIntersecting)mark(e.target.id);});},{rootMargin:'-45% 0px -50% 0px'});
+$$('#wk,.ch,#refs').forEach(s=>io.observe(s));
+document.addEventListener('scroll',()=>{if(atTop())mark('');else if(atEnd())mark('refs');},{passive:true,capture:true});
+function jump(id){
+  const s=SC(), off=s===root?0:s.getBoundingClientRect().top, gap=$('.bar').offsetHeight+12;
+  const to=y=>{try{s.scrollTo({top:y,behavior:'instant'});}catch(_){s.scrollTop=y;}};
+  if(id==='top'){to(0);return;}
+  const t=document.getElementById(id);if(!t)return;
+  t.classList.remove('hide');chips.find(c=>c.dataset.to===id)?.classList.remove('dim');
+  if(t.tagName==='DETAILS')t.open=true;
+  to(t.getBoundingClientRect().top-off+s.scrollTop-gap);
+  mark(t.closest('.ch,#wk,#refs')?.id||id);
+  requestAnimationFrame(()=>{const r=t.getBoundingClientRect().top-off;if(Math.abs(r-gap)>40)to(t.getBoundingClientRect().top-off+s.scrollTop-gap);});
+}
+const openHash=()=>{const id=location.hash.slice(1);if(/^(ch\d+|wk|w\d+|refs)$/.test(id))jump(id);};
+window.addEventListener('hashchange',openHash);
+window.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-to]');if(!a)return;e.preventDefault();e.stopPropagation();jump(a.dataset.to);},true);
+window.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const a=e.target.closest&&e.target.closest('[data-to]');if(!a)return;e.preventDefault();jump(a.dataset.to);},true);
+const bar=$('.bar');const setBar=()=>document.documentElement.style.setProperty('--barH',bar.offsetHeight+'px');
+new ResizeObserver(setBar).observe(bar);setBar();openHash();addEventListener('load',()=>setTimeout(openHash,0));
+const topBtn=$('#top');topBtn.hidden=true;
+document.addEventListener('scroll',()=>{topBtn.hidden=sy()<vh();},{passive:true,capture:true});
+topBtn.onclick=()=>jump('top');
+}
+/* 圖卡：每個事項 → [大字, 圖片主題(英文 prompt)]。順序 = 頁面上 dl.facts > div 的順序（F）與首診 Q&A（Q） */
+const F=[
+/* ch1 第一次產檢 */
+['心跳','a pregnancy test stick beside a tiny glowing heart with small radiating lines'],
+['病史','a clipboard holding a simple family tree of three connected circles'],
+['量測','a blood pressure cuff with its bulb next to a small bathroom weighing scale'],
+['血色素','a capped test tube filled with red blood, a few round red blood cells floating beside it'],
+['血型','two overlapping blood drops, one bright red and one deep maroon'],
+['抗體','several Y-shaped antibodies surrounding one small round spiky virus particle'],
+['B 肝','a stylised liver organ shape sheltered under a small rounded shield'],
+['梅毒・HIV','a magnifying glass held over a single blood drop, tiny spiral bacteria visible inside the lens'],
+['尿液','a small specimen cup beside a dipstick test strip with coloured square pads'],
+['著床','an ultrasound fan-shaped scan window showing a tiny round gestational sac with a dot inside'],
+['衛教','an open booklet with a leaf used as a bookmark and a small pencil'],
+['加做','a small tray holding five different vials with different coloured caps, one set slightly apart'],
+/* ch3 14 次產檢 */
+['流產徵兆','a tiny seedling on a single stepping stone, sheltered by one large curved protective leaf'],
+['首次抽血','a neat rack of six blood collection tubes with different coloured caps'],
+['早產衛教','a small flower bud protected under a clear glass cloche'],
+['超音波 2','an ultrasound fan-shaped scan window showing a stylised curled bean-shaped fetus silhouette'],
+['糖水','a glass of sweet orange drink with three sugar cubes and a small hourglass'],
+['胎動','a round belly-like circle with gentle ripple marks inside and a short row of counting beads below'],
+['衛教 2','an open booklet with a single milk drop and a small baby bottle beside it'],
+['梅毒複驗','a magnifying glass over a test tube with circular arrows around it suggesting a repeat test'],
+['待產包','a packed hospital bag with a folded baby onesie and a small blanket peeking out'],
+['GBS','a long cotton swab next to a round petri dish with small round colonies'],
+['足月','a ripe pear hanging heavy from a branch'],
+['產兆','gentle wave lines like contractions with a single clear water drop'],
+['待產','a door slightly open with warm light spilling out onto a path'],
+['40 週','a full moon above a single round ripe fruit'],
+/* ch3 公費加碼 */
+['超音波 ×3','three small ultrasound fan-shaped scan windows in a row, each slightly larger than the last'],
+['血糖','a small glucose meter with a blood drop and a few sugar cubes'],
+['貧血','round red blood cells, some pale and small, beside a leafy spinach sprig'],
+['GBS 補助','a cotton swab inside a protective shield shape'],
+['衛教 ×2','two small booklets standing side by side like a pair'],
+/* ch4 第一孕期 */
+['初唐','a stylised curled fetus profile silhouette in an ultrasound window with a softly highlighted band at the back of the neck'],
+['早期結構','a four-chambered heart diagram and a tiny limb bud sketched side by side like an anatomy study'],
+['NIPT','a DNA double helix fragment floating inside a large blood drop'],
+['絨毛取樣','a thin fine needle approaching a small branching tree-like cluster of villi'],
+['子癲前症','a blood pressure gauge next to a branching blood vessel shaped like a river delta'],
+['SMA','a stylised spine column of stacked vertebrae beside a single muscle fibre bundle'],
+['X 脆折','an X-shaped chromosome with a repeating bead pattern along one arm'],
+['海貧','small pale red blood cells floating above a gentle ocean wave'],
+['帶因','a neat grid of many tiny chromosome pairs, a few highlighted'],
+['甲狀腺','a butterfly-shaped thyroid gland'],
+['TORCH','a cat silhouette sitting beside a garden bed with a few tiny microbes floating'],
+['維生素 D','a bright sun above a single golden capsule'],
+/* ch5 第二孕期 */
+['中唐','four small vials standing in a row, each with a different coloured liquid'],
+['羊穿','a syringe holding pale amber fluid with a single droplet at the tip'],
+['高層次','a magnifying glass over an ultrasound fan showing small organ shapes in detail'],
+['心臟','a stylised anatomical heart with four chambers and branching vessels'],
+['OGTT','a glass of sweet drink followed by three small blood drops in a timeline'],
+['血球','iron-rich foods: a spinach leaf, lentils and round red blood cells'],
+['子宮頸','a small ruler measuring the length of a soft curved flower stem'],
+['sFlt-1','a balance scale weighing two different abstract protein shapes'],
+['3D','a carved cameo-like relief of a curled fetus profile, layered depth'],
+/* ch6 第三孕期 */
+['GBS','a cotton swab and a petri dish with tiny round colonies, a small shield above'],
+['複驗','a test tube with a circular arrow looping around it'],
+['胎位','an ultrasound fan showing a stylised head-down fetus silhouette'],
+['胎心監測','a long paper strip printed with two wavy lines and a small heart'],
+['數胎動','a round belly outline with small kick ripples and ten small beads on a string'],
+['血壓警訊','a blood pressure gauge with its needle in the red zone and a small lightning bolt'],
+['手腳癢','outlines of a palm and a foot sole with small scribbled itch marks'],
+['產前抽血','a cluster of blood tubes with different coloured caps and a small bandage'],
+['產兆','rhythmic wave lines, a water drop and a small pink drop'],
+/* ch7 疫苗 */
+['流感','a shield fending off small floating flu virus spheres'],
+['新冠','a corona virus sphere outside a rounded protective shield'],
+['百日咳','a small bell beside a protective shield'],
+['RSV','a pair of small lungs sheltered under a shield'],
+['活疫苗 ✕','a vaccine vial with a crossed-out circle symbol over it'],
+['24 小時','a swaddled newborn bundle beside a small clock and a tiny shield'],
+/* ch9 院所比價 */
+['禾馨','a modern boutique clinic building with large glass windows and a small garden'],
+['國泰','a tall modern hospital tower with a tree in front'],
+['台大','a classic red-brick hospital building with arched windows and a small dome'],
+['馬偕','a white hospital building with a small bell tower'],
+/* ch10 補助 */
+['7,000','a small stack of coins beside a DNA double helix'],
+['3,500','a few coins beside a test tube of blood'],
+['2,000','a single coin beside round red blood cells'],
+['22 項','a baby heel with a filter-paper card of small round blood spots'],
+['縣市加碼','an island shape like a map with a few coins placed on it'],
+['好孕專車','a small rounded car with a heart on its door'],
+['7 天','a calendar page with seven filled dots and a small leaf'],
+['0800','a classic telephone receiver with a small heart'],
+];
+const Q=[
+['280 天','a circular calendar wheel with a small seed at the centre'],
+['6–7 週','an ultrasound fan with a tiny flickering heart light inside a small sac'],
+['不是你的錯','a gentle leaf cradling a single dewdrop'],
+['出血','a single small pink drop resting on a soft cupped petal'],
+['孕吐','a ginger root, plain crackers and a small cup of water'],
+['200 mg','a cup of coffee and a cup of tea side by side'],
+['生食 ✕','sushi, a raw egg and a wedge of soft cheese on a plate'],
+['葉酸','two capsules beside a bunch of leafy greens'],
+['150 分鐘','a rolled yoga mat, walking shoes and gentle swimming waves'],
+['可以','two intertwined leaves forming a heart'],
+['泡湯・搭機','rising hot spring steam beside a small airplane in the sky'],
+['藥・X 光','a pill capsule, a dental mirror and a small x-ray film'],
+['染髮','a comb, a small bottle of nail polish and a hair clip'],
+['貓砂','a cat and a small dog sitting beside a litter scoop'],
+['無菸','a crossed-out cigarette beside fresh green leaves and clean air swirls'],
+['自選','a small shopping basket holding a few optional vials and a leaf'],
+['7＋7 天','a briefcase beside a small calendar page'],
+['馬上回診','a hospital entrance door with a small alarm bell'],
+];
+/* 瀏覽方式（清單／圖卡／翻閱）＋ 風格（4 種）— Version 1 */
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const R=document.documentElement;
+const ST={bot:['植物版畫','紙紋・細線・博物館圖錄'],paper:['剪紙拼貼','厚紙層疊・暖色・手作'],picto:['現代圖示','粗線幾何・資訊設計'],water:['水彩繪本','淡彩暈染・溫柔']};
+const VW={list:['清單','原本的條列，最快掃讀'],grid:['圖卡','一事項一張圖＋關鍵大字'],story:['翻閱','一次一張大卡，可左右滑']};
+const get=(k,d)=>{try{return localStorage.getItem(k)||d;}catch(_){return d;}},put=(k,v)=>{try{localStorage.setItem(k,v);}catch(_){}};
+let style=ST[get('pg-style','')]?get('pg-style',''):'bot', view=VW[get('pg-view','')]?get('pg-view',''):'grid';
+const tile=k=>`img/grid/${style}/${k}.webp`;
+const esc=s=>s.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
+const short=(h,n=46)=>{const t=esc(h);return t.length>n?t.slice(0,n)+'…':t;};
+const card=(o,i)=>`<article class="gc" tabindex="0" role="button" aria-haspopup="dialog" style="--i:${i%6}"${o.t?` data-t="${o.t}"`:''}>
+<div class="gi"><img ${o.fixed?`src="${o.img}"`:`data-k="${o.k}" src="${tile(o.k)}"`} alt="" loading="lazy" decoding="async"></div>
+<div class="gb"><div class="gk">${o.kw}</div><h4 class="gt">${o.title}</h4><p class="gd">${o.sum}</p><div class="gx">${o.more||''}</div></div></article>`;
+const nav=n=>`<div class="gnav" aria-label="翻閱控制"><button type="button" class="gp" aria-label="上一張">←</button><span class="gcount">1 / ${n}</span><button type="button" class="gn" aria-label="下一張">→</button></div>`;
+/* 1. facts lists */
+let fi=0;
+$$('dl.facts').forEach(dl=>{const rows=$$(':scope>div',dl);const cards=rows.map((row,j)=>{fi++;const k='f'+String(fi).padStart(2,'0');
+ const dt=row.querySelector('dt').cloneNode(true),sm=dt.querySelector('small');const tag=sm?sm.innerHTML:'';sm&&sm.remove();
+ const deep=row.querySelector('.deep');
+ return card({k,kw:(F[fi-1]||[''])[0]||esc(dt.innerHTML),title:dt.innerHTML+(tag?`<small>${tag}</small>`:''),sum:row.querySelector('dd').innerHTML,more:deep?deep.innerHTML:''},j);});
+ dl.insertAdjacentHTML('afterend',`<div class="gv" role="list">${cards.join('')}</div>${nav(cards.length)}`);});
+/* 2. Q&A */
+const qa=$('.acc.qa');
+if(qa){const ds=$$(':scope>details',qa).filter(d=>!d.classList.contains('pt'));
+ const cards=ds.map((d,j)=>{const a=d.querySelector('.dc');return card({k:'q'+String(j+1).padStart(2,'0'),kw:(Q[j]||[''])[0],title:d.querySelector('summary').innerHTML,sum:short(a.innerHTML,52),more:a.innerHTML},j);});
+ qa.insertAdjacentHTML('afterend',`<div class="gv qv" role="list">${cards.join('')}</div>${nav(cards.length)}`);qa.classList.add('glist');}
+/* 3. weeks (textbook figure as image) */
+const wk=$('#weeks');
+if(wk){const cards=$$('details',wk).map((d,j)=>{const w=+d.id.slice(1);let f='';for(let k=w;k>=4;k--)if(FIG[k]){f=FIG[k][0][0];break;}
+ const s=d.querySelector('summary span+span');const b=d.querySelector('.dc>div p');
+ return card({fixed:1,img:`img/embryo/${f}.webp`,kw:`${w}<small>週</small>`,t:d.style.getPropertyValue('--t'),title:s?s.innerHTML:'',sum:b?short(b.innerHTML,50):'',more:d.querySelector('.dc').innerHTML},j);});
+ wk.insertAdjacentHTML('afterend',`<div class="gv wv" role="list">${cards.join('')}</div>${nav(cards.length)}`);wk.classList.add('glist');}
+$$('.gv .gc[data-t]').forEach(c=>c.style.setProperty('--t',c.dataset.t));
+/* dialog */
+document.body.insertAdjacentHTML('beforeend',`<dialog id="gdlg" aria-label="詳細內容"><button type="button" class="x" id="gdlgX">關閉</button><div id="gdlgB"></div></dialog>`);
+const dlg=$('#gdlg'),dB=$('#gdlgB');let lastCard=null;
+const openCard=c=>{lastCard=c;const im=c.querySelector('img');dB.innerHTML=`<div class="dh"><img src="${im.src}" alt=""><div><div class="gk">${c.querySelector('.gk').innerHTML}</div><h3>${c.querySelector('.gt').innerHTML}</h3></div></div><div class="dd">${c.querySelector('.gx').innerHTML||'<p>'+c.querySelector('.gd').innerHTML+'</p>'}</div>`;
+ $$('[hidden]',dB).forEach(e=>e.hidden=false);$$('.more',dB).forEach(e=>e.remove());dlg.showModal();dlg.scrollTop=0;};
+const closeDlg=()=>{dlg.classList.add('out');setTimeout(()=>{dlg.close();dlg.classList.remove('out');lastCard&&lastCard.focus();},180);};
+$('#gdlgX').onclick=closeDlg;dlg.addEventListener('cancel',e=>{e.preventDefault();closeDlg();});
+dlg.addEventListener('click',e=>{if(e.target===dlg)closeDlg();const a=e.target.closest('[data-to]');if(a){dlg.close();}});
+document.addEventListener('click',e=>{const c=e.target.closest('.gv .gc');if(!c||view==='story'||e.target.closest('a,[data-to]'))return;openCard(c);});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('.gv .gc')&&view!=='story'){e.preventDefault();openCard(e.target);}});
+/* story nav */
+const gvOf=n=>n.previousElementSibling;
+const idx=g=>{const cs=$$('.gc',g),x=g.scrollLeft+g.clientWidth/2;let b=0,bd=1e9;cs.forEach((c,i)=>{const d=Math.abs(c.offsetLeft+c.offsetWidth/2-x);if(d<bd){bd=d;b=i;}});return b;};
+const goTo=(g,i)=>{const cs=$$('.gc',g);i=Math.max(0,Math.min(cs.length-1,i));g.scrollTo({left:cs[i].offsetLeft-(g.clientWidth-cs[i].offsetWidth)/2,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});};
+$$('.gnav').forEach(n=>{const g=gvOf(n);n.querySelector('.gp').onclick=()=>goTo(g,idx(g)-1);n.querySelector('.gn').onclick=()=>goTo(g,idx(g)+1);
+ let t;g.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const i=idx(g);n.querySelector('.gcount').textContent=`${i+1} / ${$$('.gc',g).length}`;$$('.gc',g).forEach((c,j)=>c.classList.toggle('cur',j===i));},60);},{passive:true});
+ g.addEventListener('keydown',e=>{if(view!=='story')return;if(e.key==='ArrowRight'){e.preventDefault();goTo(g,idx(g)+1);}if(e.key==='ArrowLeft'){e.preventDefault();goTo(g,idx(g)-1);}});});
+/* reveal motion */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
+$$('.gv .gc').forEach(c=>io.observe(c));
+/* plates */
+const plates=$$('img').filter(i=>/^img\/(ch\d\d|hero)\.webp$/.test(i.getAttribute('src')));
+plates.forEach(i=>i.dataset.plate=i.getAttribute('src').match(/(ch\d\d|hero)/)[1]);
+/* controls: picker panel + dock */
+const seg=(name,obj,cur,cls)=>Object.entries(obj).map(([k,[n,d]])=>`<button type="button" class="${cls}" data-${name}="${k}" role="radio" aria-checked="${k===cur}" title="${d}">${cls==='sw'?`<img src="img/grid/${k}/f10.webp" alt="" loading="lazy">`:''}<span>${n}</span></button>`).join('');
+const pick=$('#vpick');
+if(pick){pick.innerHTML=`<div class="vph"><h2>Version 1・選一種風格<small>同一份內容，4 種插畫風格；整個網站的配色會跟著換</small></h2></div>
+<div class="vps" role="radiogroup" aria-label="風格">${Object.entries(ST).map(([k,[n,d]])=>`<button type="button" class="vpc" data-style="${k}" role="radio" aria-checked="${k===style}"><span class="vpi">${['f01','f17','f41','q08'].map(t=>`<img src="img/grid/${k}/${t}.webp" alt="" loading="lazy">`).join('')}</span><b>${n}</b><small>${d}</small></button>`).join('')}</div>
+<div class="vpv"><span>瀏覽方式</span><div class="segc" role="radiogroup" aria-label="瀏覽方式">${seg('view',VW,view,'vb')}</div><p>${Object.values(VW).map(([n,d])=>`<b>${n}</b> ${d}`).join('　')}</p></div>`;}
+document.body.insertAdjacentHTML('beforeend',`<div class="dock" role="toolbar" aria-label="瀏覽方式與風格"><div class="segc" role="radiogroup" aria-label="瀏覽方式">${seg('view',VW,view,'vb')}</div><div class="swc" role="radiogroup" aria-label="風格">${seg('style',ST,style,'sw')}</div></div>`);
+function apply(anim){
+ const set=()=>{R.dataset.view=view;R.dataset.style=style;
+  $$('[data-view]').forEach(b=>b.setAttribute('aria-checked',b.dataset.view===view));
+  $$('[data-style]').forEach(b=>b.setAttribute('aria-checked',b.dataset.style===style));
+  $$('.gv img[data-k]').forEach(i=>i.src=tile(i.dataset.k));
+  plates.forEach(i=>i.src=style==='bot'?`img/${i.dataset.plate}.webp`:`img/plates/${style}/${i.dataset.plate}.webp`);
+  if(view==='story')$$('.gv').forEach(g=>{$$('.gc',g).forEach((c,j)=>c.classList.toggle('cur',j===idx(g)));});};
+ if(anim&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.startViewTransition(set);else set();
+ put('pg-view',view);put('pg-style',style);}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-view],[data-style]');if(!b||b.closest('.gv'))return;
+ if(b.dataset.view){view=b.dataset.view;}if(b.dataset.style){style=b.dataset.style;}apply(true);});
+/* search uses the list view while typing */
+const q=$('#q');let before=null;
+q&&q.addEventListener('input',()=>{if(q.value.trim()){if(before===null){before=view;}R.dataset.view='list';}else if(before!==null){R.dataset.view=view=before;before=null;}});
+apply(false);
+})();
+</script>
+</body>
+</html>
