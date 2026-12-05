@@ -435,6 +435,11 @@ main{padding-bottom:80px}
 :root[data-view="story"] .gi{display:flex;align-items:center;justify-content:center}:root[data-view="story"] .gi img{object-fit:contain;height:auto;max-height:100%}
 :root[data-view="story"] .gi{background:var(--bg)}
 
+.swl{align-self:center;font-size:11px;font-weight:700;color:var(--ink3);letter-spacing:.06em;margin-right:2px;writing-mode:horizontal-tb}
+.vtoast{position:fixed;left:50%;bottom:86px;transform:translate(-50%,8px);background:var(--ink);color:var(--bg);font-size:14px;font-weight:700;padding:7px 14px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:60}
+.vtoast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:400px){.swl{display:none}}
+
 /* ch11 產科數值對照表 */
 .bio-calc{margin:6px 0 22px;padding:16px 18px 12px;background:var(--wash);border:1px solid var(--hair);border-top:2px solid var(--c);border-radius:var(--gr,0)}
 .bio-row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end;margin-bottom:12px}
@@ -998,9 +1003,9 @@ main{padding-bottom:80px}
 <div><dt>FL<small>股骨長</small></dt><dd>骨幹兩端，不含骨骺<span class="bio-r" data-k="fl"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：FL"></button><div class="deep" hidden><div class="bio-chart" data-k="fl"></div><p><b>量法</b>　股骨盡量與音束垂直，量骨化骨幹的兩端，不含遠端骨骺與「股骨尖刺」。FL 偏短可能是體質，也可能是骨骼發育不良或唐氏症的軟指標之一。</p><div class="bio-tab" data-k="fl"></div></div></div>
 <div><dt>預估體重<small>EFW</small></dt><dd>由 HC＋AC＋FL 估算（Hadlock）<span class="bio-r" data-k="efw"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：預估體重"></button><div class="deep" hidden><div class="bio-chart" data-k="efw"></div><p><b>公式</b>　Hadlock（1985）：log₁₀(EFW) = 1.326 − 0.00326×AC×FL + 0.0107×HC + 0.0438×AC + 0.158×FL（公分），與 NICHD 研究計算 EFW 用的是同一條公式；多數超音波機器也內建 Hadlock。機器若用含 BPD 的版本，數字會略有不同，可直接在上方輸入機器的 EFW 覆蓋。</p><p><b>判讀</b>　EFW 或 AC &lt;P3 即符合 FGR；P3–P10 合併 Doppler 異常也算（Delphi 共識）。&gt;P90 為大於週數（LGA）。</p><div class="bio-tab" data-k="efw"></div></div></div>
 <div><dt>子宮頸長度<small>CL</small></dt><dd>陰道超音波，閉合段長度<span class="bio-r" data-k="cl"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：子宮頸長度"></button><div class="deep" hidden><div class="bio-chart" data-k="cl"></div><p><b>量法</b>　排空膀胱、陰道探頭，看到內口與外口、整段頸管黏膜；不要壓迫；量 3 次取最短。</p><p><b>判讀</b>　單胎 24 週前 <b>&lt;25 mm</b> 為短子宮頸，早產風險上升，可考慮陰道黃體素或子宮頸環紮（依病史）；&lt;20 mm 為多數指引啟動黃體素的界線。曲線與百分位依 Salomon 2009（法國 6,614 次量測、16–36 週）的 LMS 模型：25 mm 在 16 週約為第 0.5 百分位、22 週約第 3、28 週約第 10、33 週約第 20，所以越接近足月，25 mm 越不稀奇。</p><div class="bio-tab" data-k="cl"></div></div></div>
-<div><dt>臍動脈 S/D<small>UA Doppler</small></dt><dd>收縮期／舒張末期血流比，含 PI、RI<span class="bio-r" data-k="sd"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：臍動脈 S/D"></button><div class="deep" hidden><div class="bio-chart" data-k="sd"></div><p><b>量法</b>　胎兒安靜、無呼吸動作時，取游離段臍動脈，角度 &lt;30°，連續 3–5 個相同波形。</p><p><b>判讀</b>　&gt;P95 表示胎盤阻力升高；舒張末期血流消失（AEDF）或逆流（REDF）時 S/D 無法計算，屬於需要立即評估分娩時機的發現。參考值依 INTERGROWTH-21st 臍動脈 Doppler 百分位（24–40 週，3rd／50th／97th），24 週前不提供百分位。</p><p class="bio-sub">PI（搏動指數）</p><div class="bio-chart" data-k="pi"></div><div class="bio-tab" data-k="pi"></div><p class="bio-sub">RI（阻力指數）</p><div class="bio-chart" data-k="ri"></div><div class="bio-tab" data-k="ri"></div><p class="bio-sub">S/D 各週參考值</p><div class="bio-tab" data-k="sd"></div></div></div>
+<div><dt>臍動脈 S/D<small>UA Doppler</small></dt><dd>收縮期／舒張末期血流比，含 PI、RI<span class="bio-r" data-k="sd"></span></dd><button class="more" type="button" aria-expanded="false" aria-label="詳細：臍動脈 S/D"></button><div class="deep" hidden><div class="bio-chart" data-k="sd"></div><p><b>量法</b>　胎兒安靜、無呼吸動作時，取游離段臍動脈，角度 &lt;30°，連續 3–5 個相同波形。</p><p><b>判讀</b>　&gt;P95 表示胎盤阻力升高；舒張末期血流消失（AEDF）或逆流（REDF）時 S/D 無法計算，屬於需要立即評估分娩時機的發現。參考值依亞洲（印度）族群 Srikumar 2017 的 PI、RI 逐週表（18–40 週，5th／25th／50th／75th／95th）；S/D 由 RI 換算（S/D＝1÷(1−RI)），百分位不變。該研究為 200 位單胎正常孕婦、773 次量測，40 週只有 4 次量測，足月數值僅供參考。</p><p class="bio-sub">PI（搏動指數）</p><div class="bio-chart" data-k="pi"></div><div class="bio-tab" data-k="pi"></div><p class="bio-sub">RI（阻力指數）</p><div class="bio-chart" data-k="ri"></div><div class="bio-tab" data-k="ri"></div><p class="bio-sub">S/D 各週參考值</p><div class="bio-tab" data-k="sd"></div></div></div>
 </dl>
-<p class="src"><b>出處</b>　BPD、HC、AC、FL、EFW：Buck Louis GM, et al. Racial/ethnic standards for fetal growth: the NICHD Fetal Growth Studies. <i>Am J Obstet Gynecol</i> 2015;213:449.e1–41，Table 2 亞洲族群（低風險孕婦，Asian n＝342 胎，3rd–97th 百分位逐週表；PMC4584427）。子宮頸長度：Salomon LJ, Diaz-Garcia C, Bernard JP, Ville Y. Reference range for cervical length throughout pregnancy: non-parametric LMS-based model applied to a large sample. <i>Ultrasound Obstet Gynecol</i> 2009;33:459–64，Table 2（L、M、S 與 1st–99th 百分位）。臍動脈 S/D、PI、RI：Drukker L, et al. International gestational age-specific centiles for umbilical artery Doppler indices: a longitudinal prospective cohort study of the INTERGROWTH-21st Project. <i>Am J Obstet Gynecol</i> 2020;222:602.e1–15，Tables 3–5（CC BY）。EFW 公式：Hadlock FP, et al. <i>Am J Obstet Gynecol</i> 1985;151:333–7。FGR 定義：Gordijn SJ, et al. <i>UOG</i> 2016;48:333–9。逐週之間以線性內插，百分位在表列百分位之間以常態 z 值內插。</p>
+<p class="src"><b>出處</b>　BPD、HC、AC、FL、EFW：Buck Louis GM, et al. Racial/ethnic standards for fetal growth: the NICHD Fetal Growth Studies. <i>Am J Obstet Gynecol</i> 2015;213:449.e1–41，Table 2 亞洲族群（低風險孕婦，Asian n＝342 胎，3rd–97th 百分位逐週表；PMC4584427）。子宮頸長度：Salomon LJ, Diaz-Garcia C, Bernard JP, Ville Y. Reference range for cervical length throughout pregnancy: non-parametric LMS-based model applied to a large sample. <i>Ultrasound Obstet Gynecol</i> 2009;33:459–64，Table 2（L、M、S 與 1st–99th 百分位）。臍動脈 S/D、PI、RI：Srikumar S, Debnath J, Ravikumar R, Bandhu HC, Maurya VK. Doppler indices of the umbilical and fetal middle cerebral artery at 18–40 weeks of normal gestation: a pilot study. <i>Med J Armed Forces India</i> 2017;73:232–41，Tables 4–5（印度，PMC5533518；未找到公開的東亞臍動脈 S/D 表，Williams 等教科書表亦無公開版本）。EFW 公式：Hadlock FP, et al. <i>Am J Obstet Gynecol</i> 1985;151:333–7。FGR 定義：Gordijn SJ, et al. <i>UOG</i> 2016;48:333–9。逐週之間以線性內插，百分位在表列百分位之間以常態 z 值內插。</p>
 </div></div></section>
 
 <footer id="refs">
@@ -1259,7 +1264,7 @@ function jump(id){
 const openHash=()=>{const id=location.hash.slice(1);if(/^(ch\d+|wk|w\d+|refs)$/.test(id))jump(id);};
 window.addEventListener('hashchange',openHash);
 window.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-to]');if(!a)return;e.preventDefault();e.stopPropagation();jump(a.dataset.to);},true);
-window.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const a=e.target.closest&&e.target.closest('[data-to]');if(!a)return;e.preventDefault();jump(a.dataset.to);},true);
+window.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const a=e.target.closest&&e.target.closest('[data-to]');if(!a)return;e.preventDefault();jump(a.dataset.to);const t=document.getElementById(a.dataset.to);if(t){const h=t.querySelector('h2')||t;if(!h.hasAttribute('tabindex'))h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}},true);
 const bar=$('.bar');const setBar=()=>document.documentElement.style.setProperty('--barH',bar.offsetHeight+'px');
 new ResizeObserver(setBar).observe(bar);setBar();openHash();addEventListener('load',()=>setTimeout(openHash,0));
 const topBtn=$('#top');topBtn.hidden=true;
@@ -1555,58 +1560,56 @@ const EFW=rows(`10 18 19 20 24 30 31 33
 38 2408 2483 2604 3077 3637 3814 3933
 39 2539 2621 2752 3269 3884 4078 4210
 40 2643 2731 2873 3434 4105 4318 4462`);
-/* INTERGROWTH-21st umbilical artery Doppler centiles (Drukker 2020, Tables 3–5) */
-const UPI=rows(`24 0.83 0.86 0.91 1.10 1.31 1.38 1.42
-25 0.80 0.84 0.89 1.08 1.30 1.37 1.41
-26 0.78 0.81 0.87 1.07 1.29 1.35 1.40
-27 0.76 0.79 0.85 1.05 1.27 1.34 1.38
-28 0.74 0.78 0.83 1.03 1.25 1.32 1.36
-29 0.73 0.76 0.81 1.01 1.23 1.30 1.34
-30 0.71 0.75 0.80 1.00 1.21 1.28 1.32
-31 0.70 0.73 0.78 0.98 1.19 1.26 1.30
-32 0.68 0.72 0.77 0.96 1.17 1.24 1.28
-33 0.67 0.70 0.75 0.94 1.15 1.21 1.25
-34 0.66 0.69 0.74 0.92 1.13 1.19 1.23
-35 0.64 0.67 0.72 0.90 1.10 1.16 1.20
-36 0.63 0.66 0.70 0.88 1.08 1.14 1.18
-37 0.61 0.64 0.69 0.86 1.05 1.11 1.15
-38 0.59 0.62 0.67 0.84 1.03 1.08 1.12
-39 0.58 0.60 0.65 0.82 1.00 1.06 1.09
-40 0.56 0.59 0.63 0.79 0.97 1.03 1.06`);
-const URI=rows(`24 0.58 0.60 0.62 0.69 0.76 0.78 0.79
-25 0.57 0.58 0.61 0.68 0.75 0.77 0.79
-26 0.56 0.57 0.60 0.67 0.75 0.77 0.78
-27 0.55 0.56 0.59 0.67 0.74 0.76 0.78
-28 0.54 0.55 0.58 0.66 0.74 0.76 0.77
-29 0.53 0.55 0.57 0.65 0.73 0.75 0.77
-30 0.52 0.54 0.56 0.64 0.72 0.75 0.76
-31 0.51 0.53 0.55 0.63 0.72 0.74 0.75
-32 0.50 0.52 0.54 0.63 0.71 0.73 0.74
-33 0.49 0.51 0.53 0.62 0.70 0.72 0.74
-34 0.49 0.50 0.52 0.61 0.69 0.71 0.73
-35 0.48 0.49 0.52 0.60 0.68 0.70 0.72
-36 0.47 0.48 0.51 0.59 0.67 0.69 0.71
-37 0.46 0.47 0.50 0.58 0.66 0.68 0.70
-38 0.45 0.46 0.49 0.57 0.65 0.67 0.69
-39 0.44 0.45 0.48 0.56 0.64 0.66 0.68
-40 0.43 0.44 0.46 0.55 0.63 0.65 0.66`);
-const USD=rows(`24 2.38 2.46 2.61 3.23 4.12 4.46 4.72
-25 2.30 2.39 2.53 3.15 4.03 4.38 4.63
-26 2.23 2.32 2.46 3.07 3.95 4.29 4.54
-27 2.18 2.26 2.40 3.00 3.86 4.19 4.44
-28 2.13 2.22 2.35 2.93 3.77 4.09 4.33
-29 2.09 2.17 2.31 2.87 3.68 3.99 4.22
-30 2.06 2.14 2.26 2.81 3.58 3.89 4.11
-31 2.03 2.10 2.22 2.74 3.49 3.78 4.00
-32 2.00 2.07 2.19 2.68 3.40 3.67 3.88
-33 1.97 2.04 2.15 2.62 3.30 3.57 3.76
-34 1.94 2.01 2.11 2.56 3.21 3.46 3.65
-35 1.91 1.97 2.08 2.50 3.12 3.35 3.53
-36 1.88 1.94 2.04 2.44 3.02 3.24 3.41
-37 1.85 1.91 2.00 2.38 2.93 3.14 3.30
-38 1.82 1.87 1.96 2.32 2.83 3.03 3.18
-39 1.79 1.84 1.92 2.25 2.73 2.92 3.06
-40 1.75 1.80 1.87 2.19 2.64 2.81 2.94`);
+/* Umbilical artery Doppler, Asian (India): Srikumar S, et al. Med J Armed Forces India 2017;73:232–41, Tables 4–5 — 5th 25th 50th 75th 95th.
+   S/D is derived exactly from RI: S/D = 1/(1−RI) (monotonic, so percentiles carry over). */
+const UPI=rows(`18 1.09 1.26 1.32 1.50 1.62
+19 1.16 1.28 1.36 1.47 1.66
+20 1.06 1.26 1.34 1.43 1.55
+21 1.06 1.14 1.24 1.37 1.53
+22 0.98 1.11 1.19 1.29 1.54
+23 0.94 1.04 1.10 1.21 1.41
+24 0.88 1.01 1.12 1.20 1.42
+25 0.97 1.06 1.12 1.21 1.31
+26 0.83 0.99 1.05 1.11 1.24
+27 0.82 0.92 1.00 1.10 1.32
+28 0.86 0.91 0.98 1.09 1.33
+29 0.74 0.86 0.95 1.05 1.25
+30 0.74 0.84 0.93 1.00 1.08
+31 0.74 0.89 0.95 1.06 1.12
+32 0.71 0.81 0.91 1.00 1.10
+33 0.69 0.81 0.87 0.97 1.15
+34 0.67 0.79 0.84 0.91 1.20
+35 0.60 0.73 0.80 0.88 1.05
+36 0.65 0.77 0.82 0.93 1.05
+37 0.65 0.74 0.84 0.93 1.00
+38 0.58 0.66 0.78 0.87 1.08
+39 0.58 0.61 0.75 0.80 0.95
+40 0.66 0.72 0.77 0.80 0.82`);
+const URI=rows(`18 0.67 0.71 0.76 0.80 0.90
+19 0.66 0.71 0.75 0.79 0.86
+20 0.67 0.73 0.76 0.78 0.82
+21 0.69 0.71 0.74 0.77 0.84
+22 0.65 0.69 0.71 0.77 0.83
+23 0.64 0.67 0.70 0.74 0.81
+24 0.60 0.66 0.71 0.73 0.79
+25 0.65 0.67 0.70 0.75 0.77
+26 0.58 0.66 0.69 0.70 0.75
+27 0.56 0.62 0.65 0.70 0.78
+28 0.60 0.62 0.65 0.68 0.76
+29 0.56 0.62 0.64 0.67 0.76
+30 0.53 0.59 0.63 0.66 0.70
+31 0.52 0.61 0.64 0.69 0.71
+32 0.53 0.57 0.60 0.65 0.73
+33 0.52 0.57 0.60 0.66 0.73
+34 0.51 0.55 0.58 0.62 0.74
+35 0.46 0.54 0.56 0.61 0.66
+36 0.46 0.54 0.57 0.61 0.66
+37 0.47 0.54 0.58 0.62 0.65
+38 0.44 0.50 0.54 0.58 0.68
+39 0.45 0.47 0.53 0.58 0.62
+40 0.48 0.51 0.54 0.56 0.58`);
+const USD=Object.fromEntries(Object.entries(URI).map(([k,v])=>[k,v.map(r=>1/(1-r))]));
+const P5=[5,25,50,75,95];
 /* Salomon 2009 cervical length, Table 2: L M S, then 1st 3rd 5th 10th 25th 50th 75th 90th 95th 97th 99th (mm) */
 const CLT=rows(`16 1.531 43.299 0.144 27.0 30.5 32.2 34.9 39.0 43.3 47.4 50.9 53.0 54.3 54.8
 17 1.519 42.957 0.150 26.1 29.7 31.5 34.2 38.5 43.0 47.2 50.8 53.0 54.3 54.8
@@ -1648,23 +1651,23 @@ const D={
  fl:{n:'FL',u:'mm',r:[12,40],T:FL,P:P7,dir:0,d:1},
  efw:{n:'EFW',u:'g',r:[16,40],T:EFW,P:P7,dir:0,d:0,g:1},
  cl:{n:'子宮頸長度',u:'mm',r:[16,36],lms:1,dir:-1,d:1},
- sd:{n:'臍動脈 S/D',u:'',r:[24,40],T:USD,P:P7,dir:1,d:2},
- pi:{n:'臍動脈 PI',u:'',r:[24,40],T:UPI,P:P7,dir:1,d:2},
- ri:{n:'臍動脈 RI',u:'',r:[24,40],T:URI,P:P7,dir:1,d:2}
+ sd:{n:'臍動脈 S/D',u:'',r:[18,40],T:USD,P:P5,dir:1,d:2,ua:1},
+ pi:{n:'臍動脈 PI',u:'',r:[18,40],T:UPI,P:P5,dir:1,d:2,ua:1},
+ ri:{n:'臍動脈 RI',u:'',r:[18,40],T:URI,P:P5,dir:1,d:2,ua:1}
 };
 const lines=(k,g)=>{const o=D[k];
  if(o.lms){const r=rowAt(CLT,g);return r&&[r[4],r[6],r[8],r[10],r[12]];}
- const r=rowAt(o.T,g);return r&&[r[0],r[2],r[3],r[4],r[6]];};
-const lab=()=>['3rd','10th','50th','90th','97th'];
+ const r=rowAt(o.T,g);return r&&(o.ua?r.slice():[r[0],r[2],r[3],r[4],r[6]]);};
+const lab=k=>D[k]&&D[k].ua?['5th','25th','50th','75th','95th']:['3rd','10th','50th','90th','97th'];
 const pct=(k,g,x)=>{const o=D[k];if(g<o.r[0]||g>o.r[1])return {out:1};
  if(o.lms){const z=clZ(g,x);return {z,p:phi(z)};}
  return tabP(o.P,rowAt(o.T,g),x);};
-const fmtP=(k,r)=>{if(r.out)return '超出參考週數';const p=r.p*100;
- if(r.below||p<.1)return '&lt;P3';if(r.above||p>99.9)return '&gt;P97';
+const fmtP=(k,r)=>{if(r.out)return '超出參考週數';const p=r.p*100,u=D[k].ua;
+ if(r.below||p<.1)return u?'&lt;P5':'&lt;P3';if(r.above||p>99.9)return u?'&gt;P95':'&gt;P97';
  return 'P'+(p<1||p>99?p.toFixed(1):Math.round(p));};
 /* severity: 2 = beyond 3rd/97th, 1 = beyond 10th/90th, 0 = normal; direction-aware */
 const sev=(k,r)=>{if(r.out)return -1;const p=r.p*100,o=D[k];const loBad=o.dir<=0,hiBad=o.dir>=0;
- if(loBad&&(p<3||r.below))return 2;if(hiBad&&(p>97||r.above))return 2;if(loBad&&p<10)return 1;if(hiBad&&p>90)return 1;return 0;};
+ const e=o.ua?5:3;if(loBad&&(p<e||r.below))return 2;if(hiBad&&(p>100-e||r.above))return 2;if(loBad&&p<10)return 1;if(hiBad&&p>90)return 1;return 0;};
 
 /* ---- state & validation ---- */
 const F=['w','d','bpd','hc','ac','fl','efw','cl','sd','pi','ri'];
@@ -1747,8 +1750,8 @@ box.innerHTML=`<div class="bio-row bio-g">${inp('w','孕週','週','30',1)}${inp
 <div class="bio-row">${inp('bpd','BPD','mm','76')}${inp('hc','HC','mm','278')}${inp('ac','AC','mm','257')}${inp('fl','FL','mm','55')}${inp('efw','EFW','g','自動')}</div>
 <div class="bio-row">${inp('cl','子宮頸長度','mm','36')}${inp('sd','臍動脈 S/D','','2.8')}${inp('pi','PI','','1.0')}${inp('ri','RI','','0.64')}</div>
 <div class="bio-sum" id="bio-sum" aria-live="polite" aria-label="百分位結果"></div>
-<div class="bio-leg" aria-hidden="true"><span>P10–P90</span><span class="l1">P3–10／P90–97</span><span class="l2">&lt;P3／&gt;P97（子宮頸只看短、S/D 只看高）</span><span class="l3">超出參考週數</span></div>
-<p class="bio-note">數值只存在這個分頁（關閉即清除），不會上傳。胎兒生長用 NICHD 亞洲族群百分位、子宮頸用 Salomon 2009、臍動脈用 INTERGROWTH-21st；臨床判讀請合併病史與連續追蹤。</p>`;
+<div class="bio-leg" aria-hidden="true"><span>P10–P90</span><span class="l1">P3–10／P90–97</span><span class="l2">&lt;P3／&gt;P97（臍動脈為 &gt;P95；子宮頸只看短、S/D 只看高）</span><span class="l3">超出參考週數</span></div>
+<p class="bio-note">數值只存在這個分頁（關閉即清除），不會上傳。胎兒生長用 NICHD 亞洲族群百分位、子宮頸用 Salomon 2009、臍動脈用亞洲（印度）Srikumar 2017；臨床判讀請合併病史與連續追蹤。</p>`;
 F.forEach(k=>{const e=$('#bio-'+k);if(!e)return;e.value=st[k]||'';e.addEventListener('input',()=>{st[k]=e.value;if(k==='efw')efwAuto=e.value==='';render();});});
 $('#bio-ex').onclick=()=>{Object.assign(st,{w:'30',d:'0',bpd:'76',hc:'278',ac:'257',fl:'55.5',efw:'',cl:'36',sd:'2.8',pi:'1.0',ri:'0.64'});efwAuto=true;F.forEach(k=>{const e=$('#bio-'+k);if(e)e.value=st[k]||'';});render();};
 $('#bio-clr').onclick=()=>{F.forEach(k=>{st[k]='';const e=$('#bio-'+k);if(e)e.value='';});efwAuto=true;render();$('#bio-w').focus();};
@@ -1817,12 +1820,12 @@ $$('.gv .gc').forEach(c=>io.observe(c));
 const plates=$$('img').filter(i=>/^img\/(ch\d\d|hero)\.webp$/.test(i.getAttribute('src')));
 plates.forEach(i=>i.dataset.plate=i.getAttribute('src').match(/(ch\d\d|hero)/)[1]);
 /* controls: picker panel + dock */
-const seg=(name,obj,cur,cls)=>Object.entries(obj).map(([k,[n,d]])=>`<button type="button" class="${cls}" data-${name}="${k}" role="radio" aria-checked="${k===cur}" title="${d}">${cls==='sw'?`<img src="img/grid/${k}/f10.webp" alt="" loading="lazy">`:''}<span>${n}</span></button>`).join('');
+const seg=(name,obj,cur,cls)=>Object.entries(obj).map(([k,[n,d]])=>`<button type="button" class="${cls}" data-${name}="${k}" role="radio" aria-checked="${k===cur}" title="${d}">${cls==='sw'?`<img src="img/grid/${k}/f84.webp" alt="" loading="lazy">`:''}<span>${n}</span></button>`).join('');
 const pick=$('#vpick');
 if(pick){pick.innerHTML=`<div class="vph"><h2>Version 1・選一種風格<small>同一份內容，4 種插畫風格；整個網站的配色會跟著換</small></h2></div>
 <div class="vps" role="radiogroup" aria-label="風格">${Object.entries(ST).map(([k,[n,d]])=>`<button type="button" class="vpc" data-style="${k}" role="radio" aria-checked="${k===style}"><span class="vpi">${['f01','f17','f41','q08'].map(t=>`<img src="img/grid/${k}/${t}.webp" alt="" loading="lazy">`).join('')}</span><b>${n}</b><small>${d}</small></button>`).join('')}</div>
 <div class="vpv"><span>瀏覽方式</span><div class="segc" role="radiogroup" aria-label="瀏覽方式">${seg('view',VW,view,'vb')}</div><p>${Object.values(VW).map(([n,d])=>`<b>${n}</b> ${d}`).join('　')}</p></div>`;}
-document.body.insertAdjacentHTML('beforeend',`<div class="dock" role="toolbar" aria-label="瀏覽方式與風格"><div class="segc" role="radiogroup" aria-label="瀏覽方式">${seg('view',VW,view,'vb')}</div><div class="swc" role="radiogroup" aria-label="風格">${seg('style',ST,style,'sw')}</div></div>`);
+document.body.insertAdjacentHTML('beforeend',`<div class="dock" role="toolbar" aria-label="瀏覽方式與風格"><div class="segc" role="radiogroup" aria-label="瀏覽方式">${seg('view',VW,view,'vb')}</div><div class="swc" role="radiogroup" aria-label="插畫風格"><span class="swl" aria-hidden="true">風格</span>${seg('style',ST,style,'sw')}</div></div><div class="vtoast" id="vtoast" role="status" aria-live="polite"></div>`);
 function apply(anim){
  const set=()=>{R.dataset.view=view;R.dataset.style=style;
   $$('[data-view]').forEach(b=>b.setAttribute('aria-checked',b.dataset.view===view));
@@ -1833,7 +1836,7 @@ function apply(anim){
  if(anim&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const t=document.startViewTransition(set);t.ready.catch(()=>{});t.finished.catch(()=>{});t.updateCallbackDone.catch(()=>{});}else set();
  put('pg-view',view);put('pg-style',style);}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-view],[data-style]');if(!b||b.closest('.gv'))return;
- if(b.dataset.view){view=b.dataset.view;}if(b.dataset.style){style=b.dataset.style;}apply(true);});
+ if(b.dataset.view){view=b.dataset.view;}if(b.dataset.style){style=b.dataset.style;}apply(true);const t=$('#vtoast');if(t&&b.closest('.dock')){t.textContent=b.dataset.style?'風格：'+ST[style][0]:'看法：'+VW[view][0];t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),1400);}});
 /* search uses the list view while typing */
 const q=$('#q');let before=null;
 const qRestore=()=>{if(q&&!q.value.trim()&&before!==null){R.dataset.view=view=before;before=null;}};if(q){q.addEventListener('keydown',e=>{if(e.key==='Escape')setTimeout(qRestore,0);});q.addEventListener('input',()=>{if(q.value.trim()){if(before===null){before=view;}R.dataset.view='list';}else if(before!==null){R.dataset.view=view=before;before=null;}});}
