@@ -153,6 +153,20 @@ footer p{margin:4px 0}
 /* 投影片清單（publish-slides skill 會自動更新 DECKS-START…DECKS-END 之間的 JSON；封面截圖在 thumbs/<folder>.jpg） */
 const DECKS = /*DECKS-START*/[
   {
+    "folder": "2026-12-05_prenatal-guide",
+    "date": "2026-12-05",
+    "kind": "site",
+    "title": "產檢衛教速查",
+    "en": "Prenatal Care Quick Reference",
+    "desc": "14 次公費產檢、各孕期檢查判讀、自費項目院所比價、孕期疫苗、營養素與每週寶寶發育（附胚胎學教科書圖）；可切換清單、圖卡、翻閱三種看法與四種插畫風格。",
+    "tags": [
+      "產檢",
+      "衛教",
+      "互動網站"
+    ],
+    "pages": 0
+  },
+  {
     "folder": "2026-12-01_common-gyn-disorders",
     "date": "2026-12-01",
     "title": "婦產科常見疾病與臨床樣貌",
@@ -200,18 +214,18 @@ for (const [y, months] of byYear) {
   for (const [m, list] of months) {
     const id = `m${y}-${m}`, mi = +m;
     nav.insertAdjacentHTML('beforeend', `<a href="#${id}" data-id="${id}">${y} 年 ${mi} 月</a>`);
-    html += `<div class="month" id="${id}"><div class="mhead"><div class="m">${mi} 月</div><div class="en">${MONTH_EN[mi - 1]} ${y}</div><div class="cnt">${list.length} 份投影片</div></div><div class="list">`;
+    html += `<div class="month" id="${id}"><div class="mhead"><div class="m">${mi} 月</div><div class="en">${MONTH_EN[mi - 1]} ${y}</div><div class="cnt">${[[list.filter(d => d.kind !== 'site').length, '份投影片'], [list.filter(d => d.kind === 'site').length, '個網站']].filter(x => x[0]).map(x => x[0] + ' ' + x[1]).join('・')}</div></div><div class="list">`;
     for (const d of list) {
       const [, mm, dd] = d.date.split('-');
       html += `<a class="deck" href="${esc(d.folder)}/index.html">
-        <div class="shot"><img src="thumbs/${esc(d.folder)}.jpg" alt="${esc(d.title)} 封面" loading="lazy" width="1600" height="900"><span class="pages">${d.pages} 頁</span></div>
+        <div class="shot"><img src="thumbs/${esc(d.folder)}.jpg" alt="${esc(d.title)} 封面" loading="lazy" width="1600" height="900"><span class="pages">${d.kind === 'site' ? '網站' : d.pages + ' 頁'}</span></div>
         <div class="info">
           <div class="date">${y}.${mm}.${dd}</div>
           <h3>${esc(d.title)}</h3>
           <div class="en">${esc(d.en)}</div>
           <p>${esc(d.desc)}</p>
           <div class="tags">${d.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>
-          <div class="go">開啟投影片 ${arrow}</div>
+          <div class="go">${d.kind === 'site' ? '開啟網站' : '開啟投影片'} ${arrow}</div>
         </div></a>`;
     }
     html += `</div></div>`;
@@ -221,7 +235,7 @@ for (const [y, months] of byYear) {
 tl.innerHTML = html;
 
 document.getElementById('stats').innerHTML =
-  `<div><b>${decks.length}</b>份投影片</div><div><b>${decks.reduce((s, d) => s + d.pages, 0)}</b>頁</div><div><b>${decks[0].date.replace(/-/g, '.')}</b>最近更新</div>`;
+  `<div><b>${decks.filter(d => d.kind !== 'site').length}</b>份投影片</div><div><b>${decks.filter(d => d.kind === 'site').length}</b>個網站</div><div><b>${decks.reduce((s, d) => s + d.pages, 0)}</b>頁</div><div><b>${decks[0].date.replace(/-/g, '.')}</b>最近更新</div>`;
 
 /* highlight current month chip */
 const chips = [...nav.querySelectorAll('a')];
